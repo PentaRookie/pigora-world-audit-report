@@ -1,195 +1,198 @@
-# PIGORA WORLD — HDEX-001: HEODEX 2.0 DECISION LOG
+# PIGORA WORLD — HDEX-001 & HDEX-002: HEODEX 2.0 DECISION LOG
 
 **Dự án:** PIGORA WORLD  
-**Nhiệm vụ:** `HDEX-001` – Thiết kế hệ thống phân loại và bản sắc cho 66 giống heo  
-**Chế độ:** `READ-ONLY RESEARCH & DESIGN` (Không tự quyết định thay Chủ dự án, không sửa code/DB)  
-**Tài liệu liên quan:** [`HEODEX_2.0_DESIGN_PROPOSAL.md`](HEODEX_2.0_DESIGN_PROPOSAL.md)  
+**Nhiệm vụ:** `HDEX-001` (Thiết kế HeoDex 2.0) + **`HDEX-002` (Cập nhật Phản biện Độc lập)**  
+**Chế độ:** `READ-ONLY RESEARCH & DESIGN` (Không tự phê duyệt thay Chủ dự án, không sửa code/DB)  
+**Tài liệu liên quan:**
+- [`HEODEX_2.0_DESIGN_PROPOSAL.md`](HEODEX_2.0_DESIGN_PROPOSAL.md)
+- [`HEODEX_2.0_REVIEW_REPORT.md`](HEODEX_2.0_REVIEW_REPORT.md) *(Báo cáo Phản biện & Kiểm định Độc lập `HDEX-002`)*
+
 **Trạng thái:** Chờ Chủ dự án phê duyệt (`PENDING OWNER APPROVAL`)
 
 ---
 
 ## Hướng dẫn sử dụng Decision Log
 
-Mỗi mục `DEC-XX` dưới đây tóm tắt một vấn đề thực tế phát hiện khi đối chiếu trực tiếp Source Code (`server/src/seed.ts`, `breeding/genetics/breeding_matrix.json`, `shared/hatchery.ts`, `shared/retention.ts`, `client/src/components/HeoDexModal.tsx`, tài sản SVG/GLB) kèm các phương án giải quyết, ưu/nhược điểm, khuyến nghị kỹ thuật và ô tích phê duyệt dành riêng cho Chủ dự án.
+Mỗi mục `DEC-XX` dưới đây tóm tắt một vấn đề thực tế từ Source Code kèm cập nhật mới nhất sau khi phản biện độc lập (`HDEX-002`), bao gồm các phương án giải quyết, ưu/nhược điểm, khuyến nghị kỹ thuật đã tinh chỉnh và ô tích phê duyệt dành riêng cho Chủ dự án.
 
 ---
 
 ## Bảng Tổng Hợp 12 Quyết Định Chờ Phê Duyệt
 
-| Mã | Chủ đề | Mức độ ưu tiên | Khuyến nghị kỹ thuật | Trạng thái |
+| Mã | Chủ đề | Mức độ ưu tiên | Khuyến nghị kỹ thuật (`Sau HDEX-002`) | Trạng thái |
 |---|---|---|---|---|
-| **DEC-01** | Cấu trúc 11 Clan (`DARK_MAGIC` chỉ có `2` loài; gộp/tách `NATURE_SEA`) | Cao | Phương án B | `PENDING` |
-| **DEC-02** | Phê duyệt bộ Theme đa nhãn & 5 Theme chiến lược tương lai | Trung bình | Phương án A | `PENDING` |
-| **DEC-03** | Xử lý 10 loài `Element = Neutral` & 16 loài `Confidence = Low` | Cao | Phương án B | `PENDING` |
-| **DEC-04** | Định vị nhóm `COSMIC_ORDER` (`6` loài) trong hệ 8 Nguyên tố | Trung bình | Phương án B | `PENDING` |
-| **DEC-05** | Cầu nối cho 7 loài cô lập 100% (`0` công thức tạo / `0` làm bố mẹ) | Cao | Phương án B | `PENDING` |
-| **DEC-06** | Xử lý 4 cặp bố mẹ cạnh tranh & 7 đầu ra đa công thức | Cao | Phương án B | `PENDING` |
-| **DEC-07** | Cơ chế Cân bằng Chiến đấu & Chống Pay-to-Win (`Team Cost Cap 16`) | Cao | Phương án A | `PENDING` |
-| **DEC-08** | Xử lý 2 công thức hạ bậc độ hiếm (`BF-039`, `BF-043`) | Trung bình | Phương án B | `PENDING` |
-| **DEC-09** | Hoàn thiện nhánh Tứ Tượng (`heo_chu_tuoc`, Thanh Long) & Evolution/Form Shift | Cao | Phương án A | `PENDING` |
-| **DEC-10** | Làm rõ tên gọi chồng lấn & Chiến lược cho 7 Common procedural-only | Trung bình | Phương án B | `PENDING` |
-| **DEC-11** | Đồng bộ sai lệch `hatchSeconds` (`300s` vs `120s`) & `growthSeconds` (11 loài đầu) | Trung bình | Phương án B | `PENDING` |
-| **DEC-12** | Lộ trình triển khai 5 Giai đoạn & Liên kết Dungeon/Boss trên `Zone 3–6` | Thấp–Trung bình | Phương án A | `PENDING` |
+| **DEC-01** | Cấu trúc Clan (`DARK_MAGIC`, `FOUR_SYMBOLS`, gộp/tách `NATURE_SEA`) | Cao | Phương án B *(hiệu chỉnh 5 vị trí + Synergy mốc 2)* | `PENDING` |
+| **DEC-02** | Bộ Theme đa nhãn (`Winter` vs `Ocean`), 5 Theme tương lai & UI Portrait | Trung bình | Phương án A *(tách đôi `Winter`/`Ocean`, gọn chip mobile)* | `PENDING` |
+| **DEC-03** | Xử lý 10+ loài `Neutral`, 16 `Low` & ngăn "đoán hệ theo chữ/màu" | Cao | Phương án B *(đưa 4 loài Ẩm thực gượng ép về `Neutral`, `1.0x` chuẩn)* | `PENDING` |
+| **DEC-04** | Định vị `COSMIC_ORDER` & Sửa Vòng Tương Khắc 8 Nguyên tố (`6 + 2`) | Cao | Phương án B *(sửa mâu thuẫn Mục 2 vs 9.2 thành Vòng `6+2` công bằng)* | `PENDING` |
+| **DEC-05** | 7 loài cô lập LiveOps (`shared/events.ts`, `shared/liveops.ts`, `community.ts`) | Cao | Phương án B *(Owned-Parent + Legacy Vault trễ mùa)* | `PENDING` |
+| **DEC-06** | 4 cặp cạnh tranh, 7 đa công thức, bỏ khóa thời tiết & thêm Breeding Pity | Cao | Phương án B *(Soft Bonus + Target Catalyst + Pity 3 lần)* | `PENDING` |
+| **DEC-07** | Cân bằng Combat: Tách chế độ Tự do vs `Cost Cap 14–16`, Gene Forge, DPS sớm | Cao | Phương án A *(cập nhật 2 chế độ + Duplicate Ascension)* | `PENDING` |
+| **DEC-08** | Xử lý 2 công thức hạ bậc độ hiếm (`BF-039`, `BF-043`) | Trung bình | Phương án B *(giữ gốc + cảnh báo UI + công thức phụ cùng bậc)* | `PENDING` |
+| **DEC-09** | Tứ Tượng, 16 loài cụt nhánh & Tách biệt `Breeding` vs `Awakening` | Cao | Phương án A *(khống chế VRAM `BENCH-40`, không tự đổi model)* | `PENDING` |
+| **DEC-10** | Tên gọi trùng lặp, 7 Common procedural & Kho Lưu Trữ Heo (`150–200` slot) | Cao | Phương án B *(bổ sung Kho Lưu Trữ tách khỏi 40 slot 3D)* | `PENDING` |
+| **DEC-11** | Đồng bộ `hatchSeconds` (`300s` vs `120s`), `growthSeconds` & Giảm cooldown | Trung bình | Phương án B *(giữ tốc độ nhanh + rút cooldown chủ động)* | `PENDING` |
+| **DEC-12** | Lộ trình 5 GĐ, Cổng chống Lạm phát Vàng (`AUD-03`) & Dungeon `Zone 3–6` | Cao | Phương án A *(chèn bước mô phỏng Gold Sink trước GĐ 2)* | `PENDING` |
 
 ---
 
 ## Chi Tiết Các Quyết Định (`DEC-01` → `DEC-12`)
 
-### DEC-01 — Cấu trúc 11 Gia tộc (`Clan`): `DARK_MAGIC` mỏng (`2` loài) & Gộp `NATURE_SEA` (`10` loài)
+### DEC-01 — Cấu trúc Gia tộc (`Clan`): `DARK_MAGIC` mỏng, Lỗi `FOUR_SYMBOLS` & Gộp `NATURE_SEA`
 
-* **Bối cảnh thực tế trong dữ liệu:** Hệ thống đề xuất 11 Clan phủ đủ `66/66` loài. Trong đó `NATURE_SEA` giữ `10` loài (cả rừng/hoa quả lẫn thủy sinh như `heo_thien_nga_trang`, `heo_ky_lan_bien`, `heo_tien_ca_ngoc`), còn `DARK_MAGIC` mới chỉ có **2 loài** (`heo_ac_quy`, `heo_phu_thuy`).
+* **Bối cảnh thực tế trong dữ liệu:** Proposal gốc đề xuất 11 Clan phủ đủ `66/66` loài (`NATURE_SEA=10`, `DARK_MAGIC=2`).
+* **Cập nhật Phản biện `HDEX-002`:** Phát hiện **5 vị trí gán Clan chưa hợp lý**: (1) `heo_ho_ly_tinh` (Hồ Ly 9 Đuôi) không thuộc Tứ Tượng nhưng bị xếp vào `FOUR_SYMBOLS`; (2) `heo_hoang_kim_thanh_long` là Thanh Long nhưng `FOUR_SYMBOLS` lại bị đẩy làm Clan phụ; (3) `heo_nong_dan` bị gắn Clan phụ `ROYAL_WARRIOR` vô căn cứ; (4) `heo_su_tu_nho` (`legendary`) bị xếp vào `MEADOW_CRITTER` cùng heo thường; (5) Nhóm trái cây bị xé lẻ (`heo_vang` ở `MEADOW_CRITTER` vs `dau`/`cam` ở `NATURE_SEA`). Đồng thời **không nên tách `Nature` và `Sea` ngay** vì chỉ có `2–3` loài thuần biển.
 * **Phương án:**
-  * **Phương án A:** Giữ nguyên 11 Clan hiện tại; giữ gộp `NATURE_SEA` và chấp nhận `DARK_MAGIC` là gia tộc cực hiếm.
-  * **Phương án B (Khuyến nghị):** Giữ 11 Clan cho 66 giống hiện hữu (giúp `NATURE_SEA` dễ kích hoạt Clan Synergy); khi mở rộng giống mới trong tương lai, ưu tiên bổ sung 3–4 loài thuộc `DARK_MAGIC` để cân bằng đối trọng với `RADIANT_HEAVEN` (`7` loài).
-  * **Phương án C:** Tách ngay `NATURE_SEA` thành `NATURE_FOREST` (`7` loài) + `OCEAN_SEA` (`3` loài), nâng lên 12 Clan.
-* **Ưu / Nhược điểm:**
-  * *A:* Ít thay đổi, nhưng `DARK_MAGIC` quá ít loài để lập team 3–4 con.
-  * *B:* Bảo toàn hoàn toàn 66 loài hiện tại, UI lọc gọn, tạo dư địa rõ ràng cho mùa cập nhật kế tiếp.
-  * *C:* Tách biển và rừng rành mạch hơn nhưng tạo thêm 1 Clan quy mô rất nhỏ (`3` loài).
+  * **Phương án A:** Giữ nguyên hoàn toàn 11 Clan như bảng Mục 4 cũ.
+  * **Phương án B (Khuyến nghị đã hiệu chỉnh sau `HDEX-002`):** Giữ 11 Clan (hoặc gộp 10 Clan nếu muốn UI Portrait gọn hơn), **nhưng bắt buộc sửa 5 vị trí sai lệch** (`ho_ly_tinh → DARK_MAGIC` lên `3` loài; `hoang_kim_thanh_long` Song Clan bình đẳng `DRAGON_CLAN` + `FOUR_SYMBOLS`; gỡ `ROYAL_WARRIOR` khỏi `nong_dan`; chuyển `su_tu_nho → ROYAL_WARRIOR`; gom `vang/dau/cam`), đồng thời cho Clan nhỏ kích hoạt Synergy từ mốc **`2` con** (`2/4`) và giữ gộp `NATURE_SEA` cho tới khi Zone 4 đủ `≥7` loài biển.
+  * **Phương án C:** Tách ngay `NATURE_SEA` thành `NATURE_FOREST` + `OCEAN_SEA` (`12` Clan).
 * **Phê duyệt của Chủ dự án:**
   * [ ] Duyệt Phương án A &nbsp;&nbsp; [ ] Duyệt Phương án B &nbsp;&nbsp; [ ] Duyệt Phương án C &nbsp;&nbsp; [ ] Ý kiến khác: `__________`
 
 ---
 
-### DEC-02 — Phê duyệt Bộ Theme Đa Nhãn & 5 Theme Chiến Lược Tương Lai
+### DEC-02 — Bộ Theme Đa Nhãn, Tách `Winter`/`Ocean`, 5 Theme Tương Lai & UI Portrait
 
-* **Bối cảnh thực tế trong dữ liệu:** 66 giống hiện hữu phủ 8 Theme đang có (`Farm & Rural`, `Sweet & Culinary`, `Cosplay & Cute Pet`, `Royal & Noble`, `Knight & Warrior`, `Winter & Ocean`, `Heavenly & Angel`, `Magic & Occult`, `Space & Sci-Fi`, `Festival & Seasonal`, `Dragon`, `Mythology & Eastern Beast`, `Nature & Ancient`). Hiện game **chưa có** 5 Theme rất giàu tiềm năng thương mại: `Pirate`, `Ninja`, `Robot/Mecha`, `Dinosaur`, `Ancient Civilization`.
+* **Bối cảnh thực tế trong dữ liệu:** Proposal đề xuất `13` Theme đã có + `5` Theme chiến lược tương lai (`Pirate`, `Ninja`, `Robot/Mecha`, `Dinosaur`, `Ancient Civilization`).
+* **Cập nhật Phản biện `HDEX-002`:** Theme **`Winter & Ocean`** đang gộp sai 2 chủ đề đối lập (Băng mùa đông vs Biển mùa hè); `Dragon` luôn đi kèm `Mythology & Eastern Beast`; tổng **`18` nhãn Theme** gây quá tải bộ lọc trên màn hình dọc `390×844`.
 * **Phương án:**
-  * **Phương án A (Khuyến nghị):** Khóa cơ chế đa nhãn `Theme` trên UI HeoDex 2.0 cho 66 giống hiện hữu; quy hoạch sẵn **5 Theme chiến lược tương lai** để gắn với Dungeon/Boss mở rộng (không ép gắn lên 66 giống cũ nếu không hợp).
-  * **Phương án B:** Chỉ giữ đúng các Theme đang xuất hiện trong 66 giống hiện hữu, chưa mở slot cho 5 Theme mới.
+  * **Phương án A (Khuyến nghị đã cập nhật):** Khóa cơ chế đa nhãn Theme trên HeoDex 2.0, **tách đôi `Winter & Frost` vs `Ocean & Aquatic`**, nhóm lại còn **`8–10` chip Theme chính** trên bộ lọc Portrait `390×844`, và giữ 5 Theme mới làm khung quy hoạch cho Dungeon/mùa sau.
+  * **Phương án B:** Chỉ giữ đúng các Theme đang xuất hiện trong 66 giống hiện hữu, chưa quy hoạch 5 Theme mới.
 * **Phê duyệt của Chủ dự án:**
   * [ ] Duyệt Phương án A &nbsp;&nbsp; [ ] Duyệt Phương án B &nbsp;&nbsp; [ ] Ý kiến khác: `__________`
 
 ---
 
-### DEC-03 — Xử lý 10 loài `Element = Neutral` và 16 loài `Confidence = Low`
+### DEC-03 — Xử lý Nhóm `Element = Neutral`, 16 Loài `Confidence = Low` & Cân Bằng Combat
 
-* **Bối cảnh thực tế trong dữ liệu:** Có **10 loài** trong Bảng Mục 4 giữ `Element = Neutral` vì bản chất thuần nông trại, thú cưng hoặc bánh kẹo (`heo_hong`, `heo_vang`, `heo_xam`, `heo_sua`, `heo_socola`, `heo_tieu_thu`, `heo_shiba`, `heo_banh_macaron`, `heo_may_keo_bong`, `heo_meo_may_man`). Ngoài ra có tổng cộng **16 loài `Confidence = Low`** do `seed.ts` thiếu lore nguyên tố rõ ràng.
+* **Bối cảnh thực tế trong dữ liệu:** Có `10` loài `Neutral` và `16` loài `Confidence = Low` trong `HEODEX_2.0_DESIGN_PROPOSAL.md`.
+* **Cập nhật Phản biện `HDEX-002`:** Phát hiện Proposal vẫn gán gượng ép cho 4 loài Ẩm thực (`tra_sua` → `Water`, `nu_hoang_tra_sua` → `Water`, `ca_phe_sua` → `Ice` vì chữ "đá", `hoang_de_banh_quy` → `Earth` vì màu nâu) và `ngoc_bich` (`Water` thay vì `Earth`). Ngoài ra, nếu cho `Neutral` miễn khắc hệ tuyệt đối thì `Tank/Support Neutral` (`xam`, `tieu_thu`, `may_keo_bong`, `meo_may_man`) sẽ biến thành tường đa năng phá mất vai trò Tank đúng hệ (`huyen_vu`, `ho_phach`).
 * **Phương án:**
-  * **Phương án A:** Gán cứng một trong 8 nguyên tố cho cả 10 loài theo màu sắc ngoại hình (ví dụ `heo_hong` → `Light`, `heo_vang` → `Lightning`).
-  * **Phương án B (Khuyến nghị):** Giữ **trạng thái `Neutral` (Trung tính — nhận & gây sát thương chuẩn `1.0x`, không bị khắc chế)** cho các loài đời thường/ẩm thực, đồng thời cho phép **thức tỉnh nguyên tố phụ theo Bố/Mẹ hoặc Bond Lv.5+**.
-  * **Phương án C:** Biên soạn Lore chính thức mới cho 16 loài `Low` để gán nguyên tố cố định trước khi lên UI HeoDex 2.0.
+  * **Phương án A:** Gán cứng một trong 8 nguyên tố cho tất cả loài theo màu/tên gọi.
+  * **Phương án B (Khuyến nghị đã cập nhật):** Đưa thêm 4 loài Ẩm thực chưa rõ về **`Neutral`** (đổi `ngoc_bich → Earth`), quy định **`Neutral` nhận sát thương `1.0x` chuẩn (không có giảm kháng `0.75x` như Tank đúng hệ)** để bảo toàn giá trị Tank chuyên hệ, đồng thời cho phép `Neutral` nhận hệ tấn công linh hoạt từ **Gen Lặn (`Recessive Element`) hoặc Thức ăn Zone 3**.
+  * **Phương án C:** Yêu cầu biên soạn Lore phép thuật mới cho toàn bộ 16 loài `Low` trước khi làm HeoDex 2.0.
 * **Phê duyệt của Chủ dự án:**
   * [ ] Duyệt Phương án A &nbsp;&nbsp; [ ] Duyệt Phương án B &nbsp;&nbsp; [ ] Duyệt Phương án C &nbsp;&nbsp; [ ] Ý kiến khác: `__________`
 
 ---
 
-### DEC-04 — Định vị Nhóm `COSMIC_ORDER` (`6` loài) trong Hệ 8 Nguyên Tố
+### DEC-04 — Nhóm `COSMIC_ORDER` (`6` loài) & Sửa Lỗi Bảng Tương Khắc 8 Nguyên Tố
 
-* **Bối cảnh thực tế trong dữ liệu:** `heo_phi_hanh_gia`, `heo_phi_hanh_gia_meo`, `heo_vu_tru_tinh_van`, `heo_ngan_ha`, `heo_chi_ton_vu_tru`, `heo_chien_than_khong_gian` mang chủ đề Không gian/Tinh vân. Hệ 8 nguyên tố gốc (`Fire, Water, Nature, Earth, Ice, Lightning, Light, Dark`) không có hệ `Space/Cosmic` riêng, nên trong bảng tạm ánh xạ `phi_hanh_gia`/`phi_hanh_gia_meo`/`chien_than_khong_gian` sang `Lightning`, `vu_tru_tinh_van` sang `Dark`, `ngan_ha`/`chi_ton_vu_tru` sang `Light`.
+* **Bối cảnh thực tế trong dữ liệu:** `6` loài `COSMIC_ORDER` (`4/6` bậc Celestial) được ánh xạ vào `Lightning/Light/Dark`.
+* **Cập nhật Phản biện `HDEX-002`:**
+  1. `Cosmic` **chỉ nên là Clan + Theme (`Space & Sci-Fi`)**, không nên thành Nguyên tố thứ 9 (tránh hệ độc quyền late-game).
+  2. Phát hiện **mâu thuẫn nghiêm trọng (`CRIT-01`)**: Bảng Mục 2 và Mermaid Mục 9.2 vẽ khác nhau 3 mũi tên; Bảng Mục 2 khiến `Water` & `Ice` yếu toán học (khắc `1`, yếu `2`); còn chữ `Wind` & `Kim` bị nhắc nhầm dù không tồn tại trong 8 hệ.
 * **Phương án:**
-  * **Phương án A:** Giữ nguyên ánh xạ tạm thời sang `Lightning / Dark / Light` trong vòng 8 nguyên tố chuẩn.
-  * **Phương án B (Khuyến nghị):** Giữ trong **hệ 8 Nguyên tố chuẩn** (tránh phình bảng tương khắc), trong đó nhóm du hành vũ trụ (`phi_hanh_gia`, `chien_than`) dùng `Lightning` (năng lượng/laser), thực thể tinh vân (`vu_tru_tinh_van`) dùng `Dark` (hố đen/trọng lực), còn thực thể sao (`ngan_ha`, `chi_ton_vu_tru`) dùng `Light` (ánh sao), kèm Tag phụ `Cosmic Affinity`.
-  * **Phương án C:** Mở rộng bảng nguyên tố từ 8 lên 9 (thêm nguyên tố `Cosmic`).
+  * **Phương án A:** Giữ nguyên bảng Mục 2 cũ (chấp nhận `Water/Ice` yếu hơn các hệ khác).
+  * **Phương án B (Khuyến nghị đã cập nhật):** Giữ **8 Nguyên tố** (ánh xạ tường minh `Space Tech = Lightning`, `Starlight = Light`, `Void/Gravity = Dark`) và **sửa bảng tương khắc thành Vòng Đối Xứng `6 + 2` công bằng tuyệt đối**: `Fire → Ice → Nature → Earth → Lightning → Water → Fire` (mỗi hệ khắc 1, yếu 1) + `Light ↔ Dark` 2 chiều; xóa bỏ từ `Wind`/`Kim` viết nhầm.
+  * **Phương án C:** Mở rộng lên 9 Nguyên tố (thêm `Cosmic`).
 * **Phê duyệt của Chủ dự án:**
   * [ ] Duyệt Phương án A &nbsp;&nbsp; [ ] Duyệt Phương án B &nbsp;&nbsp; [ ] Duyệt Phương án C &nbsp;&nbsp; [ ] Ý kiến khác: `__________`
 
 ---
 
-### DEC-05 — Cầu nối cho 7 Loài Cô Lập 100% (`0` Công thức tạo & `0` Làm bố mẹ)
+### DEC-05 — Cầu nối Cho 7 Loài "Cô Lập" LiveOps (`shared/events.ts`, `shared/liveops.ts`, `community.ts`)
 
-* **Bối cảnh thực tế trong `breeding_matrix.json` & `seed.ts`:** Có đúng **7 loài** không nằm ở đầu vào cũng không nằm ở đầu ra của bất kỳ công thức `BF-001..BF-060` nào:
-  * `epic`: `heo_lan_su_rong`, `heo_may_keo_bong`
-  * `legendary`: `heo_nu_hoang_tra_sua`, `heo_tien_hoa_anh_dao`, `heo_phi_hanh_gia_meo`, `heo_tho_ngoc`, `heo_rong_vang_hoang_hon`
+* **Bối cảnh thực tế trong dữ liệu:** `heo_lan_su_rong`, `heo_tho_ngoc`, `heo_nu_hoang_tra_sua`, `heo_tien_hoa_anh_dao`, `heo_phi_hanh_gia_meo`, `heo_may_keo_bong`, `heo_rong_vang_hoang_hon` có 0 công thức.
+* **Cập nhật Phản biện `HDEX-002`:** Kiểm tra Source Code (`shared/events.ts:L85,96`, `shared/liveops.ts:L384,486-499,680-704`, `server/src/community.ts:L350-359`) chứng minh **cả 7 loài này KHÔNG phải lỗi thiếu công thức, mà là phần thưởng LiveOps có chủ đích** (Sự Kiện Trăng Rằm, Piggy Pass Mùa 1, Gacha Mùa 1 & Mùa 2). Nếu mở công thức lai đại trà `BF-061..067` ngay sẽ phá vỡ doanh thu Pass/Gacha.
 * **Phương án:**
-  * **Phương án A:** Giữ 7 loài này độc quyền Shop / Sự kiện / Gacha (không có công thức lai).
-  * **Phương án B (Khuyến nghị):** Bổ sung **7 công thức Secret Hybrid (`BF-061`–`BF-067` đề xuất)** cho Breeding 2.0 (ví dụ: `tra_sua + tieu_thu → nu_hoang_tra_sua`; `phi_hanh_gia + shiba → phi_hanh_gia_meo`; `trung_thu + tien_hoa_anh_dao / hoac trung_thu + cau_vong → tho_ngoc`; `rong_lua + thai_duong → rong_vang_hoang_hon`) kèm điều kiện xúc tác/Bond để người chơi vẫn có lộ trình hoàn thành 100% HeoDex (`66/66`).
-  * **Phương án C:** Chỉ mở công thức cho 2 loài `epic`, giữ 5 loài `legendary` làm phần thưởng sự kiện.
+  * **Phương án A:** Giữ cô lập vĩnh viễn không bao giờ cho lai (lỗi thời và khóa vĩnh viễn `66/66` HeoDex của người chơi sau).
+  * **Phương án B (Khuyến nghị đã hiệu chỉnh sau `HDEX-002`):** Áp dụng **cơ chế 2 lớp**: (1) **Owned-Parent Breeding**: Ai đã sở hữu từ Event/Pass/Gacha thì được cho con đó làm bố/mẹ truyền Gen (xóa bỏ `parentUses=0`); (2) **Legacy Vault Catalyst**: Chỉ mở công thức lai bí mật sau khi mùa đó kết thúc **`≥1–2` chu kỳ** và bắt buộc dùng Xúc tác hiếm kiếm từ Guild/Boss/Token.
+  * **Phương án C:** Mở lai tạo tự do `BF-061..067` ngay từ GĐ 2 cho tất cả người chơi.
 * **Phê duyệt của Chủ dự án:**
   * [ ] Duyệt Phương án A &nbsp;&nbsp; [ ] Duyệt Phương án B &nbsp;&nbsp; [ ] Duyệt Phương án C &nbsp;&nbsp; [ ] Ý kiến khác: `__________`
 
 ---
 
-### DEC-06 — Xử lý 4 Cặp Bố Mẹ Cạnh Tranh & 7 Đầu Ra Đa Công Thức
+### DEC-06 — Xử lý 4 Cặp Cạnh Tranh, 7 Đầu Ra Đa Công Thức & Chống May Rủi (`Breeding Pity`)
 
-* **Bối cảnh thực tế trong dữ liệu:**
-  * **4 cặp bố mẹ trùng hệt nhau:**
-    1. `heo_sua + heo_xam` → `BF-001` (`heo_panda`, weight `65`) vs `BF-006` (`heo_bang_gia`, weight `50`)
-    2. `heo_nong_dan + heo_socola` → `BF-015` (`heo_trung_thu`, weight `60`) vs `BF-025` (`heo_ca_phe_sua`, weight `60`)
-    3. `heo_hoang_tu + heo_shiba` → `BF-023` (`heo_meo_may_man`, weight `55`) vs `BF-030` (`heo_su_tu_nho`, weight `60`)
-    4. `heo_matcha + heo_vang` → `BF-024` (`heo_banh_macaron`, weight `60`) vs `BF-033` (`heo_hoa_huong_duong`, weight `60`)
-  * **7 đầu ra có 2 công thức:** `heo_tieu_thu` (`BF-005/008`), `heo_bang_gia` (`BF-006/007`), `heo_thien_than` (`BF-009/010`), `heo_trung_thu` (`BF-014/015`), `heo_cau_vong` (`BF-018/019`), `heo_ca_phe_sua` (`BF-025/026`), `heo_hoang_de_banh_quy` (`BF-027/028`).
+* **Bối cảnh thực tế trong dữ liệu:** Có `4` cặp bố mẹ trùng, `7` đầu ra đa công thức, và `server/src/simulation.ts:L331` có tỷ lệ trượt công thức tới **`28%` (`0.72` thường)** hoặc **`8%` (`0.92` có Catalyst `400G`)**.
+* **Cập nhật Phản biện `HDEX-002`:** Đề xuất ở `HDEX-001` dùng thời tiết `snow` hoặc giờ `night/sunset` để khóa công thức sẽ tạo ra rào cản chờ đợi nhân tạo, đi ngược UX chống chờ lâu; đồng thời thiếu cơ chế chống xui cho `8%–28%` trượt ở `simulation.ts`.
 * **Phương án:**
-  * **Phương án A:** Giữ nguyên hiện tại (lấy ngẫu nhiên theo weight), chỉ hiển thị rõ phần trăm trên UI HeoDex 2.0.
-  * **Phương án B (Khuyến nghị):** Giữ toàn bộ 60 công thức cũ nhưng thêm **phân hóa trong Breeding 2.0**: (a) Hiển thị rõ xác suất/tách nhánh 4 cặp trùng bằng điều kiện Thời tiết/Vật phẩm xúc tác; (b) Công thức đa đường khó hơn hoặc tốn Catalyst (`BF-019`, `BF-028`) đảm bảo sàn **IV cao hơn (`A/S`) & giữ Passive quý** từ bố/mẹ.
-  * **Phương án C:** Chỉnh lại 1 trong 2 cặp bố mẹ trùng để mỗi cặp chỉ tạo tối đa 1 loài.
+  * **Phương án A:** Giữ nguyên cơ chế ngẫu nhiên theo weight hiện tại.
+  * **Phương án B (Khuyến nghị đã hiệu chỉnh sau `HDEX-002`):** Giữ đủ 60 công thức luôn mở mọi lúc; biến thời tiết/giờ thành **Soft Bonus (`+15%`)** thay vì khóa cứng; bổ sung **Target Catalyst** (chế từ Zone 3/4 để chọn đích danh nhánh mong muốn trong 4 cặp trùng) + **Breeding Pity (`3` lần — trượt 2 lần cùng công thức thì lần 3 đạt `100%`)**.
+  * **Phương án C:** Sửa đổi cặp bố mẹ trong `breeding_matrix.json` để mỗi cặp chỉ có 1 kết quả duy nhất.
 * **Phê duyệt của Chủ dự án:**
   * [ ] Duyệt Phương án A &nbsp;&nbsp; [ ] Duyệt Phương án B &nbsp;&nbsp; [ ] Duyệt Phương án C &nbsp;&nbsp; [ ] Ý kiến khác: `__________`
 
 ---
 
-### DEC-07 — Cơ chế Cân bằng Chiến đấu & Chống Pay-to-Win (`Team Cost Cap 16`)
+### DEC-07 — Cân Bằng Combat, Lỗi Toán Học `Cost Cap 16` & Khuyết DPS Giai Đoạn Đầu
 
-* **Bối cảnh thực tế trong thiết kế:** Nếu chỉ dùng chỉ số theo độ hiếm (`Common` → `Celestial`), toàn bộ nhóm `Common/Uncommon/Rare` sẽ trở nên vô giá trị trong Combat & Dungeon.
+* **Bối cảnh thực tế trong dữ liệu:** Proposal đặt trần `Team Cost Cap = 16` cho đội hình 4 heo + 6 Combat Roles.
+* **Cập nhật Phản biện `HDEX-002`:**
+  1. `Cost Cap = 16` áp cứng cho mọi nội dung là **lỗi toán học**: `20/66` loài là Mythic (`5–6 Cost`) & Celestial (`6 Cost`), khiến người chơi **không bao giờ xếp được team 4 Tứ Tượng (`21 Cost`) hoặc 4 Celestial (`24 Cost`)**.
+  2. Nhóm `8` loài `common` + `uncommon` đang có **`0/8` loài `Damage Dealer`** (tân thủ thiếu sát thương đầu game).
+  3. Cần chỉnh lại vài Role gán gượng (`heo_chim_canh_cut → Control/Support`, `heo_hoang_de_banh_quy → Support/Tank`, tách `nu_than_anh_sang` khỏi `thien_su`).
+  4. Chưa trả lời việc xử lý heo trùng cấp thấp.
 * **Phương án:**
-  * **Phương án A (Khuyến nghị):** Áp dụng đồng thời 4 trụ cột: (1) Đội hình 4 heo bị giới hạn **Team Cost Cap = 16** (`Common/Uncommon=1–2`, `Rare=2–3`, `Epic=3–4`, `Legendary=5`, `Mythic=5–6`, `Celestial=6`); (2) Nén chênh lệch chỉ số nền `1.35x–1.55x`; (3) **Bond Lv.1–10** tích lũy từ chăm sóc chuồng cộng tới `+20%` chỉ số; (4) Bộ skill tiện ích riêng cho `Common/Rare` (`heo_matcha` giải độc, `heo_nong_dan` chống choáng).
-  * **Phương án B:** Không giới hạn Cost, thay bằng luật từng Dungeon (chỉ cho mang tối đa 1 Celestial hoặc giới hạn bậc tối đa ở ải đầu).
-  * **Phương án C:** Không giới hạn gì, chấp nhận đội hình toàn Celestial mạnh tuyệt đối.
+  * **Phương án A (Khuyến nghị đã cập nhật):** Tách **2 chế độ Combat** (**Tự Do / Raid** không giới hạn Cost để dùng full 4 Tứ Tượng/Celestial + **Thử thách Tuần `Cost Cap 14–16`**); biến `Common/Rare` thành **Lò Rèn Gen (`Gene Forge`)**, thêm **`Duplicate Ascension`** (hợp nhất heo trùng tăng Sao/chiết Passive) + **`Farm Assist`** (2 slot phụ); gán Role tấn công đầu game rõ cho `heo_shiba` / `common`.
+  * **Phương án B:** Áp dụng giới hạn số lượng Celestial tối đa theo cấp ải thay cho `Cost Cap`.
+  * **Phương án C:** Không giới hạn Cost ở bất kỳ đâu, bậc cao thắng tuyệt đối.
 * **Phê duyệt của Chủ dự án:**
   * [ ] Duyệt Phương án A &nbsp;&nbsp; [ ] Duyệt Phương án B &nbsp;&nbsp; [ ] Duyệt Phương án C &nbsp;&nbsp; [ ] Ý kiến khác: `__________`
 
 ---
 
-### DEC-08 — Xử lý 2 Công Thức Làm Giảm Bậc Độ Hiếm (`BF-039`, `BF-043`)
+### DEC-08 — Xử lý 2 Công Thức Giảm Bậc Độ Hiếm (`BF-039`, `BF-043`)
 
-* **Bối cảnh thực tế trong `seed.ts` & `breeding_matrix.json`:**
-  * `BF-039`: `heo_ac_quy` (`epic`) + `heo_vu_tru_tinh_van` (`celestial`) → `heo_phu_thuy` (`epic`) — lấy Celestial đi lai lại rớt về Epic.
-  * `BF-043`: `heo_rong_lua` (`legendary`) + `heo_matcha` (`uncommon`) → `heo_rong_ngoc` (`epic`) — lấy Legendary lai ra Epic.
+* **Bối cảnh thực tế:** `BF-039` (`ac_quy` epic + `vu_tru_tinh_van` celestial → `phu_thuy` epic) và `BF-043` (`rong_lua` legendary + `matcha` uncommon → `rong_ngoc` epic).
+* **Cập nhật Phản biện `HDEX-002`:** Xác nhận phân tích giữ công thức gốc + cảnh báo rõ trên UI + bổ sung công thức phụ cùng bậc (`epic × epic`) là hợp lý, nên giữ nguyên khuyến nghị này.
 * **Phương án:**
-  * **Phương án A:** Giữ nguyên hoàn toàn, không bổ sung công thức phụ.
-  * **Phương án B (Khuyến nghị):** Giữ nguyên `BF-039` và `BF-043` để không làm mất dữ liệu cũ, nhưng trên UI HeoDex 2.0 **cảnh báo rõ Rarity đầu ra thấp hơn bố/mẹ**, đồng thời bổ sung thêm 1 công thức song song cùng bậc (ví dụ `Epic × Epic` phụ tạo `heo_phu_thuy`) để người chơi không phải tốn cooldown `heo_vu_tru_tinh_van` (`celestial`).
-  * **Phương án C:** Nâng Rarity của `heo_phu_thuy` hoặc thay bố mẹ của `BF-039`.
+  * **Phương án A:** Giữ nguyên hoàn toàn không cảnh báo và không thêm công thức phụ.
+  * **Phương án B (Khuyến nghị):** Giữ `BF-039` và `BF-043`, gắn **cảnh báo trực quan** trên UI lai và bổ sung **công thức phụ cùng bậc** để tránh lãng phí cooldown Celestial.
+  * **Phương án C:** Đổi công thức hoặc nâng bậc của `heo_phu_thuy` / `heo_rong_ngoc`.
 * **Phê duyệt của Chủ dự án:**
   * [ ] Duyệt Phương án A &nbsp;&nbsp; [ ] Duyệt Phương án B &nbsp;&nbsp; [ ] Duyệt Phương án C &nbsp;&nbsp; [ ] Ý kiến khác: `__________`
 
 ---
 
-### DEC-09 — Hoàn thiện Tứ Tượng (`FOUR_SYMBOLS`), 16 Loài Cụt Nhánh & Chiến lược Tiến Hóa
+### DEC-09 — Tứ Tượng, 16 Loài Cụt Nhánh & Tách Biệt `Breeding` vs `Awakening`
 
-* **Bối cảnh thực tế trong dữ liệu:** Có **16 loài nút cụt chỉ làm con** (cộng thêm 7 loài cô lập = **23 loài chưa từng làm bố mẹ**). Trong nhóm `FOUR_SYMBOLS`: `BF-060` mới chỉ lấy `heo_huyen_vu + heo_bach_ho` tạo `heo_thai_cuc_than_thu`, còn **`heo_chu_tuoc` (`mythic`) bị cụt nhánh**, và **`heo_hoang_kim_thanh_long` (`celestial`)** đang mang hình ảnh Rồng phương Đông/Thanh Long nhưng gán `Lightning` (truyền thống Thanh Long là Mộc/Lôi) và không tham gia công thức Tứ Tượng.
+* **Bối cảnh thực tế:** Có `16` loài nút cụt chỉ làm con (`heo_chu_tuoc` chưa nối Thái Cực `BF-060`); đề xuất thêm `Shiny/Awakening` & nhánh Boss Catalyst (`Dinosaur`, `Ninja`, `Robot`, `Pirate`).
+* **Cập nhật Phản biện `HDEX-002`:** Cần tách bạch rõ trên tài liệu: **Tiến hóa cùng loài (`Awakening`)** với **Lai tạo loài mới (`Boss Breeding`)** (vì `ho_phach → Dinosaur` hay `shiba → Ninja` sẽ cần asset mới ở tương lai, không phải biến đổi trực tiếp model gốc đã duyệt); đồng thời `BENCH-40` hiện tại đã đạt `434.73 MB JS Heap` nên hiệu ứng `Shiny/Awakening` trong chuồng **chỉ dùng shader rim-tint / badge nhẹ**, không thêm mesh/particle nặng.
 * **Phương án:**
-  * **Phương án A (Khuyến nghị):** (1) Nối gián tiếp `heo_chu_tuoc` & ấn `Thanh Long` thành điều kiện mở khóa sức mạnh tối đa / Passive cộng hưởng của `heo_thai_cuc_than_thu` (`BF-060` hoặc cơ chế Đội hình Tứ Tượng); (2) Khóa **Element chính** cho `heo_hoang_kim_thanh_long` là `Lightning` (phụ `Light/Nature`); (3) Tiến hóa ưu tiên **Awakening / Bond Badge + Combat Form** khi vào trận, **bảo toàn 100% thiết kế đã duyệt trong chuồng nuôi** (đặc biệt V5.2).
-  * **Phương án B:** Chỉ nối thêm công thức lai cho `heo_chu_tuoc`, chưa làm cơ chế Awakening/Form Shift cho các loài khác.
+  * **Phương án A (Khuyến nghị đã cập nhật):** Nối gián tiếp `heo_chu_tuoc` & `Thanh Long` vào cơ chế Cộng hưởng Tứ Tượng (`BF-060`/Team Synergy); tách rạch ròi `Awakening` (nội tại, shader tint nhẹ) vs `Boss Breeding` (mở loài mới khi có Art duyệt sau); bảo toàn 100% V5.2 trong chuồng.
+  * **Phương án B:** Chỉ nối thêm công thức lai cho `heo_chu_tuoc`, chưa làm cơ chế Awakening.
 * **Phê duyệt của Chủ dự án:**
   * [ ] Duyệt Phương án A &nbsp;&nbsp; [ ] Duyệt Phương án B &nbsp;&nbsp; [ ] Ý kiến khác: `__________`
 
 ---
 
-### DEC-10 — Phân biệt Cặp Tên Gần Nhau & Xử lý 7 Loài Procedural-Only trong `HeoDexModal.tsx`
+### DEC-10 — Tên Trùng Lặp, 7 Procedural Commons & Kho Lưu Trữ Heo (`150–200` Slot)
 
-* **Bối cảnh thực tế trong Source Code:**
-  * Có `7` loài Common/Uncommon (`heo_sua`, `heo_dau`, `heo_vang`, `heo_xam`, `heo_cam`, `heo_matcha`, `heo_socola`) hiện chạy 100% bằng hình học procedural (không có `.glb` riêng), còn `53` loài dùng outfit GLB và `6` loài dùng model root/special.
-  * Một số nhóm tên dễ gây hiểu lầm là bậc tiến hóa trực tiếp dù hệ thống hiện tách rời: `tra_sua` vs `nu_hoang_tra_sua` *(cô lập)*; `phi_hanh_gia` vs `phi_hanh_gia_meo` *(cô lập)* vs `vu_tru_tinh_van` vs `ngan_ha`; `thien_than` vs `thien_su` vs `nu_than_anh_sang`.
+* **Bối cảnh thực tế trong Source Code:** `7` loài `Common/Uncommon` chạy procedural-only; một số cặp tên dễ nhầm vai trò; chuồng nuôi giới hạn tối đa `20–40` chỗ.
+* **Cập nhật Phản biện `HDEX-002`:** Nếu triển khai hệ thống Di truyền (cày IV `SS`, giữ Phôi Sạch, giữ Passive) mà chuồng chỉ chứa tối đa `20–40` bé, **chuồng sẽ bị kẹt cứng sau ngày đầu tiên**. Cần **Kho Lưu Trữ Heo (`Pig Sanctuary Storage` — `150–200` chỗ không render 3D)** là điều kiện bắt buộc song hành với GĐ 2; đồng thời sửa `ngoc_bich` sang `Earth` để phân biệt rõ với `ngoc_trai` (`Water`).
 * **Phương án:**
-  * **Phương án A:** Giữ nguyên mô tả cũ trong `seed.ts`, chỉ thêm badge lọc Clan/Element vào `HeoDexModal.tsx`.
-  * **Phương án B (Khuyến nghị):** Giữ nguyên **ID, Tên, SVG/GLB** của toàn bộ 66 loài (không chạm 7 loài procedural trong baseline), bổ sung trường **Lore mở rộng + Nhãn phân vai (`Role Tag`)** trong file metadata mới `shared/heodexMetadata.ts` để tách bạch từng nhân vật trên UI HeoDex 2.0.
+  * **Phương án A:** Giữ nguyên mô tả cũ và giới hạn `20–40` chỗ chuồng hiện tại.
+  * **Phương án B (Khuyến nghị đã cập nhật):** Giữ nguyên toàn bộ `ID/Tên/SVG/GLB` (kể cả `7` procedural), bổ sung **Lore mở rộng + `ngoc_bich=Earth`** trong `shared/heodexMetadata.ts`, và bổ sung **Kho Lưu Trữ Heo (`150–200` slot)** làm hạ tầng bắt buộc trước khi chạy Genetics.
 * **Phê duyệt của Chủ dự án:**
   * [ ] Duyệt Phương án A &nbsp;&nbsp; [ ] Duyệt Phương án B &nbsp;&nbsp; [ ] Ý kiến khác: `__________`
 
 ---
 
-### DEC-11 — Đồng bộ Sai Lệch `hatchSeconds` (`300s` vs `120s`) & `growthSeconds` (11 Loài Đầu)
+### DEC-11 — Đồng bộ `hatchSeconds` (`300s` vs `120s`), `growthSeconds` & Giảm Cooldown Chủ Động
 
-* **Bối cảnh thực tế trong Source Code:**
-  * `breeding/genetics/breeding_matrix.json` ghi `hatchSeconds = 300` cho 8 công thức Rare (`BF-001, 004, 005, 006, 007, 008, 020, 024`), còn `shared/hatchery.ts` đặt `rare = 120` (server dùng `120s`).
-  * `server/src/seed.ts` gán cứng `growthSeconds` cho **11 loài đầu** nhanh gấp `2.5x–6.4x` so với `RARITY_GROWTH_SECONDS` trong `shared/retention.ts` (`panda=170`, `nong_dan=165`, `tieu_thu=175`, `bang_gia=185`, `thien_than=220`, `ac_quy=220`, `phi_hanh_gia=230`, `hoang_tu=240`, `trung_thu=230`, `rong_lua=280`, `than_tai=300` vs bảng chuẩn `420 / 900 / 1800s`).
+* **Bối cảnh thực tế trong Source Code:** `breeding_matrix.json` ghi `300s` (8 công thức Rare) vs `120s` trong `shared/hatchery.ts`; `11` loài đầu trong `seed.ts` nhanh gấp `2.5x–6.4x` so với `47` loài batch sau (`420/900/1800s`).
+* **Cập nhật Phản biện `HDEX-002`:** Ngoài 11 loài đầu, **`47` loài trung–cao cấp còn lại vẫn đang bị chờ `15–60` phút**. Để người chơi không phải ngồi đợi chán, cần kết hợp với tương tác chuồng/nông trại.
 * **Phương án:**
-  * **Phương án A:** Kéo toàn bộ 11 loài đầu về đúng bảng `RARITY_GROWTH_SECONDS` (`420/900/1800s`) cho đồng bộ tuyệt đối (tuy nhiên tân thủ sẽ phải chờ lâu hơn).
-  * **Phương án B (Khuyến nghị):** Giữ nguyên tốc độ nhanh `120s` ấp Rare của `shared/hatchery.ts` và giữ nhịp `growthSeconds` nhanh cho 11 loài đầu để bảo đảm trải nghiệm không bị chờ đợi chán ngán; chỉ sửa file JSON thiết kế `breeding_matrix.json` cho khớp `shared/hatchery.ts` khi bước vào giai đoạn code.
+  * **Phương án A:** Kéo 11 loài đầu về đúng bảng chậm (`420/900/1800s`) của `shared/retention.ts`.
+  * **Phương án B (Khuyến nghị đã cập nhật):** Giữ mốc nhanh `120s` (`shared/hatchery.ts`) & nhịp nhanh của 11 loài đầu; sửa JSON `breeding_matrix.json` khớp runtime; đồng thời bổ sung **cơ chế giảm cooldown/ấp nhanh bằng hành động chủ động** (nông sản Zone 3 chế Thuốc Tăng Tốc, chăm sóc heo trong chuồng).
 * **Phê duyệt của Chủ dự án:**
   * [ ] Duyệt Phương án A &nbsp;&nbsp; [ ] Duyệt Phương án B &nbsp;&nbsp; [ ] Ý kiến khác: `__________`
 
 ---
 
-### DEC-12 — Phạm vi Triển khai & Liên kết Dungeon/Boss Drops trên `Zone 3–6`
+### DEC-12 — Lộ Trình 5 Giai Đoạn & Cổng Chống Siêu Lạm Phát Vàng (`AUD-03`)
 
-* **Bối cảnh thực tế:** Sau giai đoạn thiết kế `HDEX-001`, cần xác định thứ tự triển khai để không ảnh hưởng tính năng chuồng nuôi và tiến độ Stage 4 đang phát triển.
+* **Bối cảnh thực tế:** Tổng Gold Sink cố định toàn game hiện chỉ có **`54.100G`** (`FULL_TEXT_REVIEW_REPORT.md` — `AUD-03 CRITICAL`), trong khi bán 1 con Celestial lãi `~12.000G`.
+* **Cập nhật Phản biện `HDEX-002`:** Proposal `HDEX-001` đề xuất `FORTUNE_FESTIVAL` **cộng thêm Vàng rơi** trong Dungeon — điều này sẽ làm lạm phát `AUD-03` trầm trọng hơn. Cần **cấm cộng thêm Vàng thô ở `FORTUNE_FESTIVAL`** (chuyển sang `+Nguyên liệu Hiếm / Guild Coin`), và chèn **Bước Cân Bằng Gold Sink + Kho Lưu Trữ** làm cổng bắt buộc trước khi mở Genetics/Breeding 2.0.
 * **Phương án:**
-  * **Phương án A (Khuyến nghị):** Triển khai tuần tự 5 Giai đoạn độc lập có cổng kiểm thử riêng: **GĐ 1 (`HeoDex 2.0 UI Read-only`)** → **GĐ 2 (`Genetics & Breeding 2.0`)** → **GĐ 3 (`Bond & Combat Cost 16`)** → **GĐ 4 (`Dungeon/Boss Zone 3–6`)** → **GĐ 5 (`Evolution/Awakening`)**.
-  * **Phương án B:** Gộp GĐ 1 + GĐ 2 thành một đợt triển khai lớn.
+  * **Phương án A (Khuyến nghị đã cập nhật):** Sửa xong các lỗi thiết kế `CRIT-01..08` + bổ sung **Mô phỏng Gold Sink (Khóa Gen / Catalyst / Hợp Nhất)** và **Kho Lưu Trữ** trước GĐ 2; triển khai tuần tự GĐ 1 → GĐ 5 có kiểm thử sau từng chặng.
+  * **Phương án B:** Gộp GĐ 1 + GĐ 2 triển khai ngay khi duyệt.
 * **Phê duyệt của Chủ dự án:**
   * [ ] Duyệt Phương án A &nbsp;&nbsp; [ ] Duyệt Phương án B &nbsp;&nbsp; [ ] Ý kiến khác: `__________`
 
 ---
 
-> **GHI CHÚ DỪNG:** Tài liệu `HEODEX_2.0_DECISION_LOG.md` này là cổng phê duyệt chính thức của nhiệm vụ `HDEX-001`. Mọi công việc lập trình hoặc chỉnh sửa dữ liệu **chỉ được phép bắt đầu sau khi Chủ dự án xác nhận lựa chọn tại các mục `DEC-01` → `DEC-12`**.
+> **GHI CHÚ DỪNG (`READ-ONLY`):** Toàn bộ `12` quyết định `DEC-01` → `DEC-12` đều **giữ nguyên trạng thái `PENDING`** sau khi hoàn thành phản biện `HDEX-002`. Đội ngũ Agent dừng chờ phản hồi và quyết định chính thức từ Chủ dự án.

@@ -6,13 +6,15 @@ Kho lưu trữ **chỉ chứa bộ báo cáo kiểm toán & phân tích thiết 
 
 ---
 
-## Báo Cáo Mới Nhất — HDEX-001: Thiết Kế HeoDex 2.0 (Đầy Đủ 11 Phần + Decision Log)
+## Báo Cáo Mới Nhất — HDEX-002 (Phản Biện Độc Lập) & HDEX-001 (Thiết Kế HeoDex 2.0)
 
-- **[HEODEX_2.0_DESIGN_PROPOSAL.md](./HEODEX_2.0_DESIGN_PROPOSAL.md)** (`HDEX-001` — `~102 KB`, đủ 11 phần & 4 sơ đồ Mermaid) — Thiết kế HeoDex 2.0 đầy đủ: đối chiếu Source Code vs Báo cáo cũ (`DISC-01`–`03`), 11 Gia tộc, 8 Nguyên tố + `Neutral`, Chủ đề đa nhãn (+5 theme tương lai), **bảng 66/66 giống heo (12 cột)** kèm `Confidence`, **đánh giá chi tiết 60/60 công thức lai (`BF-001` → `BF-060`)**, Di truyền 3 tầng, 6 Vai trò chiến đấu phi Pay-to-Win (`Cost Cap 16`), Tiềm năng Tiến hóa, Mâu thuẫn dữ liệu & Lộ trình 5 giai đoạn (`READ-ONLY`, chờ phê duyệt).
-  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/HEODEX_2.0_DESIGN_PROPOSAL.md`
-- **[HEODEX_2.0_DECISION_LOG.md](./HEODEX_2.0_DECISION_LOG.md)** (`HDEX-001` — `~20 KB`) — Hồ sơ **12 quyết định mở (`DEC-01` → `DEC-12`)** kèm bối cảnh Source Code, phương án A/B/C, phân tích ưu/nhược điểm, khuyến nghị kỹ thuật và ô tích phê duyệt dành riêng cho Chủ dự án.
+- **[HEODEX_2.0_REVIEW_REPORT.md](./HEODEX_2.0_REVIEW_REPORT.md)** (`HDEX-002` — `~49 KB`) — **Báo cáo Phản biện & Kiểm định Độc lập HeoDex 2.0**: chỉ ra `CRIT-01`–`08` từ Source Code & 4 báo cáo đầu vào, phản biện 8 câu hỏi thiết kế, kiểm tra nhất quán 66 giống & 60 công thức, đánh giá UX 3 nhóm người chơi, và đề xuất hiệu chỉnh `DEC-01` → `DEC-12` (`READ-ONLY`).
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/HEODEX_2.0_REVIEW_REPORT.md`
+- **[HEODEX_2.0_DECISION_LOG.md](./HEODEX_2.0_DECISION_LOG.md)** (`HDEX-001 + HDEX-002` — `~22 KB`) — Hồ sơ **12 quyết định mở (`DEC-01` → `DEC-12`)** đã cập nhật khuyến nghị phản biện `HDEX-002`, giữ nguyên 100% trạng thái `PENDING` chờ Chủ dự án phê duyệt.
   - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/HEODEX_2.0_DECISION_LOG.md`
-- **[PIG_COLLECTION_REORGANIZATION_AUDIT.md](./PIG_COLLECTION_REORGANIZATION_AUDIT.md)** (`~63 KB`, kèm 3 sơ đồ Mermaid) — Kiểm kê toàn diện **66/66 giống heo**, **60/60 công thức lai tạo (`BF-001` → `BF-060`)**, bản đồ phân loại Gia tộc–Nguyên tố–Chủ đề, 5 cụm trùng lặp, các khoảng trống lai tạo và định hướng mở rộng Chiến đấu / Săn Boss / Dungeon.
+- **[HEODEX_2.0_DESIGN_PROPOSAL.md](./HEODEX_2.0_DESIGN_PROPOSAL.md)** (`HDEX-001` — `~103 KB`, đủ 11 phần & 4 sơ đồ Mermaid) — Thiết kế HeoDex 2.0 gốc: đối chiếu Source Code (`DISC-01`–`03`), 11 Gia tộc, 8 Nguyên tố + `Neutral`, Chủ đề đa nhãn, **bảng 66/66 giống heo (12 cột)**, **60/60 công thức lai (`BF-001` → `BF-060`)**, Di truyền 3 tầng, Combat & Lộ trình 5 giai đoạn.
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/HEODEX_2.0_DESIGN_PROPOSAL.md`
+- **[PIG_COLLECTION_REORGANIZATION_AUDIT.md](./PIG_COLLECTION_REORGANIZATION_AUDIT.md)** (`~63 KB`, kèm 3 sơ đồ Mermaid) — Kiểm kê toàn diện **66/66 giống heo**, **60/60 công thức lai tạo (`BF-001` → `BF-060`)**, bản đồ phân loại Gia tộc–Nguyên tố–Chủ đề, 5 cụm trùng lặp và định hướng Chiến đấu / Săn Boss / Dungeon.
   - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/PIG_COLLECTION_REORGANIZATION_AUDIT.md`
 ---
 

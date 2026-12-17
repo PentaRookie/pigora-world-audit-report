@@ -1,15 +1,24 @@
 ﻿# PIGORA WORLD — Master Game Audit & Gameplay Analysis (L0 Read-Only)
 
-Kho lưu trữ **chỉ chứa bộ báo cáo kiểm toán & phân tích gameplay** phục vụ đánh giá sản phẩm và thiết kế lại **Game Design Document (GDD 2.0)** cho dự án **PIGORA WORLD**.
+Kho lưu trữ **chỉ chứa bộ báo cáo kiểm toán & phân tích thiết kế** phục vụ đánh giá sản phẩm và thiết kế **Game Design Document (GDD 2.0)** cho dự án **PIGORA WORLD**.
 
-> **Lưu ý:** Repo này không chứa mã nguồn game, database hay thông tin cấu hình nội bộ. Mọi dữ liệu kỹ thuật và kinh tế đều được trích xuất khách quan ở mức `L0 – Read-Only Audit` tại mốc commit `c23285d` (+ ghi nhận minh bạch phần đang phát triển `Wave 219` và trạng thái Live).
+> **Lưu ý:** Repo này không chứa mã nguồn game, database hay thông tin cấu hình nội bộ. Mọi dữ liệu kỹ thuật, giống heo, công thức và kinh tế đều được trích xuất khách quan ở mức `READ-ONLY` từ codebase (giữ nguyên `66` giống heo, `60` công thức và Production).
 
 ---
 
-## Bản Đọc Liền Mạch Đầy Đủ Nhất (Khuyên dùng cho Người đọc & ChatGPT)
+## Báo Cáo Mới Nhất — Tái Tổ Chức Hệ Thống 66 Giống Heo & HeoDex 2.0
 
-- **[FULL_TEXT_REVIEW_REPORT.md](./FULL_TEXT_REVIEW_REPORT.md)** (`~76 KB`, 100% văn bản thuần, 0 hình ảnh) — Hợp nhất trọn vẹn 14 phần phân tích chuyên sâu và 4 phụ lục dữ liệu gốc (**66 loài heo**, **60 công thức lai tạo + 9 đề xuất**, **129 API endpoints**, **57 bảng SQLite**).
-  - Link Raw Text (tải/đọc thẳng): `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/FULL_TEXT_REVIEW_REPORT.md`
+- **[HEODEX_2.0_DESIGN_PROPOSAL.md](./HEODEX_2.0_DESIGN_PROPOSAL.md)** (`TASK HDEX-001` — `~66 KB`, kèm 3 sơ đồ Mermaid) — Thiết kế HeoDex 2.0: 11 Gia tộc, 8 Nguyên tố + `Neutral`, Chủ đề đa nhãn, 6 Vai trò chiến đấu, Di truyền Gen, Tiềm năng Tiến hóa, bảng phân loại chi tiết **66/66 giống heo** (kèm mức chắc chắn `High/Medium/Low`) và lộ trình 5 giai đoạn.
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/HEODEX_2.0_DESIGN_PROPOSAL.md`
+- **[PIG_COLLECTION_REORGANIZATION_AUDIT.md](./PIG_COLLECTION_REORGANIZATION_AUDIT.md)** (`~63 KB`, kèm 3 sơ đồ Mermaid) — Kiểm kê toàn diện **66/66 giống heo**, **60/60 công thức lai tạo (`BF-001` → `BF-060`)**, bản đồ phân loại Gia tộc–Nguyên tố–Chủ đề, 5 cụm trùng lặp, các khoảng trống lai tạo và định hướng mở rộng Chiến đấu / Săn Boss / Dungeon.
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/PIG_COLLECTION_REORGANIZATION_AUDIT.md`
+
+---
+
+## Bản Đọc Liền Mạch Toàn Hệ Thống (Text-Only Master Review)
+
+- **[FULL_TEXT_REVIEW_REPORT.md](./FULL_TEXT_REVIEW_REPORT.md)** (`~76 KB`, 100% văn bản thuần, 0 hình ảnh) — Hợp nhất trọn vẹn 14 phần phân tích gameplay/kinh tế/kiến trúc và 4 phụ lục dữ liệu gốc (**66 loài**, **60 công thức + 9 đề xuất**, **129 API endpoints**, **57 bảng SQLite**).
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/FULL_TEXT_REVIEW_REPORT.md`
 
 ---
 

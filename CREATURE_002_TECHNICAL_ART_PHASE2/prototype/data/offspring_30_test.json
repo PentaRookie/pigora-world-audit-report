@@ -1,0 +1,1552 @@
+{
+  "generatedAt": "2026-12-18T08:37:00.236Z",
+  "rigId": "PigoraQuadrupedRig_v1",
+  "parentsCount": 8,
+  "pairsCount": 10,
+  "offspringCount": 30,
+  "rigTestConfigsCount": 5,
+  "combinatoricsAudit": {
+    "creature001FactorCheck": "6*5*4*4*6*10*4*5*5*5 = 14,400,000 (fixes previous 144,000,000 typo)",
+    "phase2TheoreticalGeometry": 262144,
+    "phase2TheoreticalWithCoats": 10485760,
+    "phase2ActuallyGeneratedSamples": 38
+  },
+  "mutationProbabilityAudit": {
+    "perPartRate3PctAcross10Groups": 0.2626,
+    "perCreatureRate3Pct": 0.03
+  },
+  "parents": {
+    "P_HERO_PIG": {
+      "id": "P_HERO_PIG",
+      "name": "Hero Blush Pig",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_pig_cute",
+        "snout": "snout_pig_hero",
+        "body": "body_pig_hero",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_pig_curly",
+        "horns": "horns_none",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_blush_pink",
+        "pattern": "pat_solid",
+        "finish": "matte_clay"
+      },
+      "bloodlines": {
+        "Earth": 100
+      }
+    },
+    "P_DRAGON_EMPEROR": {
+      "id": "P_DRAGON_EMPEROR",
+      "name": "Azure Dragon Sire",
+      "parts": {
+        "head": "head_dragon_cute",
+        "ears": "ears_dragon_fin",
+        "eyes": "eyes_fire_ember",
+        "snout": "snout_dragon_cute",
+        "body": "body_dragon_plush",
+        "legs": "legs_dragon_claw",
+        "tail": "tail_dragon_spade",
+        "horns": "horns_dragon_antler",
+        "special_features": "spec_dragon_wings"
+      },
+      "coat": {
+        "palette": "pal_jade_dragon",
+        "pattern": "pat_scales",
+        "finish": "pearl_scale"
+      },
+      "bloodlines": {
+        "Dragon": 70,
+        "Fire": 30
+      }
+    },
+    "P_ANGEL_BUNNY": {
+      "id": "P_ANGEL_BUNNY",
+      "name": "Seraphim Bunny",
+      "parts": {
+        "head": "head_rabbit_cute",
+        "ears": "ears_rabbit_plush",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_rabbit_button",
+        "body": "body_rabbit_plush",
+        "legs": "legs_rabbit_paw",
+        "tail": "tail_rabbit_puff",
+        "horns": "horns_none",
+        "special_features": "spec_angel_wings"
+      },
+      "coat": {
+        "palette": "pal_cloud_ivory",
+        "pattern": "pat_stars",
+        "finish": "velvet_plush"
+      },
+      "bloodlines": {
+        "Light": 75,
+        "Wind": 25
+      }
+    },
+    "P_FOX_SPIRIT": {
+      "id": "P_FOX_SPIRIT",
+      "name": "Amber Kitsune",
+      "parts": {
+        "head": "head_fox_cute",
+        "ears": "ears_fox_pointed",
+        "eyes": "eyes_fire_ember",
+        "snout": "snout_fox_button",
+        "body": "body_fox_agile",
+        "legs": "legs_fox_paw",
+        "tail": "tail_fox_fluffy",
+        "horns": "horns_none",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_amber_fox",
+        "pattern": "pat_stripes",
+        "finish": "velvet_plush"
+      },
+      "bloodlines": {
+        "Fire": 65,
+        "Nature": 35
+      }
+    },
+    "P_AQUA_UNICORN": {
+      "id": "P_AQUA_UNICORN",
+      "name": "Aqua Pearl Piggy",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_dragon_fin",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_pig_hero",
+        "body": "body_pig_hero",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_dragon_spade",
+        "horns": "horns_unicorn_spiral",
+        "special_features": "spec_water_fins"
+      },
+      "coat": {
+        "palette": "pal_azure_aqua",
+        "pattern": "pat_scales",
+        "finish": "pearl_scale"
+      },
+      "bloodlines": {
+        "Water": 80,
+        "Light": 20
+      }
+    },
+    "P_RAM_GUARDIAN": {
+      "id": "P_RAM_GUARDIAN",
+      "name": "Meadow Ram Piggy",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_pig_cute",
+        "snout": "snout_pig_hero",
+        "body": "body_pig_hero",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_pig_curly",
+        "horns": "horns_ram_curl",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_coral_peach",
+        "pattern": "pat_spots",
+        "finish": "matte_clay"
+      },
+      "bloodlines": {
+        "Earth": 60,
+        "Nature": 40
+      }
+    },
+    "P_NEBULA_FOX": {
+      "id": "P_NEBULA_FOX",
+      "name": "Nebula Shadow Fox",
+      "parts": {
+        "head": "head_fox_cute",
+        "ears": "ears_fox_pointed",
+        "eyes": "eyes_dark_nebula",
+        "snout": "snout_fox_button",
+        "body": "body_fox_agile",
+        "legs": "legs_fox_paw",
+        "tail": "tail_fox_fluffy",
+        "horns": "horns_unicorn_spiral",
+        "special_features": "spec_dragon_wings"
+      },
+      "coat": {
+        "palette": "pal_lavender_mist",
+        "pattern": "pat_stars",
+        "finish": "pearl_scale"
+      },
+      "bloodlines": {
+        "Dark": 70,
+        "Wind": 30
+      }
+    },
+    "P_GOLDEN_DRAGON_PIG": {
+      "id": "P_GOLDEN_DRAGON_PIG",
+      "name": "Solar Piggy",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_pig_hero",
+        "body": "body_dragon_plush",
+        "legs": "legs_dragon_claw",
+        "tail": "tail_dragon_spade",
+        "horns": "horns_dragon_antler",
+        "special_features": "spec_angel_wings"
+      },
+      "coat": {
+        "palette": "pal_celestial_gold",
+        "pattern": "pat_scales",
+        "finish": "pearl_scale"
+      },
+      "bloodlines": {
+        "Dragon": 55,
+        "Light": 45
+      }
+    }
+  },
+  "pairs": [
+    {
+      "pairId": "PAIR-01",
+      "title": "Dragon Emperor x Seraphim Bunny (+Hero Pig Trait)",
+      "parentA": "P_DRAGON_EMPEROR",
+      "parentB": "P_ANGEL_BUNNY",
+      "thirdTemplate": "P_HERO_PIG"
+    },
+    {
+      "pairId": "PAIR-02",
+      "title": "Hero Blush Pig x Azure Dragon Sire",
+      "parentA": "P_HERO_PIG",
+      "parentB": "P_DRAGON_EMPEROR"
+    },
+    {
+      "pairId": "PAIR-03",
+      "title": "Hero Blush Pig x Seraphim Bunny",
+      "parentA": "P_HERO_PIG",
+      "parentB": "P_ANGEL_BUNNY"
+    },
+    {
+      "pairId": "PAIR-04",
+      "title": "Amber Kitsune x Hero Blush Pig",
+      "parentA": "P_FOX_SPIRIT",
+      "parentB": "P_HERO_PIG"
+    },
+    {
+      "pairId": "PAIR-05",
+      "title": "Aqua Pearl Piggy x Azure Dragon Sire",
+      "parentA": "P_AQUA_UNICORN",
+      "parentB": "P_DRAGON_EMPEROR"
+    },
+    {
+      "pairId": "PAIR-06",
+      "title": "Meadow Ram Piggy x Seraphim Bunny",
+      "parentA": "P_RAM_GUARDIAN",
+      "parentB": "P_ANGEL_BUNNY"
+    },
+    {
+      "pairId": "PAIR-07",
+      "title": "Nebula Shadow Fox x Amber Kitsune",
+      "parentA": "P_NEBULA_FOX",
+      "parentB": "P_FOX_SPIRIT"
+    },
+    {
+      "pairId": "PAIR-08",
+      "title": "Solar Piggy x Aqua Pearl Piggy",
+      "parentA": "P_GOLDEN_DRAGON_PIG",
+      "parentB": "P_AQUA_UNICORN"
+    },
+    {
+      "pairId": "PAIR-09",
+      "title": "Nebula Shadow Fox x Meadow Ram Piggy",
+      "parentA": "P_NEBULA_FOX",
+      "parentB": "P_RAM_GUARDIAN"
+    },
+    {
+      "pairId": "PAIR-10",
+      "title": "Solar Piggy x Amber Kitsune",
+      "parentA": "P_GOLDEN_DRAGON_PIG",
+      "parentB": "P_FOX_SPIRIT"
+    }
+  ],
+  "offspring": [
+    {
+      "creatureId": "OFF-01",
+      "pairId": "PAIR-01",
+      "childIndex": 1,
+      "isRequiredHybridShowcase": true,
+      "name": "Azure Seraphim Hop-Pig (Required Showcase)",
+      "parentIds": [
+        "P_DRAGON_EMPEROR",
+        "P_ANGEL_BUNNY"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "Multi-Lineage Hybrid (Dragon Head + Rabbit Ears + Light Eyes + Pig Snout + Rabbit Legs + Angel Wings)",
+      "parts": {
+        "head": "head_dragon_cute",
+        "ears": "ears_rabbit_plush",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_pig_hero",
+        "body": "body_pig_hero",
+        "legs": "legs_rabbit_paw",
+        "tail": "tail_dragon_spade",
+        "horns": "horns_dragon_antler",
+        "special_features": "spec_angel_wings"
+      },
+      "coat": {
+        "palette": "pal_jade_dragon",
+        "pattern": "pat_stars",
+        "finish": "pearl_scale"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Dragon": 48,
+        "Light": 32,
+        "Wind": 20
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-02",
+      "pairId": "PAIR-01",
+      "childIndex": 2,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-01 Offspring #2",
+      "parentIds": [
+        "P_DRAGON_EMPEROR",
+        "P_ANGEL_BUNNY"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "5/9 Parent A traits",
+      "parts": {
+        "head": "head_rabbit_cute",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_fire_ember",
+        "snout": "snout_dragon_cute",
+        "body": "body_dragon_plush",
+        "legs": "legs_dragon_claw",
+        "tail": "tail_rabbit_puff",
+        "horns": "horns_none",
+        "special_features": "spec_dragon_wings"
+      },
+      "coat": {
+        "palette": "pal_jade_dragon",
+        "pattern": "pat_stars",
+        "finish": "velvet_plush"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Dragon": 42,
+        "Light": 37,
+        "Fire": 21
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-03",
+      "pairId": "PAIR-01",
+      "childIndex": 3,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-01 Offspring #3",
+      "parentIds": [
+        "P_DRAGON_EMPEROR",
+        "P_ANGEL_BUNNY"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "2/9 Parent A traits",
+      "parts": {
+        "head": "head_rabbit_cute",
+        "ears": "ears_rabbit_plush",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_dragon_cute",
+        "body": "body_rabbit_plush",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_rabbit_puff",
+        "horns": "horns_none",
+        "special_features": "spec_dragon_wings"
+      },
+      "coat": {
+        "palette": "pal_cloud_ivory",
+        "pattern": "pat_stars",
+        "finish": "pearl_scale"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Light": 52,
+        "Dragon": 28,
+        "Wind": 20
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-04",
+      "pairId": "PAIR-02",
+      "childIndex": 1,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-02 Offspring #1",
+      "parentIds": [
+        "P_HERO_PIG",
+        "P_DRAGON_EMPEROR"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "8/9 Parent A traits",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_pig_cute",
+        "snout": "snout_pig_hero",
+        "body": "body_dragon_plush",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_pig_curly",
+        "horns": "horns_none",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_blush_pink",
+        "pattern": "pat_scales",
+        "finish": "matte_clay"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Earth": 74,
+        "Dragon": 26
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-05",
+      "pairId": "PAIR-02",
+      "childIndex": 2,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-02 Offspring #2",
+      "parentIds": [
+        "P_HERO_PIG",
+        "P_DRAGON_EMPEROR"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "5/9 Parent A traits",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_fire_ember",
+        "snout": "snout_pig_hero",
+        "body": "body_pig_hero",
+        "legs": "legs_dragon_claw",
+        "tail": "tail_dragon_spade",
+        "horns": "horns_dragon_antler",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_blush_pink",
+        "pattern": "pat_solid",
+        "finish": "matte_clay"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Earth": 49,
+        "Dragon": 38,
+        "Fire": 13
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-06",
+      "pairId": "PAIR-02",
+      "childIndex": 3,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-02 Offspring #3",
+      "parentIds": [
+        "P_HERO_PIG",
+        "P_DRAGON_EMPEROR"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "3/9 Parent A traits",
+      "parts": {
+        "head": "head_dragon_cute",
+        "ears": "ears_dragon_fin",
+        "eyes": "eyes_pig_cute",
+        "snout": "snout_pig_hero",
+        "body": "body_dragon_plush",
+        "legs": "legs_dragon_claw",
+        "tail": "tail_pig_curly",
+        "horns": "horns_dragon_antler",
+        "special_features": "spec_dragon_wings"
+      },
+      "coat": {
+        "palette": "pal_jade_dragon",
+        "pattern": "pat_solid",
+        "finish": "matte_clay"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Dragon": 53,
+        "Earth": 31,
+        "Fire": 16
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-07",
+      "pairId": "PAIR-03",
+      "childIndex": 1,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-03 Offspring #1",
+      "parentIds": [
+        "P_HERO_PIG",
+        "P_ANGEL_BUNNY"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "7/9 Parent A traits",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_pig_cute",
+        "snout": "snout_pig_hero",
+        "body": "body_pig_hero",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_rabbit_puff",
+        "horns": "horns_none",
+        "special_features": "spec_angel_wings"
+      },
+      "coat": {
+        "palette": "pal_cloud_ivory",
+        "pattern": "pat_solid",
+        "finish": "matte_clay"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Earth": 60,
+        "Light": 26,
+        "Wind": 14
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-08",
+      "pairId": "PAIR-03",
+      "childIndex": 2,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-03 Offspring #2",
+      "parentIds": [
+        "P_HERO_PIG",
+        "P_ANGEL_BUNNY"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "5/9 Parent A traits",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_rabbit_plush",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_rabbit_button",
+        "body": "body_pig_hero",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_pig_curly",
+        "horns": "horns_none",
+        "special_features": "spec_angel_wings"
+      },
+      "coat": {
+        "palette": "pal_blush_pink",
+        "pattern": "pat_stars",
+        "finish": "velvet_plush"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Earth": 45,
+        "Light": 42,
+        "Wind": 13
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-09",
+      "pairId": "PAIR-03",
+      "childIndex": 3,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-03 Offspring #3",
+      "parentIds": [
+        "P_HERO_PIG",
+        "P_ANGEL_BUNNY"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "4/9 Parent A traits",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_rabbit_plush",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_rabbit_button",
+        "body": "body_rabbit_plush",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_rabbit_puff",
+        "horns": "horns_none",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_blush_pink",
+        "pattern": "pat_stars",
+        "finish": "velvet_plush"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Light": 53,
+        "Earth": 35,
+        "Wind": 12
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-10",
+      "pairId": "PAIR-04",
+      "childIndex": 1,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-04 Offspring #1",
+      "parentIds": [
+        "P_FOX_SPIRIT",
+        "P_HERO_PIG"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "7/9 Parent A traits",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_fox_pointed",
+        "eyes": "eyes_fire_ember",
+        "snout": "snout_fox_button",
+        "body": "body_pig_hero",
+        "legs": "legs_fox_paw",
+        "tail": "tail_fox_fluffy",
+        "horns": "horns_none",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_amber_fox",
+        "pattern": "pat_solid",
+        "finish": "velvet_plush"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Fire": 38,
+        "Earth": 37,
+        "Nature": 25
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-11",
+      "pairId": "PAIR-04",
+      "childIndex": 2,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-04 Offspring #2",
+      "parentIds": [
+        "P_FOX_SPIRIT",
+        "P_HERO_PIG"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "8/9 Parent A traits",
+      "parts": {
+        "head": "head_fox_cute",
+        "ears": "ears_fox_pointed",
+        "eyes": "eyes_fire_ember",
+        "snout": "snout_fox_button",
+        "body": "body_pig_hero",
+        "legs": "legs_fox_paw",
+        "tail": "tail_fox_fluffy",
+        "horns": "horns_none",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_blush_pink",
+        "pattern": "pat_solid",
+        "finish": "velvet_plush"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Earth": 49,
+        "Fire": 31,
+        "Nature": 20
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-12",
+      "pairId": "PAIR-04",
+      "childIndex": 3,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-04 Offspring #3",
+      "parentIds": [
+        "P_FOX_SPIRIT",
+        "P_HERO_PIG"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "5/9 Parent A traits",
+      "parts": {
+        "head": "head_fox_cute",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_fire_ember",
+        "snout": "snout_fox_button",
+        "body": "body_pig_hero",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_pig_curly",
+        "horns": "horns_none",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_blush_pink",
+        "pattern": "pat_stripes",
+        "finish": "matte_clay"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Earth": 74,
+        "Fire": 26
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-13",
+      "pairId": "PAIR-05",
+      "childIndex": 1,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-05 Offspring #1",
+      "parentIds": [
+        "P_AQUA_UNICORN",
+        "P_DRAGON_EMPEROR"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "6/9 Parent A traits",
+      "parts": {
+        "head": "head_dragon_cute",
+        "ears": "ears_dragon_fin",
+        "eyes": "eyes_fire_ember",
+        "snout": "snout_pig_hero",
+        "body": "body_pig_hero",
+        "legs": "legs_dragon_claw",
+        "tail": "tail_dragon_spade",
+        "horns": "horns_unicorn_spiral",
+        "special_features": "spec_water_fins"
+      },
+      "coat": {
+        "palette": "pal_jade_dragon",
+        "pattern": "pat_scales",
+        "finish": "pearl_scale"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Water": 58,
+        "Dragon": 28,
+        "Light": 14
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-14",
+      "pairId": "PAIR-05",
+      "childIndex": 2,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-05 Offspring #2",
+      "parentIds": [
+        "P_AQUA_UNICORN",
+        "P_DRAGON_EMPEROR"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "6/9 Parent A traits",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_dragon_fin",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_dragon_cute",
+        "body": "body_dragon_plush",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_dragon_spade",
+        "horns": "horns_dragon_antler",
+        "special_features": "spec_water_fins"
+      },
+      "coat": {
+        "palette": "pal_jade_dragon",
+        "pattern": "pat_scales",
+        "finish": "pearl_scale"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Water": 57,
+        "Dragon": 43
+      },
+      "validation": {
+        "valid": true,
+        "warnings": [
+          "RULE_HIDE_DRAGON_DORSAL_UNDER_WATER_FINS"
+        ]
+      }
+    },
+    {
+      "creatureId": "OFF-15",
+      "pairId": "PAIR-05",
+      "childIndex": 3,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-05 Offspring #3",
+      "parentIds": [
+        "P_AQUA_UNICORN",
+        "P_DRAGON_EMPEROR"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "4/9 Parent A traits",
+      "parts": {
+        "head": "head_dragon_cute",
+        "ears": "ears_dragon_fin",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_dragon_cute",
+        "body": "body_dragon_plush",
+        "legs": "legs_dragon_claw",
+        "tail": "tail_dragon_spade",
+        "horns": "horns_unicorn_spiral",
+        "special_features": "spec_dragon_wings"
+      },
+      "coat": {
+        "palette": "pal_azure_aqua",
+        "pattern": "pat_scales",
+        "finish": "pearl_scale"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Dragon": 49,
+        "Water": 26,
+        "Fire": 25
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-16",
+      "pairId": "PAIR-06",
+      "childIndex": 1,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-06 Offspring #1",
+      "parentIds": [
+        "P_RAM_GUARDIAN",
+        "P_ANGEL_BUNNY"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "7/9 Parent A traits",
+      "parts": {
+        "head": "head_rabbit_cute",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_pig_cute",
+        "snout": "snout_pig_hero",
+        "body": "body_pig_hero",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_pig_curly",
+        "horns": "horns_ram_curl",
+        "special_features": "spec_angel_wings"
+      },
+      "coat": {
+        "palette": "pal_cloud_ivory",
+        "pattern": "pat_spots",
+        "finish": "matte_clay"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Earth": 42,
+        "Light": 30,
+        "Nature": 28
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-17",
+      "pairId": "PAIR-06",
+      "childIndex": 2,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-06 Offspring #2",
+      "parentIds": [
+        "P_RAM_GUARDIAN",
+        "P_ANGEL_BUNNY"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "5/9 Parent A traits",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_rabbit_plush",
+        "eyes": "eyes_pig_cute",
+        "snout": "snout_rabbit_button",
+        "body": "body_pig_hero",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_pig_curly",
+        "horns": "horns_none",
+        "special_features": "spec_angel_wings"
+      },
+      "coat": {
+        "palette": "pal_coral_peach",
+        "pattern": "pat_stars",
+        "finish": "velvet_plush"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Light": 47,
+        "Earth": 33,
+        "Nature": 20
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-18",
+      "pairId": "PAIR-06",
+      "childIndex": 3,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-06 Offspring #3",
+      "parentIds": [
+        "P_RAM_GUARDIAN",
+        "P_ANGEL_BUNNY"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "3/9 Parent A traits",
+      "parts": {
+        "head": "head_rabbit_cute",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_pig_hero",
+        "body": "body_rabbit_plush",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_rabbit_puff",
+        "horns": "horns_none",
+        "special_features": "spec_angel_wings"
+      },
+      "coat": {
+        "palette": "pal_cloud_ivory",
+        "pattern": "pat_spots",
+        "finish": "velvet_plush"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Light": 65,
+        "Earth": 19,
+        "Wind": 16
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-19",
+      "pairId": "PAIR-07",
+      "childIndex": 1,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-07 Offspring #1",
+      "parentIds": [
+        "P_NEBULA_FOX",
+        "P_FOX_SPIRIT"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "8/9 Parent A traits",
+      "parts": {
+        "head": "head_fox_cute",
+        "ears": "ears_fox_pointed",
+        "eyes": "eyes_dark_nebula",
+        "snout": "snout_fox_button",
+        "body": "body_fox_agile",
+        "legs": "legs_fox_paw",
+        "tail": "tail_fox_fluffy",
+        "horns": "horns_none",
+        "special_features": "spec_dragon_wings"
+      },
+      "coat": {
+        "palette": "pal_amber_fox",
+        "pattern": "pat_stripes",
+        "finish": "velvet_plush"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Dark": 53,
+        "Fire": 28,
+        "Wind": 19
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-20",
+      "pairId": "PAIR-07",
+      "childIndex": 2,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-07 Offspring #2",
+      "parentIds": [
+        "P_NEBULA_FOX",
+        "P_FOX_SPIRIT"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "8/9 Parent A traits",
+      "parts": {
+        "head": "head_fox_cute",
+        "ears": "ears_fox_pointed",
+        "eyes": "eyes_fire_ember",
+        "snout": "snout_fox_button",
+        "body": "body_fox_agile",
+        "legs": "legs_fox_paw",
+        "tail": "tail_fox_fluffy",
+        "horns": "horns_unicorn_spiral",
+        "special_features": "spec_dragon_wings"
+      },
+      "coat": {
+        "palette": "pal_amber_fox",
+        "pattern": "pat_stars",
+        "finish": "velvet_plush"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Fire": 39,
+        "Dark": 38,
+        "Nature": 23
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-21",
+      "pairId": "PAIR-07",
+      "childIndex": 3,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-07 Offspring #3",
+      "parentIds": [
+        "P_NEBULA_FOX",
+        "P_FOX_SPIRIT"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "6/9 Parent A traits",
+      "parts": {
+        "head": "head_fox_cute",
+        "ears": "ears_fox_pointed",
+        "eyes": "eyes_fire_ember",
+        "snout": "snout_fox_button",
+        "body": "body_fox_agile",
+        "legs": "legs_fox_paw",
+        "tail": "tail_fox_fluffy",
+        "horns": "horns_none",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_amber_fox",
+        "pattern": "pat_solid",
+        "finish": "velvet_plush"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Fire": 48,
+        "Nature": 31,
+        "Dark": 21
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-22",
+      "pairId": "PAIR-08",
+      "childIndex": 1,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-08 Offspring #1",
+      "parentIds": [
+        "P_GOLDEN_DRAGON_PIG",
+        "P_AQUA_UNICORN"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "8/9 Parent A traits",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_pig_hero",
+        "body": "body_dragon_plush",
+        "legs": "legs_dragon_claw",
+        "tail": "tail_dragon_spade",
+        "horns": "horns_unicorn_spiral",
+        "special_features": "spec_angel_wings"
+      },
+      "coat": {
+        "palette": "pal_azure_aqua",
+        "pattern": "pat_scales",
+        "finish": "pearl_scale"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Dragon": 37,
+        "Light": 36,
+        "Water": 27
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-23",
+      "pairId": "PAIR-08",
+      "childIndex": 2,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-08 Offspring #2",
+      "parentIds": [
+        "P_GOLDEN_DRAGON_PIG",
+        "P_AQUA_UNICORN"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "6/9 Parent A traits",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_pig_hero",
+        "body": "body_pig_hero",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_dragon_spade",
+        "horns": "horns_dragon_antler",
+        "special_features": "spec_water_fins"
+      },
+      "coat": {
+        "palette": "pal_azure_aqua",
+        "pattern": "pat_scales",
+        "finish": "pearl_scale"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Water": 39,
+        "Light": 32,
+        "Dragon": 29
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-24",
+      "pairId": "PAIR-08",
+      "childIndex": 3,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-08 Offspring #3",
+      "parentIds": [
+        "P_GOLDEN_DRAGON_PIG",
+        "P_AQUA_UNICORN"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "8/9 Parent A traits",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_pig_hero",
+        "body": "body_dragon_plush",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_dragon_spade",
+        "horns": "horns_dragon_antler",
+        "special_features": "spec_angel_wings"
+      },
+      "coat": {
+        "palette": "pal_celestial_gold",
+        "pattern": "pat_scales",
+        "finish": "pearl_scale"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Water": 47,
+        "Light": 32,
+        "Dragon": 21
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-25",
+      "pairId": "PAIR-09",
+      "childIndex": 1,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-09 Offspring #1",
+      "parentIds": [
+        "P_NEBULA_FOX",
+        "P_RAM_GUARDIAN"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "6/9 Parent A traits",
+      "parts": {
+        "head": "head_fox_cute",
+        "ears": "ears_fox_pointed",
+        "eyes": "eyes_dark_nebula",
+        "snout": "snout_pig_hero",
+        "body": "body_fox_agile",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_fox_fluffy",
+        "horns": "horns_ram_curl",
+        "special_features": "spec_dragon_wings"
+      },
+      "coat": {
+        "palette": "pal_lavender_mist",
+        "pattern": "pat_spots",
+        "finish": "matte_clay"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Dark": 52,
+        "Wind": 26,
+        "Earth": 22
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-26",
+      "pairId": "PAIR-09",
+      "childIndex": 2,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-09 Offspring #2",
+      "parentIds": [
+        "P_NEBULA_FOX",
+        "P_RAM_GUARDIAN"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "5/9 Parent A traits",
+      "parts": {
+        "head": "head_fox_cute",
+        "ears": "ears_fox_pointed",
+        "eyes": "eyes_pig_cute",
+        "snout": "snout_fox_button",
+        "body": "body_pig_hero",
+        "legs": "legs_fox_paw",
+        "tail": "tail_pig_curly",
+        "horns": "horns_ram_curl",
+        "special_features": "spec_dragon_wings"
+      },
+      "coat": {
+        "palette": "pal_coral_peach",
+        "pattern": "pat_spots",
+        "finish": "pearl_scale"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Dark": 44,
+        "Earth": 33,
+        "Nature": 23
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-27",
+      "pairId": "PAIR-09",
+      "childIndex": 3,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-09 Offspring #3",
+      "parentIds": [
+        "P_NEBULA_FOX",
+        "P_RAM_GUARDIAN"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "3/9 Parent A traits",
+      "parts": {
+        "head": "head_fox_cute",
+        "ears": "ears_fox_pointed",
+        "eyes": "eyes_pig_cute",
+        "snout": "snout_pig_hero",
+        "body": "body_pig_hero",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_fox_fluffy",
+        "horns": "horns_ram_curl",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_coral_peach",
+        "pattern": "pat_spots",
+        "finish": "pearl_scale"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Earth": 44,
+        "Dark": 29,
+        "Nature": 27
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-28",
+      "pairId": "PAIR-10",
+      "childIndex": 1,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-10 Offspring #1",
+      "parentIds": [
+        "P_GOLDEN_DRAGON_PIG",
+        "P_FOX_SPIRIT"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "4/9 Parent A traits",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_fox_pointed",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_pig_hero",
+        "body": "body_fox_agile",
+        "legs": "legs_fox_paw",
+        "tail": "tail_fox_fluffy",
+        "horns": "horns_dragon_antler",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_amber_fox",
+        "pattern": "pat_scales",
+        "finish": "velvet_plush"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Dragon": 40,
+        "Light": 32,
+        "Fire": 28
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-29",
+      "pairId": "PAIR-10",
+      "childIndex": 2,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-10 Offspring #2",
+      "parentIds": [
+        "P_GOLDEN_DRAGON_PIG",
+        "P_FOX_SPIRIT"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "4/9 Parent A traits",
+      "parts": {
+        "head": "head_fox_cute",
+        "ears": "ears_fox_pointed",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_fox_button",
+        "body": "body_dragon_plush",
+        "legs": "legs_dragon_claw",
+        "tail": "tail_fox_fluffy",
+        "horns": "horns_dragon_antler",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_amber_fox",
+        "pattern": "pat_scales",
+        "finish": "velvet_plush"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Fire": 39,
+        "Dragon": 37,
+        "Light": 24
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    },
+    {
+      "creatureId": "OFF-30",
+      "pairId": "PAIR-10",
+      "childIndex": 3,
+      "isRequiredHybridShowcase": false,
+      "name": "PAIR-10 Offspring #3",
+      "parentIds": [
+        "P_GOLDEN_DRAGON_PIG",
+        "P_FOX_SPIRIT"
+      ],
+      "generation": 1,
+      "inheritanceRatio": "4/9 Parent A traits",
+      "parts": {
+        "head": "head_fox_cute",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_pig_hero",
+        "body": "body_fox_agile",
+        "legs": "legs_fox_paw",
+        "tail": "tail_dragon_spade",
+        "horns": "horns_none",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_celestial_gold",
+        "pattern": "pat_scales",
+        "finish": "velvet_plush"
+      },
+      "cosmetic": null,
+      "bloodlines": {
+        "Fire": 46,
+        "Nature": 27,
+        "Light": 27
+      },
+      "validation": {
+        "valid": true,
+        "warnings": []
+      }
+    }
+  ],
+  "rigTestConfigs": [
+    {
+      "configId": "CFG-1",
+      "label": "Basic Hero Pig",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_pig_cute",
+        "snout": "snout_pig_hero",
+        "body": "body_pig_hero",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_pig_curly",
+        "horns": "horns_none",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_blush_pink",
+        "pattern": "pat_solid",
+        "finish": "matte_clay"
+      },
+      "cosmetic": null
+    },
+    {
+      "configId": "CFG-2",
+      "label": "Horned Ram Pig",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_pig_floppy",
+        "eyes": "eyes_pig_cute",
+        "snout": "snout_pig_hero",
+        "body": "body_pig_hero",
+        "legs": "legs_pig_hoof",
+        "tail": "tail_pig_curly",
+        "horns": "horns_ram_curl",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_coral_peach",
+        "pattern": "pat_spots",
+        "finish": "matte_clay"
+      },
+      "cosmetic": null
+    },
+    {
+      "configId": "CFG-3",
+      "label": "Angel Winged Bunny-Pig",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_rabbit_plush",
+        "eyes": "eyes_pig_cute",
+        "snout": "snout_pig_hero",
+        "body": "body_pig_hero",
+        "legs": "legs_rabbit_paw",
+        "tail": "tail_pig_curly",
+        "horns": "horns_none",
+        "special_features": "spec_angel_wings"
+      },
+      "coat": {
+        "palette": "pal_cloud_ivory",
+        "pattern": "pat_stars",
+        "finish": "velvet_plush"
+      },
+      "cosmetic": null
+    },
+    {
+      "configId": "CFG-4",
+      "label": "Special Tail Fox-Pig",
+      "parts": {
+        "head": "head_pig_hero",
+        "ears": "ears_fox_pointed",
+        "eyes": "eyes_pig_cute",
+        "snout": "snout_pig_hero",
+        "body": "body_pig_hero",
+        "legs": "legs_fox_paw",
+        "tail": "tail_fox_fluffy",
+        "horns": "horns_none",
+        "special_features": "spec_none"
+      },
+      "coat": {
+        "palette": "pal_amber_fox",
+        "pattern": "pat_stripes",
+        "finish": "velvet_plush"
+      },
+      "cosmetic": "cos_royal_crown"
+    },
+    {
+      "configId": "CFG-5",
+      "label": "Required Multi-Lineage Hybrid",
+      "parts": {
+        "head": "head_dragon_cute",
+        "ears": "ears_rabbit_plush",
+        "eyes": "eyes_light_radiant",
+        "snout": "snout_pig_hero",
+        "body": "body_pig_hero",
+        "legs": "legs_rabbit_paw",
+        "tail": "tail_dragon_spade",
+        "horns": "horns_dragon_antler",
+        "special_features": "spec_angel_wings"
+      },
+      "coat": {
+        "palette": "pal_jade_dragon",
+        "pattern": "pat_stars",
+        "finish": "pearl_scale"
+      },
+      "cosmetic": null
+    }
+  ]
+}

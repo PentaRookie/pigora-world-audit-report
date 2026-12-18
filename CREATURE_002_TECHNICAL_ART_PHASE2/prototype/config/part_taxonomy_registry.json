@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0.0",
+  "canonicalRig": {
+    "rigId": "PigoraQuadrupedRig_v1",
+    "rigUrl": "../assets/rig/pigora_quadruped_shared_rig_v1.glb",
+    "boneCount": 27,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Eat",
+      "Sleep",
+      "Sit",
+      "Jump",
+      "Happy",
+      "Attack",
+      "WingFlutter"
+    ]
+  },
+  "taxonomyLayers": {
+    "A_InheritedBodyTraits": {
+      "inherited": true,
+      "categories": ["head", "ears", "eyes", "snout", "body", "legs", "tail", "horns"],
+      "notes": "Strictly anatomical/genetic morphology. Crowns, halos, hats, and glasses are excluded from Layer A."
+    },
+    "B_NaturalSpecialFeatures": {
+      "inherited": true,
+      "categories": ["special_features"],
+      "notes": "Biological wings, fins, and elemental growths only. Separated from Horns to avoid overlap."
+    },
+    "C_CosmeticAccessories": {
+      "inherited": false,
+      "categories": ["cosmetic_accessory"],
+      "notes": "Non-inherited equippable items (crown, halo, glasses, hats). Hidden or socket-toggled by Conflict Rules."
+    },
+    "D_Clothing": {
+      "inherited": false,
+      "categories": ["clothing"],
+      "notes": "Full-body or torso garments (including 53 legacy outfit GLBs). Never enters breeding DNA."
+    },
+    "E_VisualEffects": {
+      "inherited": false,
+      "categories": ["vfx_aura"],
+      "notes": "Additive particles, halos, elemental sparkles independent of genetic anatomy."
+    },
+    "F_SkinCoatMaterials": {
+      "inherited": "palette_and_pattern_inherited_coat_skin_override_cosmetic",
+      "dimensions": ["palette", "pattern", "finish"],
+      "notes": "Separates color palette, pattern texture mask (solid/spots/stripes/scales/stars), and PBR surface finish (matte_clay/velvet_plush/pearl_scale)."
+    }
+  },
+  "coatPalettes": {
+    "pal_blush_pink":    { "label": "Blush Pink Clay",   "tint": "#FFD4DE", "roughness": 0.78, "metalness": 0.00 },
+    "pal_jade_dragon":   { "label": "Jade Dragon",       "tint": "#6EE0BD", "roughness": 0.64, "metalness": 0.04 },
+    "pal_cloud_ivory":   { "label": "Cloud Ivory",       "tint": "#FFF8FC", "roughness": 0.76, "metalness": 0.00 },
+    "pal_amber_fox":     { "label": "Amber Apricot",     "tint": "#FFA86A", "roughness": 0.74, "metalness": 0.00 },
+    "pal_celestial_gold":{ "label": "Celestial Gold",    "tint": "#FFE38C", "roughness": 0.56, "metalness": 0.12 },
+    "pal_lavender_mist": { "label": "Lavender Mist",     "tint": "#DEC8FF", "roughness": 0.74, "metalness": 0.00 },
+    "pal_coral_peach":   { "label": "Coral Peach",       "tint": "#FFACA0", "roughness": 0.76, "metalness": 0.00 },
+    "pal_azure_aqua":    { "label": "Azure Aqua",        "tint": "#84DCFF", "roughness": 0.66, "metalness": 0.02 }
+  },
+  "coatPatterns": {
+    "pat_solid":   { "label": "Solid Matte",    "texture": null },
+    "pat_spots":   { "label": "Milk Spots",     "texture": "../assets/textures/pattern_spots.png" },
+    "pat_stripes": { "label": "Tiger Stripes",  "texture": "../assets/textures/pattern_stripes.png" },
+    "pat_scales":  { "label": "Pearl Scales",   "texture": "../assets/textures/pattern_scales.png" },
+    "pat_stars":   { "label": "Starlight Dust", "texture": "../assets/textures/pattern_stars.png" }
+  },
+  "coatFinishes": {
+    "matte_clay":   { "roughnessScale": 1.00, "metalness": 0.00 },
+    "velvet_plush": { "roughnessScale": 1.08, "metalness": 0.00 },
+    "pearl_scale":  { "roughnessScale": 0.68, "metalness": 0.08 }
+  },
+  "parts": [
+    { "partId": "head_pig_hero", "category": "head", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Head", "scaleRange": [0.92, 1.08], "rotationOffset": [0, 0, 0], "compatibilityRules": { "supportsAllSnouts": true, "supportsAllEyes": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 300, "lod1Tris": 108, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/head_pig_hero_lod0.glb", "lod1Url": "../assets/parts/head_pig_hero_lod1.glb" },
+    { "partId": "head_dragon_cute", "category": "head", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Head", "scaleRange": [0.94, 1.08], "rotationOffset": [0, 0, 0], "compatibilityRules": { "supportsAllSnouts": true, "supportsAllEyes": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 516, "lod1Tris": 204, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/head_dragon_cute_lod0.glb", "lod1Url": "../assets/parts/head_dragon_cute_lod1.glb" },
+    { "partId": "head_rabbit_cute", "category": "head", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Head", "scaleRange": [0.92, 1.06], "rotationOffset": [0, 0, 0], "compatibilityRules": { "supportsAllSnouts": true, "supportsAllEyes": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 300, "lod1Tris": 108, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/head_rabbit_cute_lod0.glb", "lod1Url": "../assets/parts/head_rabbit_cute_lod1.glb" },
+    { "partId": "head_fox_cute", "category": "head", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Head", "scaleRange": [0.92, 1.06], "rotationOffset": [0, 0, 0], "compatibilityRules": { "supportsAllSnouts": true, "supportsAllEyes": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 300, "lod1Tris": 108, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/head_fox_cute_lod0.glb", "lod1Url": "../assets/parts/head_fox_cute_lod1.glb" },
+
+    { "partId": "body_pig_hero", "category": "body", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Chest", "scaleRange": [0.92, 1.12], "rotationOffset": [0, 0, 0], "compatibilityRules": { "supportsAllLegs": true, "supportsAllWings": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 300, "lod1Tris": 108, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/body_pig_hero_lod0.glb", "lod1Url": "../assets/parts/body_pig_hero_lod1.glb" },
+    { "partId": "body_dragon_plush", "category": "body", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Chest", "scaleRange": [0.94, 1.12], "rotationOffset": [0, 0, 0], "compatibilityRules": { "supportsAllLegs": true, "supportsAllWings": true }, "conflictRules": ["spec_water_fins:hide_dorsal_plates"], "lodInfo": { "lod0Tris": 624, "lod1Tris": 252, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/body_dragon_plush_lod0.glb", "lod1Url": "../assets/parts/body_dragon_plush_lod1.glb" },
+    { "partId": "body_rabbit_plush", "category": "body", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Chest", "scaleRange": [0.90, 1.08], "rotationOffset": [0, 0, 0], "compatibilityRules": { "supportsAllLegs": true, "supportsAllWings": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 408, "lod1Tris": 156, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/body_rabbit_plush_lod0.glb", "lod1Url": "../assets/parts/body_rabbit_plush_lod1.glb" },
+    { "partId": "body_fox_agile", "category": "body", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Chest", "scaleRange": [0.90, 1.06], "rotationOffset": [0, 0, 0], "compatibilityRules": { "supportsAllLegs": true, "supportsAllWings": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 408, "lod1Tris": 156, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/body_fox_agile_lod0.glb", "lod1Url": "../assets/parts/body_fox_agile_lod1.glb" },
+
+    { "partId": "ears_pig_floppy", "category": "ears", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Ear_L/R", "scaleRange": [0.90, 1.15], "rotationOffset": [0, 0, 0], "compatibilityRules": { "headClearance": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 432, "lod1Tris": 256, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/ears_pig_floppy_lod0.glb", "lod1Url": "../assets/parts/ears_pig_floppy_lod1.glb" },
+    { "partId": "ears_rabbit_plush", "category": "ears", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Ear_L/R", "scaleRange": [0.90, 1.12], "rotationOffset": [0, 0, 0], "compatibilityRules": { "headClearance": true, "hornClearance": "lateral_socket_safe" }, "conflictRules": ["horns_ram_curl:shift_ears_out_5deg"], "lodInfo": { "lod0Tris": 432, "lod1Tris": 256, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/ears_rabbit_plush_lod0.glb", "lod1Url": "../assets/parts/ears_rabbit_plush_lod1.glb" },
+    { "partId": "ears_fox_pointed", "category": "ears", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Ear_L/R", "scaleRange": [0.90, 1.10], "rotationOffset": [0, 0, 0], "compatibilityRules": { "headClearance": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 432, "lod1Tris": 256, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/ears_fox_pointed_lod0.glb", "lod1Url": "../assets/parts/ears_fox_pointed_lod1.glb" },
+    { "partId": "ears_dragon_fin", "category": "ears", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Ear_L/R", "scaleRange": [0.90, 1.15], "rotationOffset": [0, 0, 0], "compatibilityRules": { "headClearance": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 432, "lod1Tris": 256, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/ears_dragon_fin_lod0.glb", "lod1Url": "../assets/parts/ears_dragon_fin_lod1.glb" },
+
+    { "partId": "eyes_pig_cute", "category": "eyes", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Eye_L/R", "scaleRange": [0.95, 1.05], "rotationOffset": [0, 0, 0], "compatibilityRules": { "snoutNonOcclusion": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 432, "lod1Tris": 216, "switchDistM": 9.0 }, "materialType": "eye", "lod0Url": "../assets/parts/eyes_pig_cute_lod0.glb", "lod1Url": "../assets/parts/eyes_pig_cute_lod1.glb" },
+    { "partId": "eyes_light_radiant", "category": "eyes", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Eye_L/R", "scaleRange": [0.95, 1.05], "rotationOffset": [0, 0, 0], "compatibilityRules": { "snoutNonOcclusion": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 432, "lod1Tris": 216, "switchDistM": 9.0 }, "materialType": "eye", "lod0Url": "../assets/parts/eyes_light_radiant_lod0.glb", "lod1Url": "../assets/parts/eyes_light_radiant_lod1.glb" },
+    { "partId": "eyes_fire_ember", "category": "eyes", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Eye_L/R", "scaleRange": [0.95, 1.05], "rotationOffset": [0, 0, 0], "compatibilityRules": { "snoutNonOcclusion": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 432, "lod1Tris": 216, "switchDistM": 9.0 }, "materialType": "eye", "lod0Url": "../assets/parts/eyes_fire_ember_lod0.glb", "lod1Url": "../assets/parts/eyes_fire_ember_lod1.glb" },
+    { "partId": "eyes_dark_nebula", "category": "eyes", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Eye_L/R", "scaleRange": [0.95, 1.05], "rotationOffset": [0, 0, 0], "compatibilityRules": { "snoutNonOcclusion": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 432, "lod1Tris": 216, "switchDistM": 9.0 }, "materialType": "eye", "lod0Url": "../assets/parts/eyes_dark_nebula_lod0.glb", "lod1Url": "../assets/parts/eyes_dark_nebula_lod1.glb" },
+
+    { "partId": "snout_pig_hero", "category": "snout", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Snout", "scaleRange": [0.92, 1.08], "rotationOffset": [0, 0, 0], "compatibilityRules": { "eyeNonOcclusion": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 216, "lod1Tris": 108, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/snout_pig_hero_lod0.glb", "lod1Url": "../assets/parts/snout_pig_hero_lod1.glb" },
+    { "partId": "snout_dragon_cute", "category": "snout", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Snout", "scaleRange": [0.92, 1.08], "rotationOffset": [0, 0, 0], "compatibilityRules": { "eyeNonOcclusion": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 216, "lod1Tris": 108, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/snout_dragon_cute_lod0.glb", "lod1Url": "../assets/parts/snout_dragon_cute_lod1.glb" },
+    { "partId": "snout_rabbit_button", "category": "snout", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Snout", "scaleRange": [0.95, 1.05], "rotationOffset": [0, 0, 0], "compatibilityRules": { "eyeNonOcclusion": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 216, "lod1Tris": 108, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/snout_rabbit_button_lod0.glb", "lod1Url": "../assets/parts/snout_rabbit_button_lod1.glb" },
+    { "partId": "snout_fox_button", "category": "snout", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Snout", "scaleRange": [0.95, 1.05], "rotationOffset": [0, 0, 0], "compatibilityRules": { "eyeNonOcclusion": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 216, "lod1Tris": 108, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/snout_fox_button_lod0.glb", "lod1Url": "../assets/parts/snout_fox_button_lod1.glb" },
+
+    { "partId": "legs_pig_hoof", "category": "legs", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Leg_Quad_4", "scaleRange": [0.95, 1.05], "rotationOffset": [0, 0, 0], "compatibilityRules": { "groundPlaneY0": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 528, "lod1Tris": 320, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/legs_pig_hoof_lod0.glb", "lod1Url": "../assets/parts/legs_pig_hoof_lod1.glb" },
+    { "partId": "legs_rabbit_paw", "category": "legs", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Leg_Quad_4", "scaleRange": [0.95, 1.05], "rotationOffset": [0, 0, 0], "compatibilityRules": { "groundPlaneY0": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 528, "lod1Tris": 320, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/legs_rabbit_paw_lod0.glb", "lod1Url": "../assets/parts/legs_rabbit_paw_lod1.glb" },
+    { "partId": "legs_dragon_claw", "category": "legs", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Leg_Quad_4", "scaleRange": [0.95, 1.05], "rotationOffset": [0, 0, 0], "compatibilityRules": { "groundPlaneY0": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 1104, "lod1Tris": 896, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/legs_dragon_claw_lod0.glb", "lod1Url": "../assets/parts/legs_dragon_claw_lod1.glb" },
+    { "partId": "legs_fox_paw", "category": "legs", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Leg_Quad_4", "scaleRange": [0.95, 1.05], "rotationOffset": [0, 0, 0], "compatibilityRules": { "groundPlaneY0": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 528, "lod1Tris": 320, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/legs_fox_paw_lod0.glb", "lod1Url": "../assets/parts/legs_fox_paw_lod1.glb" },
+
+    { "partId": "tail_pig_curly", "category": "tail", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Tail_01..03", "scaleRange": [0.90, 1.15], "rotationOffset": [0, 0, 0], "compatibilityRules": { "pelvisClearance": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 720, "lod1Tris": 480, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/tail_pig_curly_lod0.glb", "lod1Url": "../assets/parts/tail_pig_curly_lod1.glb" },
+    { "partId": "tail_fox_fluffy", "category": "tail", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Tail_01..03", "scaleRange": [0.90, 1.15], "rotationOffset": [0, 0, 0], "compatibilityRules": { "pelvisClearance": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 240, "lod1Tris": 144, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/tail_fox_fluffy_lod0.glb", "lod1Url": "../assets/parts/tail_fox_fluffy_lod1.glb" },
+    { "partId": "tail_dragon_spade", "category": "tail", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Tail_01..03", "scaleRange": [0.90, 1.15], "rotationOffset": [0, 0, 0], "compatibilityRules": { "pelvisClearance": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 348, "lod1Tris": 192, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/tail_dragon_spade_lod0.glb", "lod1Url": "../assets/parts/tail_dragon_spade_lod1.glb" },
+    { "partId": "tail_rabbit_puff", "category": "tail", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Tail_01..03", "scaleRange": [0.90, 1.15], "rotationOffset": [0, 0, 0], "compatibilityRules": { "pelvisClearance": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 192, "lod1Tris": 108, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/tail_rabbit_puff_lod0.glb", "lod1Url": "../assets/parts/tail_rabbit_puff_lod1.glb" },
+
+    { "partId": "horns_none", "category": "horns", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Horn_Socket", "scaleRange": [1.0, 1.0], "rotationOffset": [0, 0, 0], "compatibilityRules": {}, "conflictRules": [], "lodInfo": { "lod0Tris": 0, "lod1Tris": 0, "switchDistM": 9.0 }, "materialType": "none", "lod0Url": null, "lod1Url": null },
+    { "partId": "horns_dragon_antler", "category": "horns", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Horn_Socket", "scaleRange": [0.90, 1.10], "rotationOffset": [0, 0, 0], "compatibilityRules": { "anatomicalHornOnly": true }, "conflictRules": ["cosmetic_hat_replaces_crown"], "lodInfo": { "lod0Tris": 312, "lod1Tris": 224, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/horns_dragon_antler_lod0.glb", "lod1Url": "../assets/parts/horns_dragon_antler_lod1.glb" },
+    { "partId": "horns_ram_curl", "category": "horns", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Horn_Socket", "scaleRange": [0.90, 1.10], "rotationOffset": [0, 0, 0], "compatibilityRules": { "anatomicalHornOnly": true }, "conflictRules": ["ears_rabbit_plush:shift_ears_out_5deg"], "lodInfo": { "lod0Tris": 504, "lod1Tris": 320, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/horns_ram_curl_lod0.glb", "lod1Url": "../assets/parts/horns_ram_curl_lod1.glb" },
+    { "partId": "horns_unicorn_spiral", "category": "horns", "layer": "A_InheritedBodyTraits", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Horn_Socket", "scaleRange": [0.90, 1.10], "rotationOffset": [0, 0, 0], "compatibilityRules": { "anatomicalHornOnly": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 108, "lod1Tris": 64, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/horns_unicorn_spiral_lod0.glb", "lod1Url": "../assets/parts/horns_unicorn_spiral_lod1.glb" },
+
+    { "partId": "spec_none", "category": "special_features", "layer": "B_NaturalSpecialFeatures", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Wing_L/R_01", "scaleRange": [1.0, 1.0], "rotationOffset": [0, 0, 0], "compatibilityRules": {}, "conflictRules": [], "lodInfo": { "lod0Tris": 0, "lod1Tris": 0, "switchDistM": 9.0 }, "materialType": "none", "lod0Url": null, "lod1Url": null },
+    { "partId": "spec_angel_wings", "category": "special_features", "layer": "B_NaturalSpecialFeatures", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Wing_L/R_01", "scaleRange": [0.95, 1.15], "rotationOffset": [0, 0, 0], "compatibilityRules": { "biologicalWingOnly": true, "torsoClearanceXMin": 0.23 }, "conflictRules": [], "lodInfo": { "lod0Tris": 864, "lod1Tris": 384, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/spec_angel_wings_lod0.glb", "lod1Url": "../assets/parts/spec_angel_wings_lod1.glb" },
+    { "partId": "spec_dragon_wings", "category": "special_features", "layer": "B_NaturalSpecialFeatures", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Wing_L/R_01", "scaleRange": [0.95, 1.15], "rotationOffset": [0, 0, 0], "compatibilityRules": { "biologicalWingOnly": true, "torsoClearanceXMin": 0.23 }, "conflictRules": [], "lodInfo": { "lod0Tris": 312, "lod1Tris": 192, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/spec_dragon_wings_lod0.glb", "lod1Url": "../assets/parts/spec_dragon_wings_lod1.glb" },
+    { "partId": "spec_water_fins", "category": "special_features", "layer": "B_NaturalSpecialFeatures", "inherited": true, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Chest/Spine", "scaleRange": [0.95, 1.10], "rotationOffset": [0, 0, 0], "compatibilityRules": { "biologicalFinOnly": true }, "conflictRules": ["body_dragon_plush:hide_dorsal_plates"], "lodInfo": { "lod0Tris": 324, "lod1Tris": 144, "switchDistM": 9.0 }, "materialType": "coat", "lod0Url": "../assets/parts/spec_water_fins_lod0.glb", "lod1Url": "../assets/parts/spec_water_fins_lod1.glb" },
+
+    { "partId": "cos_royal_crown", "category": "cosmetic_accessory", "layer": "C_CosmeticAccessories", "inherited": false, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Horn_Socket", "scaleRange": [0.95, 1.05], "rotationOffset": [0, 0, 0], "compatibilityRules": { "nonGeneticEquip": true }, "conflictRules": ["horns_unicorn_spiral:offset_crown_back_0.06"], "lodInfo": { "lod0Tris": 448, "lod1Tris": 448, "switchDistM": 9.0 }, "materialType": "cosmetic", "lod0Url": "../assets/parts/cos_royal_crown_lod0.glb", "lod1Url": "../assets/parts/cos_royal_crown_lod1.glb" },
+    { "partId": "cos_star_halo", "category": "cosmetic_accessory", "layer": "C_CosmeticAccessories", "inherited": false, "compatibleRig": "PigoraQuadrupedRig_v1", "socket": "Horn_Socket", "scaleRange": [0.95, 1.05], "rotationOffset": [0, 0, 0], "compatibilityRules": { "nonGeneticEquip": true }, "conflictRules": [], "lodInfo": { "lod0Tris": 272, "lod1Tris": 272, "switchDistM": 9.0 }, "materialType": "cosmetic", "lod0Url": "../assets/parts/cos_star_halo_lod0.glb", "lod1Url": "../assets/parts/cos_star_halo_lod1.glb" }
+  ]
+}

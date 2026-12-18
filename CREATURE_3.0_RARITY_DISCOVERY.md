@@ -7,7 +7,7 @@
 
 ## 1. Nguyên tắc Tối thượng: Không Đánh Đồng Số Tổ Hợp với Độ Hiếm
 
-Với `44` bộ phận ở prototype đã tạo ra `6×5×4×4×6×10×4×5×5×5 = 144.000.000` tổ hợp lý thuyết. Nếu gọi mọi tổ hợp lạ là "Siêu Hiếm", độ hiếm sẽ mất toàn bộ giá trị. Vì vậy hệ thống **tách bạch tuyệt đối 4 khái niệm**:
+Với `44` bộ phận ở prototype đã tạo ra `6×5×4×4×6×10×4×5×5×5 = 14.400.000` tổ hợp lý thuyết *(Errata từ `CREATURE-002`: đã đính chính lỗi đánh máy `144.000.000` cũ thành đúng `14.400.000`; đây là trần tổ hợp lý thuyết, không phải số lượng tổ hợp hợp lệ hoặc đã sinh thực tế)*. Nếu gọi mọi tổ hợp lạ là "Siêu Hiếm", độ hiếm sẽ mất toàn bộ giá trị. Vì vậy hệ thống **tách bạch tuyệt đối 4 khái niệm**:
 
 | Khái niệm | Bản chất & Cách Xác Định | Có tự động quyết định thắng thua Combat không? |
 | :--- | :--- | :---: |

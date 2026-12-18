@@ -11,7 +11,7 @@ Thay vì thiết kế từng loài hoàn chỉnh, mỗi bản cập nhật bổ 
 
 | Giai đoạn | Huyết tộc | Bộ phận (`10` nhóm) | Kỹ năng & Form | Tổng Tổ hợp Hình thể Lý thuyết | Tác động Kinh tế / Vận hành |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Prototype Hiện tại** | `8` (`Earth`..`Dragon`) | `44` GLB + `10` Coats (`54`) | `10 × 5` + `2` Forms | **`144.000.000`** (`6×5×4×4×6×10×4×5×5×5`) | Vận hành mượt trên WebGL (`< 2 MB` tải ban đầu) |
+| **Prototype Hiện tại** | `8` (`Earth`..`Dragon`) | `44` GLB + `10` Coats (`54`) | `10 × 5` + `2` Forms | **`14.400.000`** *(tổ hợp lý thuyết `6×5×4×4×6×10×4×5×5×5`; đã đính chính errata từ `144.000.000`)* | Vận hành mượt trên WebGL (`< 2 MB` tải ban đầu) |
 | **GĐ 1 (`100` thành phần)** | `8–10` (+`Ice`, `Electric`) | `~10/nhóm` (`100` parts) | `12 × 5` + `4` Forms | **`10^10` (`10 tỷ`)** | Chỉ tăng ~`6–8 MB` tổng kho asset trên CDN (tải theo nhu cầu) |
 | **GĐ 2 (`500` thành phần)** | `12–14` (+`Demon`, `Phoenix`) | `~50/nhóm` (`500` parts) | `16 × 5` + `8` Forms | **`~9.7 × 10^16`** | Bắt buộc dùng **Texture Atlas + KTX2 + LRU Cache `<= 40` bộ đang hiện** |
 | **GĐ 3 (`1.000+` thành phần)** | `16+` | `~100/nhóm` (`1.000+` parts) | `20+ × 5` + `12+` Forms | **`10^20+`** | Bắt buộc chuẩn hóa **LOD0/LOD1/LOD2** & **Skinning Merge** |

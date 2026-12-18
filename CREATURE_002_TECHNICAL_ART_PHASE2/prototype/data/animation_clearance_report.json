@@ -1,0 +1,512 @@
+{
+  "generatedAt": "2026-12-18T08:44:33.752Z",
+  "clipCount": 10,
+  "configCount": 5,
+  "checks": [
+    {
+      "configId": "CFG-1",
+      "label": "Basic Hero Pig",
+      "clip": "Attack",
+      "minFootY": -0.0199,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-1",
+      "label": "Basic Hero Pig",
+      "clip": "Eat",
+      "minFootY": -0.0213,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-1",
+      "label": "Basic Hero Pig",
+      "clip": "Happy",
+      "minFootY": -0.0133,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-1",
+      "label": "Basic Hero Pig",
+      "clip": "Idle",
+      "minFootY": -0.0026,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-1",
+      "label": "Basic Hero Pig",
+      "clip": "Jump",
+      "minFootY": -0.0015,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-1",
+      "label": "Basic Hero Pig",
+      "clip": "Run",
+      "minFootY": -0.0082,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-1",
+      "label": "Basic Hero Pig",
+      "clip": "Sit",
+      "minFootY": 0.0591,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-1",
+      "label": "Basic Hero Pig",
+      "clip": "Sleep",
+      "minFootY": 0.0133,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-1",
+      "label": "Basic Hero Pig",
+      "clip": "Walk",
+      "minFootY": -0.0015,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-1",
+      "label": "Basic Hero Pig",
+      "clip": "WingFlutter",
+      "minFootY": 0.0496,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-2",
+      "label": "Horned Ram Pig",
+      "clip": "Attack",
+      "minFootY": -0.0199,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-2",
+      "label": "Horned Ram Pig",
+      "clip": "Eat",
+      "minFootY": -0.0213,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-2",
+      "label": "Horned Ram Pig",
+      "clip": "Happy",
+      "minFootY": -0.0133,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-2",
+      "label": "Horned Ram Pig",
+      "clip": "Idle",
+      "minFootY": -0.0026,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-2",
+      "label": "Horned Ram Pig",
+      "clip": "Jump",
+      "minFootY": -0.0015,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-2",
+      "label": "Horned Ram Pig",
+      "clip": "Run",
+      "minFootY": -0.0082,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-2",
+      "label": "Horned Ram Pig",
+      "clip": "Sit",
+      "minFootY": 0.0591,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-2",
+      "label": "Horned Ram Pig",
+      "clip": "Sleep",
+      "minFootY": 0.0133,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-2",
+      "label": "Horned Ram Pig",
+      "clip": "Walk",
+      "minFootY": -0.0015,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-2",
+      "label": "Horned Ram Pig",
+      "clip": "WingFlutter",
+      "minFootY": 0.0496,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-3",
+      "label": "Angel Winged Bunny-Pig",
+      "clip": "Attack",
+      "minFootY": -0.0197,
+      "wingClearanceM": 0.0447,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-3",
+      "label": "Angel Winged Bunny-Pig",
+      "clip": "Eat",
+      "minFootY": -0.0221,
+      "wingClearanceM": 0.0475,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-3",
+      "label": "Angel Winged Bunny-Pig",
+      "clip": "Happy",
+      "minFootY": -0.015,
+      "wingClearanceM": 0.0194,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-3",
+      "label": "Angel Winged Bunny-Pig",
+      "clip": "Idle",
+      "minFootY": -0.0025,
+      "wingClearanceM": 0.0455,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-3",
+      "label": "Angel Winged Bunny-Pig",
+      "clip": "Jump",
+      "minFootY": -0.002,
+      "wingClearanceM": 0.0448,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-3",
+      "label": "Angel Winged Bunny-Pig",
+      "clip": "Run",
+      "minFootY": -0.0084,
+      "wingClearanceM": 0.0451,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-3",
+      "label": "Angel Winged Bunny-Pig",
+      "clip": "Sit",
+      "minFootY": 0.0677,
+      "wingClearanceM": 0.0501,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-3",
+      "label": "Angel Winged Bunny-Pig",
+      "clip": "Sleep",
+      "minFootY": 0.0122,
+      "wingClearanceM": 0.0458,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-3",
+      "label": "Angel Winged Bunny-Pig",
+      "clip": "Walk",
+      "minFootY": -0.002,
+      "wingClearanceM": 0.0346,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-3",
+      "label": "Angel Winged Bunny-Pig",
+      "clip": "WingFlutter",
+      "minFootY": 0.0601,
+      "wingClearanceM": 0.0438,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-4",
+      "label": "Special Tail Fox-Pig",
+      "clip": "Attack",
+      "minFootY": -0.0196,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-4",
+      "label": "Special Tail Fox-Pig",
+      "clip": "Eat",
+      "minFootY": -0.0205,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-4",
+      "label": "Special Tail Fox-Pig",
+      "clip": "Happy",
+      "minFootY": -0.0129,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-4",
+      "label": "Special Tail Fox-Pig",
+      "clip": "Idle",
+      "minFootY": -0.0024,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-4",
+      "label": "Special Tail Fox-Pig",
+      "clip": "Jump",
+      "minFootY": -0.0013,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-4",
+      "label": "Special Tail Fox-Pig",
+      "clip": "Run",
+      "minFootY": -0.008,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-4",
+      "label": "Special Tail Fox-Pig",
+      "clip": "Sit",
+      "minFootY": 0.061,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-4",
+      "label": "Special Tail Fox-Pig",
+      "clip": "Sleep",
+      "minFootY": 0.0154,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-4",
+      "label": "Special Tail Fox-Pig",
+      "clip": "Walk",
+      "minFootY": -0.0013,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-4",
+      "label": "Special Tail Fox-Pig",
+      "clip": "WingFlutter",
+      "minFootY": 0.0504,
+      "wingClearanceM": null,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-5",
+      "label": "Required Multi-Lineage Hybrid",
+      "clip": "Attack",
+      "minFootY": -0.0197,
+      "wingClearanceM": 0.0447,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-5",
+      "label": "Required Multi-Lineage Hybrid",
+      "clip": "Eat",
+      "minFootY": -0.0221,
+      "wingClearanceM": 0.0475,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-5",
+      "label": "Required Multi-Lineage Hybrid",
+      "clip": "Happy",
+      "minFootY": -0.015,
+      "wingClearanceM": 0.0194,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-5",
+      "label": "Required Multi-Lineage Hybrid",
+      "clip": "Idle",
+      "minFootY": -0.0025,
+      "wingClearanceM": 0.0455,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-5",
+      "label": "Required Multi-Lineage Hybrid",
+      "clip": "Jump",
+      "minFootY": -0.002,
+      "wingClearanceM": 0.0448,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-5",
+      "label": "Required Multi-Lineage Hybrid",
+      "clip": "Run",
+      "minFootY": -0.0084,
+      "wingClearanceM": 0.0451,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-5",
+      "label": "Required Multi-Lineage Hybrid",
+      "clip": "Sit",
+      "minFootY": 0.0677,
+      "wingClearanceM": 0.0501,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-5",
+      "label": "Required Multi-Lineage Hybrid",
+      "clip": "Sleep",
+      "minFootY": 0.0122,
+      "wingClearanceM": 0.0458,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-5",
+      "label": "Required Multi-Lineage Hybrid",
+      "clip": "Walk",
+      "minFootY": -0.002,
+      "wingClearanceM": 0.0346,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    },
+    {
+      "configId": "CFG-5",
+      "label": "Required Multi-Lineage Hybrid",
+      "clip": "WingFlutter",
+      "minFootY": 0.0601,
+      "wingClearanceM": 0.0438,
+      "footPass": true,
+      "wingPass": true,
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "totalChecks": 50,
+    "passed": 50,
+    "failed": 0
+  }
+}

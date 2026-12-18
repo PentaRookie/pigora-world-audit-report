@@ -1,0 +1,1010 @@
+{
+  "head_pig_hero": {
+    "lod0": {
+      "vertices": 274,
+      "quads": 270,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.294,
+      "file": "head_pig_hero_lod0.glb",
+      "fileSizeBytes": 230768,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 124,
+      "quads": 120,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.294,
+      "file": "head_pig_hero_lod1.glb",
+      "fileSizeBytes": 219360,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "head_dragon_cute": {
+    "lod0": {
+      "vertices": 386,
+      "quads": 378,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.296,
+      "file": "head_dragon_cute_lod0.glb",
+      "fileSizeBytes": 239240,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 176,
+      "quads": 168,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.296,
+      "file": "head_dragon_cute_lod1.glb",
+      "fileSizeBytes": 223276,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "head_rabbit_cute": {
+    "lod0": {
+      "vertices": 274,
+      "quads": 270,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.296,
+      "file": "head_rabbit_cute_lod0.glb",
+      "fileSizeBytes": 230776,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 124,
+      "quads": 120,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.296,
+      "file": "head_rabbit_cute_lod1.glb",
+      "fileSizeBytes": 219368,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "head_fox_cute": {
+    "lod0": {
+      "vertices": 274,
+      "quads": 270,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.3,
+      "file": "head_fox_cute_lod0.glb",
+      "fileSizeBytes": 230768,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 124,
+      "quads": 120,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.3,
+      "file": "head_fox_cute_lod1.glb",
+      "fileSizeBytes": 219364,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "body_pig_hero": {
+    "lod0": {
+      "vertices": 218,
+      "quads": 216,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.033,
+      "file": "body_pig_hero_lod0.glb",
+      "fileSizeBytes": 226536,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 98,
+      "quads": 96,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.033,
+      "file": "body_pig_hero_lod1.glb",
+      "fileSizeBytes": 217408,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "body_dragon_plush": {
+    "lod0": {
+      "vertices": 386,
+      "quads": 378,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.031,
+      "file": "body_dragon_plush_lod0.glb",
+      "fileSizeBytes": 239244,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 176,
+      "quads": 168,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.031,
+      "file": "body_dragon_plush_lod1.glb",
+      "fileSizeBytes": 223280,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "body_rabbit_plush": {
+    "lod0": {
+      "vertices": 274,
+      "quads": 270,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.037,
+      "file": "body_rabbit_plush_lod0.glb",
+      "fileSizeBytes": 230780,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 124,
+      "quads": 120,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.037,
+      "file": "body_rabbit_plush_lod1.glb",
+      "fileSizeBytes": 219372,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "body_fox_agile": {
+    "lod0": {
+      "vertices": 274,
+      "quads": 270,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.043,
+      "file": "body_fox_agile_lod0.glb",
+      "fileSizeBytes": 230768,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 124,
+      "quads": 120,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.043,
+      "file": "body_fox_agile_lod1.glb",
+      "fileSizeBytes": 219360,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "ears_pig_floppy": {
+    "lod0": {
+      "vertices": 112,
+      "quads": 108,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.5967,
+      "file": "ears_pig_floppy_lod0.glb",
+      "fileSizeBytes": 229208,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 68,
+      "quads": 64,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.5967,
+      "file": "ears_pig_floppy_lod1.glb",
+      "fileSizeBytes": 221892,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "ears_rabbit_plush": {
+    "lod0": {
+      "vertices": 112,
+      "quads": 108,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.683,
+      "file": "ears_rabbit_plush_lod0.glb",
+      "fileSizeBytes": 224348,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 68,
+      "quads": 64,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.6833,
+      "file": "ears_rabbit_plush_lod1.glb",
+      "fileSizeBytes": 220488,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "ears_fox_pointed": {
+    "lod0": {
+      "vertices": 112,
+      "quads": 108,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.6663,
+      "file": "ears_fox_pointed_lod0.glb",
+      "fileSizeBytes": 223832,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 68,
+      "quads": 64,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.6671,
+      "file": "ears_fox_pointed_lod1.glb",
+      "fileSizeBytes": 220232,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "ears_dragon_fin": {
+    "lod0": {
+      "vertices": 112,
+      "quads": 108,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.5834,
+      "file": "ears_dragon_fin_lod0.glb",
+      "fileSizeBytes": 228696,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 68,
+      "quads": 64,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.5832,
+      "file": "ears_dragon_fin_lod1.glb",
+      "fileSizeBytes": 221000,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "eyes_pig_cute": {
+    "lod0": {
+      "vertices": 468,
+      "quads": 456,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.4904,
+      "file": "eyes_pig_cute_lod0.glb",
+      "fileSizeBytes": 45404,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 216,
+      "quads": 204,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.4927,
+      "file": "eyes_pig_cute_lod1.glb",
+      "fileSizeBytes": 26248,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "eyes_light_radiant": {
+    "lod0": {
+      "vertices": 468,
+      "quads": 456,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.4904,
+      "file": "eyes_light_radiant_lod0.glb",
+      "fileSizeBytes": 45416,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 216,
+      "quads": 204,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.4927,
+      "file": "eyes_light_radiant_lod1.glb",
+      "fileSizeBytes": 26256,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "eyes_fire_ember": {
+    "lod0": {
+      "vertices": 468,
+      "quads": 456,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.4904,
+      "file": "eyes_fire_ember_lod0.glb",
+      "fileSizeBytes": 45408,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 216,
+      "quads": 204,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.4927,
+      "file": "eyes_fire_ember_lod1.glb",
+      "fileSizeBytes": 26252,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "eyes_dark_nebula": {
+    "lod0": {
+      "vertices": 468,
+      "quads": 456,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.4904,
+      "file": "eyes_dark_nebula_lod0.glb",
+      "fileSizeBytes": 45412,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 216,
+      "quads": 204,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.4927,
+      "file": "eyes_dark_nebula_lod1.glb",
+      "fileSizeBytes": 26252,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "snout_pig_hero": {
+    "lod0": {
+      "vertices": 98,
+      "quads": 96,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.448,
+      "file": "snout_pig_hero_lod0.glb",
+      "fileSizeBytes": 217404,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 56,
+      "quads": 54,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.4509,
+      "file": "snout_pig_hero_lod1.glb",
+      "fileSizeBytes": 214208,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "snout_dragon_cute": {
+    "lod0": {
+      "vertices": 98,
+      "quads": 96,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.442,
+      "file": "snout_dragon_cute_lod0.glb",
+      "fileSizeBytes": 217412,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 56,
+      "quads": 54,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.4452,
+      "file": "snout_dragon_cute_lod1.glb",
+      "fileSizeBytes": 214212,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "snout_rabbit_button": {
+    "lod0": {
+      "vertices": 98,
+      "quads": 96,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.483,
+      "file": "snout_rabbit_button_lod0.glb",
+      "fileSizeBytes": 217416,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 56,
+      "quads": 54,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.4845,
+      "file": "snout_rabbit_button_lod1.glb",
+      "fileSizeBytes": 214220,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "snout_fox_button": {
+    "lod0": {
+      "vertices": 98,
+      "quads": 96,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.483,
+      "file": "snout_fox_button_lod0.glb",
+      "fileSizeBytes": 217408,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 56,
+      "quads": 54,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.4845,
+      "file": "snout_fox_button_lod1.glb",
+      "fileSizeBytes": 214212,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "legs_pig_hoof": {
+    "lod0": {
+      "vertices": 272,
+      "quads": 264,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": -0.0015,
+      "file": "legs_pig_hoof_lod0.glb",
+      "fileSizeBytes": 230568,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 168,
+      "quads": 160,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": -0.0015,
+      "file": "legs_pig_hoof_lod1.glb",
+      "fileSizeBytes": 222660,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "legs_rabbit_paw": {
+    "lod0": {
+      "vertices": 272,
+      "quads": 264,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": -0.002,
+      "file": "legs_rabbit_paw_lod0.glb",
+      "fileSizeBytes": 230576,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 168,
+      "quads": 160,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": -0.002,
+      "file": "legs_rabbit_paw_lod1.glb",
+      "fileSizeBytes": 222668,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "legs_dragon_claw": {
+    "lod0": {
+      "vertices": 584,
+      "quads": 552,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": -0.0018,
+      "file": "legs_dragon_claw_lod0.glb",
+      "fileSizeBytes": 254004,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 480,
+      "quads": 448,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": -0.0018,
+      "file": "legs_dragon_claw_lod1.glb",
+      "fileSizeBytes": 246100,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "legs_fox_paw": {
+    "lod0": {
+      "vertices": 272,
+      "quads": 264,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": -0.0013,
+      "file": "legs_fox_paw_lod0.glb",
+      "fileSizeBytes": 230572,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 168,
+      "quads": 160,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": -0.0013,
+      "file": "legs_fox_paw_lod1.glb",
+      "fileSizeBytes": 222664,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "tail_pig_curly": {
+    "lod0": {
+      "vertices": 164,
+      "quads": 162,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.2566,
+      "file": "tail_pig_curly_lod0.glb",
+      "fileSizeBytes": 222432,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 106,
+      "quads": 104,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.2566,
+      "file": "tail_pig_curly_lod1.glb",
+      "fileSizeBytes": 218020,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "tail_fox_fluffy": {
+    "lod0": {
+      "vertices": 68,
+      "quads": 66,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.2333,
+      "file": "tail_fox_fluffy_lod0.glb",
+      "fileSizeBytes": 215124,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 42,
+      "quads": 40,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.2333,
+      "file": "tail_fox_fluffy_lod1.glb",
+      "fileSizeBytes": 213148,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "tail_dragon_spade": {
+    "lod0": {
+      "vertices": 124,
+      "quads": 120,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.2151,
+      "file": "tail_dragon_spade_lod0.glb",
+      "fileSizeBytes": 219372,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 68,
+      "quads": 64,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.2151,
+      "file": "tail_dragon_spade_lod1.glb",
+      "fileSizeBytes": 215104,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "tail_rabbit_puff": {
+    "lod0": {
+      "vertices": 98,
+      "quads": 96,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.176,
+      "file": "tail_rabbit_puff_lod0.glb",
+      "fileSizeBytes": 217412,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 56,
+      "quads": 54,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.1816,
+      "file": "tail_rabbit_puff_lod1.glb",
+      "fileSizeBytes": 214212,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "horns_dragon_antler": {
+    "lod0": {
+      "vertices": 164,
+      "quads": 156,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.6955,
+      "file": "horns_dragon_antler_lod0.glb",
+      "fileSizeBytes": 222368,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 120,
+      "quads": 112,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.6952,
+      "file": "horns_dragon_antler_lod1.glb",
+      "fileSizeBytes": 219020,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "horns_ram_curl": {
+    "lod0": {
+      "vertices": 256,
+      "quads": 252,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.6121,
+      "file": "horns_ram_curl_lod0.glb",
+      "fileSizeBytes": 229404,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 164,
+      "quads": 160,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.6121,
+      "file": "horns_ram_curl_lod1.glb",
+      "fileSizeBytes": 222408,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "horns_unicorn_spiral": {
+    "lod0": {
+      "vertices": 56,
+      "quads": 54,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.7022,
+      "file": "horns_unicorn_spiral_lod0.glb",
+      "fileSizeBytes": 214220,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 34,
+      "quads": 32,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.7022,
+      "file": "horns_unicorn_spiral_lod1.glb",
+      "fileSizeBytes": 212548,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "spec_angel_wings": {
+    "lod0": {
+      "vertices": 360,
+      "quads": 348,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.2817,
+      "file": "spec_angel_wings_lod0.glb",
+      "fileSizeBytes": 237212,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 188,
+      "quads": 176,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.2817,
+      "file": "spec_angel_wings_lod1.glb",
+      "fileSizeBytes": 224136,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "spec_dragon_wings": {
+    "lod0": {
+      "vertices": 164,
+      "quads": 156,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.3023,
+      "file": "spec_dragon_wings_lod0.glb",
+      "fileSizeBytes": 222364,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 104,
+      "quads": 96,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.3038,
+      "file": "spec_dragon_wings_lod1.glb",
+      "fileSizeBytes": 217800,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "spec_water_fins": {
+    "lod0": {
+      "vertices": 168,
+      "quads": 162,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.3232,
+      "file": "spec_water_fins_lod0.glb",
+      "fileSizeBytes": 222688,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 78,
+      "quads": 72,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.322,
+      "file": "spec_water_fins_lod1.glb",
+      "fileSizeBytes": 215836,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "cos_royal_crown": {
+    "lod0": {
+      "vertices": 236,
+      "quads": 224,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.709,
+      "file": "cos_royal_crown_lod0.glb",
+      "fileSizeBytes": 64052,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 236,
+      "quads": 224,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.709,
+      "file": "cos_royal_crown_lod1.glb",
+      "fileSizeBytes": 64052,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  },
+  "cos_star_halo": {
+    "lod0": {
+      "vertices": 138,
+      "quads": 136,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.827,
+      "file": "cos_star_halo_lod0.glb",
+      "fileSizeBytes": 56716,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    },
+    "lod1": {
+      "vertices": 138,
+      "quads": 136,
+      "tris": 0,
+      "ngons": 0,
+      "nonManifoldEdges": 0,
+      "minZ_floor": 0.827,
+      "file": "cos_star_halo_lod1.glb",
+      "fileSizeBytes": 56716,
+      "bones": 27,
+      "hasPrimitiveCone": false,
+      "hasPrimitiveCylinder": false
+    }
+  }
+}

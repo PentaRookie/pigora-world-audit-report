@@ -1,0 +1,130 @@
+{
+  "version": "creature-3.0-registry-v1",
+  "coordinateConvention": "glTF Y-up (+X left/right, +Y up, +Z forward)",
+  "sockets": {
+    "body":    { "pos": [0, 0.44, 0],     "rot": [0, 0, 0], "scale": [1, 1, 1] },
+    "head":    { "pos": [0, 0.58, 0.33],  "rot": [0, 0, 0], "scale": [1, 1, 1] },
+    "ears":    { "pos": [0, 0.0, 0.0],    "rot": [0, 0, 0], "scale": [1, 1, 1], "parentSocket": "head" },
+    "eyes":    { "pos": [0, 0.04, 0.255], "rot": [0, 0, 0], "scale": [1, 1, 1], "parentSocket": "head" },
+    "snout":   { "pos": [0, -0.055, 0.255],"rot": [0, 0, 0], "scale": [1, 1, 1], "parentSocket": "head" },
+    "horns":   { "pos": [0, 0.22, 0.0],   "rot": [0, 0, 0], "scale": [1, 1, 1], "parentSocket": "head" },
+    "legs":    { "pos": [0, -0.22, 0.0],  "rot": [0, 0, 0], "scale": [1, 1, 1], "parentSocket": "body" },
+    "tail":    { "pos": [0, 0.04, -0.34], "rot": [0, 0, 0], "scale": [1, 1, 1], "parentSocket": "body" },
+    "special": { "pos": [0, 0.16, -0.06], "rot": [0, 0, 0], "scale": [1, 1, 1], "parentSocket": "body" }
+  },
+  "conflictRules": [
+    { "id": "RULE_LION_HEAD_EAR_OFFSET", "if": { "head": "head_lion" }, "adjust": { "ears": { "pos": [0, 0.04, 0.03], "scale": [0.92, 0.92, 0.92] } } },
+    { "id": "RULE_DRAGON_BODY_WINGS_BACK", "if": { "body": "body_dragon", "special": ["spec_angel_wings", "spec_dragon_wings"] }, "adjust": { "special": { "pos": [0, 0.18, -0.10], "scale": [1.08, 1.08, 1.08] } } },
+    { "id": "RULE_RABBIT_EARS_HALO", "if": { "ears": "ears_rabbit", "horns": "horns_halo" }, "adjust": { "horns": { "pos": [0, 0.34, -0.04] } } },
+    { "id": "RULE_SNOUT_FOX_ON_PIG", "if": { "head": "head_pig", "snout": "snout_fox" }, "adjust": { "snout": { "pos": [0, -0.04, 0.23], "scale": [1.05, 1.05, 1.05] } } }
+  ],
+  "bodyPartCategories": {
+    "head": [
+      { "id": "head_pig", "name": "Đầu Heo Tròn", "rarity": "common", "glb": "./assets/parts/head_pig.glb", "tags": ["pig", "cute"], "visualPriority": 10 },
+      { "id": "head_dragon", "name": "Đầu Rồng Thần", "rarity": "epic", "glb": "./assets/parts/head_dragon.glb", "tags": ["dragon", "scaled"], "visualPriority": 10 },
+      { "id": "head_rabbit", "name": "Đầu Thỏ Ngọc", "rarity": "rare", "glb": "./assets/parts/head_rabbit.glb", "tags": ["rabbit", "cute"], "visualPriority": 10 },
+      { "id": "head_fox", "name": "Đầu Hồ Ly", "rarity": "epic", "glb": "./assets/parts/head_fox.glb", "tags": ["fox", "mystic"], "visualPriority": 10 },
+      { "id": "head_lion", "name": "Đầu Sư Tử Bờm", "rarity": "legendary", "glb": "./assets/parts/head_lion.glb", "tags": ["lion", "royal"], "visualPriority": 10 },
+      { "id": "head_angel", "name": "Đầu Thiên Sứ", "rarity": "legendary", "glb": "./assets/parts/head_angel.glb", "tags": ["angel", "radiant"], "visualPriority": 10 }
+    ],
+    "ears": [
+      { "id": "ears_pig", "name": "Tai Heo Cụp", "rarity": "common", "glb": "./assets/parts/ears_pig.glb", "tags": ["pig"] },
+      { "id": "ears_dragon", "name": "Vây Tai Rồng", "rarity": "epic", "glb": "./assets/parts/ears_dragon.glb", "tags": ["dragon"] },
+      { "id": "ears_rabbit", "name": "Tai Thỏ Dài", "rarity": "rare", "glb": "./assets/parts/ears_rabbit.glb", "tags": ["rabbit"] },
+      { "id": "ears_fox", "name": "Tai Cáo Nhọn", "rarity": "rare", "glb": "./assets/parts/ears_fox.glb", "tags": ["fox"] },
+      { "id": "ears_lion", "name": "Tai Sư Tử Tròn", "rarity": "uncommon", "glb": "./assets/parts/ears_lion.glb", "tags": ["lion"] }
+    ],
+    "eyes": [
+      { "id": "eyes_cute", "name": "Mắt Đen Long Lanh", "rarity": "common", "glb": "./assets/parts/eyes_cute.glb", "tags": ["cute"] },
+      { "id": "eyes_fire", "name": "Mắt Lửa Rực", "rarity": "epic", "glb": "./assets/parts/eyes_fire.glb", "tags": ["fire", "fierce"] },
+      { "id": "eyes_light", "name": "Mắt Ánh Sáng", "rarity": "legendary", "glb": "./assets/parts/eyes_light.glb", "tags": ["light", "angel"] },
+      { "id": "eyes_dark", "name": "Mắt Hư Không Tím", "rarity": "mythic", "glb": "./assets/parts/eyes_dark.glb", "tags": ["dark", "mystic"] }
+    ],
+    "snout": [
+      { "id": "snout_pig", "name": "Mõm Heo Hồng", "rarity": "common", "glb": "./assets/parts/snout_pig.glb", "tags": ["pig"] },
+      { "id": "snout_dragon", "name": "Mõm Rồng Uy Nghi", "rarity": "epic", "glb": "./assets/parts/snout_dragon.glb", "tags": ["dragon"] },
+      { "id": "snout_fox", "name": "Mõm Hồ Ly Nhọn", "rarity": "rare", "glb": "./assets/parts/snout_fox.glb", "tags": ["fox"] },
+      { "id": "snout_lion", "name": "Mõm Sư Tử", "rarity": "uncommon", "glb": "./assets/parts/snout_lion.glb", "tags": ["lion"] }
+    ],
+    "body": [
+      { "id": "body_pig", "name": "Thân Heo Mũm Mĩm", "rarity": "common", "glb": "./assets/parts/body_pig.glb", "tags": ["pig"] },
+      { "id": "body_dragon", "name": "Thân Rồng Vảy Lưng", "rarity": "epic", "glb": "./assets/parts/body_dragon.glb", "tags": ["dragon"] },
+      { "id": "body_rabbit", "name": "Thân Thỏ Nhỏ Nhắn", "rarity": "rare", "glb": "./assets/parts/body_rabbit.glb", "tags": ["rabbit"] },
+      { "id": "body_fox", "name": "Thân Hồ Ly Uyển Chuyển", "rarity": "epic", "glb": "./assets/parts/body_fox.glb", "tags": ["fox"] },
+      { "id": "body_lion", "name": "Thân Sư Tử Bờm Ngực", "rarity": "legendary", "glb": "./assets/parts/body_lion.glb", "tags": ["lion"] },
+      { "id": "body_angel", "name": "Thân Thiên Sứ Đai Vàng", "rarity": "legendary", "glb": "./assets/parts/body_angel.glb", "tags": ["angel"] }
+    ],
+    "coat": [
+      { "id": "coat_pink", "name": "Da Hồng Phấn", "rarity": "common", "hex": "#f5b7c7" },
+      { "id": "coat_white", "name": "Lông Trắng Tuyết", "rarity": "rare", "hex": "#faf7ff" },
+      { "id": "coat_jade_scale", "name": "Vảy Rồng Ngọc Bích", "rarity": "epic", "hex": "#34b88f" },
+      { "id": "coat_gold_scale", "name": "Vảy Vàng Hoàng Kim", "rarity": "legendary", "hex": "#f4c44e" },
+      { "id": "coat_crimson", "name": "Lông Đỏ Rực Lửa", "rarity": "epic", "hex": "#eb5e42" },
+      { "id": "coat_azure", "name": "Xanh Biển Sâu", "rarity": "rare", "hex": "#4aa8eb" },
+      { "id": "coat_midnight", "name": "Hắc Ảnh Tím Đêm", "rarity": "mythic", "hex": "#4b3869" },
+      { "id": "coat_emerald", "name": "Lá Rừng Ngọc Lục", "rarity": "uncommon", "hex": "#62bf6e" },
+      { "id": "coat_amber", "name": "Hổ Phách Nắng Vàng", "rarity": "rare", "hex": "#e69e3a" },
+      { "id": "coat_aurora", "name": "Sắc Cực Quang (Hiếm)", "rarity": "celestial", "hex": "#a8e6ff" }
+    ],
+    "legs": [
+      { "id": "legs_pig", "name": "Chân Móng Guốc", "rarity": "common", "glb": "./assets/parts/legs_pig.glb", "tags": ["pig"] },
+      { "id": "legs_dragon", "name": "Chân Vuốt Rồng", "rarity": "epic", "glb": "./assets/parts/legs_dragon.glb", "tags": ["dragon"] },
+      { "id": "legs_rabbit", "name": "Chân Thỏ Nhanh Nhẹn", "rarity": "rare", "glb": "./assets/parts/legs_rabbit.glb", "tags": ["rabbit"] },
+      { "id": "legs_lion", "name": "Chân Sư Tử Mạnh Mẽ", "rarity": "uncommon", "glb": "./assets/parts/legs_lion.glb", "tags": ["lion"] }
+    ],
+    "tail": [
+      { "id": "tail_pig", "name": "Đuôi Xoắn Heo", "rarity": "common", "glb": "./assets/parts/tail_pig.glb", "tags": ["pig"] },
+      { "id": "tail_dragon", "name": "Đuôi Rồng Mũi Tên", "rarity": "epic", "glb": "./assets/parts/tail_dragon.glb", "tags": ["dragon"] },
+      { "id": "tail_fox", "name": "Đuôi Cáo Đa Vĩ", "rarity": "legendary", "glb": "./assets/parts/tail_fox.glb", "tags": ["fox"] },
+      { "id": "tail_lion", "name": "Đuôi Sư Tử Chùm", "rarity": "rare", "glb": "./assets/parts/tail_lion.glb", "tags": ["lion"] },
+      { "id": "tail_rabbit", "name": "Đuôi Bông Tròn", "rarity": "uncommon", "glb": "./assets/parts/tail_rabbit.glb", "tags": ["rabbit"] }
+    ],
+    "horns": [
+      { "id": "horns_none", "name": "Không Sừng", "rarity": "common", "glb": "./assets/parts/horns_none.glb", "tags": ["clean"] },
+      { "id": "horns_dragon", "name": "Sừng Rồng Vàng", "rarity": "epic", "glb": "./assets/parts/horns_dragon.glb", "tags": ["dragon"] },
+      { "id": "horns_crown", "name": "Vương Miện Hoàng Gia", "rarity": "legendary", "glb": "./assets/parts/horns_crown.glb", "tags": ["royal"] },
+      { "id": "horns_halo", "name": "Hào Quang Thiên Sứ", "rarity": "celestial", "glb": "./assets/parts/horns_halo.glb", "tags": ["angel", "light"] },
+      { "id": "horns_unicorn", "name": "Sừng Kỳ Lân Pha Lê", "rarity": "mythic", "glb": "./assets/parts/horns_unicorn.glb", "tags": ["light", "mystic"] }
+    ],
+    "special": [
+      { "id": "spec_none", "name": "Không Phụ Kiện Lưng", "rarity": "common", "glb": "./assets/parts/spec_none.glb", "tags": ["clean"] },
+      { "id": "spec_dragon_wings", "name": "Cánh Rồng Màng Ngọc", "rarity": "legendary", "glb": "./assets/parts/spec_dragon_wings.glb", "tags": ["dragon", "wings"] },
+      { "id": "spec_angel_wings", "name": "Cánh Thiên Sứ Lông Vũ", "rarity": "legendary", "glb": "./assets/parts/spec_angel_wings.glb", "tags": ["angel", "wings"] },
+      { "id": "spec_water_fins", "name": "Vây Lưng Hải Lưu", "rarity": "rare", "glb": "./assets/parts/spec_water_fins.glb", "tags": ["water"] },
+      { "id": "spec_crystal_spikes", "name": "Gai Tinh Thể Ám", "rarity": "mythic", "glb": "./assets/parts/spec_crystal_spikes.glb", "tags": ["dark", "earth"] }
+    ]
+  },
+  "bloodlines": [
+    { "id": "Earth",  "name": "Địa Huyết (Earth)",      "color": "#c98b4b", "vfx": "stone_shield",  "skillGroup": ["earthquake", "shield"] },
+    { "id": "Water",  "name": "Thủy Huyết (Water)",     "color": "#3ca9f0", "vfx": "tidal_ripple",  "skillGroup": ["water_magic", "healing"] },
+    { "id": "Fire",   "name": "Hỏa Huyết (Fire)",       "color": "#f05a36", "vfx": "ember_aura",    "skillGroup": ["fireball", "enhancement"] },
+    { "id": "Wind",   "name": "Phong Huyết (Wind)",     "color": "#6ce0b8", "vfx": "zephyr_swirl",  "skillGroup": ["wind_blade", "teleport"] },
+    { "id": "Light",  "name": "Quang Huyết (Light)",    "color": "#ffe26a", "vfx": "radiant_halo",  "skillGroup": ["healing", "shield"] },
+    { "id": "Dark",   "name": "Ám Huyết (Dark)",        "color": "#8b4ce6", "vfx": "shadow_mist",   "skillGroup": ["poison", "teleport"] },
+    { "id": "Nature", "name": "Mộc Huyết (Nature)",     "color": "#5ec962", "vfx": "leaf_bloom",    "skillGroup": ["healing", "summoning"] },
+    { "id": "Dragon", "name": "Long Huyết (Dragon)",    "color": "#f5b82e", "vfx": "dragon_crest",  "skillGroup": ["fireball", "enhancement", "summoning"] }
+  ],
+  "skills": [
+    { "id": "fireball",    "name": "Fireball",    "bloodline": "Fire",   "role": "Burst DPS", "maxLv": 5 },
+    { "id": "water_magic", "name": "Water Magic", "bloodline": "Water",  "role": "Control / AoE", "maxLv": 5 },
+    { "id": "earthquake",  "name": "Earthquake",  "bloodline": "Earth",  "role": "Frontline Stun", "maxLv": 5 },
+    { "id": "wind_blade",  "name": "Wind Blade",  "bloodline": "Wind",   "role": "High-SPD Slash", "maxLv": 5 },
+    { "id": "healing",     "name": "Healing",     "bloodline": "Light",  "role": "Healer", "maxLv": 5 },
+    { "id": "shield",      "name": "Shield",      "bloodline": "Earth",  "role": "Tank Barrier", "maxLv": 5 },
+    { "id": "teleport",    "name": "Teleport",    "bloodline": "Wind",   "role": "Dodge / Reposition", "maxLv": 5 },
+    { "id": "poison",      "name": "Poison",      "bloodline": "Dark",   "role": "DoT Anti-Heal", "maxLv": 5 },
+    { "id": "enhancement", "name": "Enhancement", "bloodline": "Dragon", "role": "Team Buff", "maxLv": 5 },
+    { "id": "summoning",   "name": "Summoning",   "bloodline": "Nature", "role": "Companion Assist", "maxLv": 5 }
+  ],
+  "forms": [
+    { "id": "base",          "name": "Hình Thái Gốc (Modular)", "sourceType": "MODULAR_ASSEMBLY" },
+    { "id": "dragon_form",   "name": "Dragon Form (Thanh Long V5.2)", "sourceType": "APPROVED_BASELINE_GLB", "glb": "/prod-models/heo_hoang_kim_thanh_long_dragon_form.glb", "requiresBloodline": { "Dragon": 30 }, "requiresItem": "dragon_scale" },
+    { "id": "infinity_form", "name": "Infinity Form (Dragon + Light)", "sourceType": "MODULAR_TRANSFORM_OVERRIDE", "requiresBloodline": { "Dragon": 30, "Light": 25 }, "requiresQuest": "quest_infinity_trial" }
+  ],
+  "skins": [
+    { "id": "none",        "name": "Mặc định (Không Skin)", "tier": "Free", "sourceType": "NONE" },
+    { "id": "skin_pirate", "name": "Hải Tặc Biển Đông (Cosmetic)", "tier": "Rare Collection", "tintHex": "#3b2e47", "hatColor": "#d93b3b", "badge": "☠️" },
+    { "id": "skin_xmas",   "name": "Tuần Lộc Giáng Sinh (Seasonal)", "tier": "Seasonal", "tintHex": "#d94141", "hatColor": "#ffffff", "badge": "🎄" },
+    { "id": "skin_wizard", "name": "Áo Choàng Phù Thủy (Approved GLB)", "tier": "Event", "approvedGlb": "/prod-models/heo_phu_thuy_outfit.glb", "badge": "🪄" }
+  ]
+}

@@ -6,7 +6,23 @@ Kho lưu trữ **chỉ chứa bộ báo cáo kiểm toán & phân tích thiết 
 
 ---
 
-## Báo Cáo Mới Nhất — BREEDING-002 (Kiểm Định Di Truyền & Kinh Tế — `CONDITIONAL PASS`) & BREEDING-001
+## Báo Cáo Mới Nhất — CREATURE-001 (Creature System 3.0 Modular & 3D Prototype — `CONDITIONAL PASS`)
+
+### Bộ 11 Tài Liệu CREATURE-001 & Prototype 3D Thực Tế (READ-ONLY)
+- **[CREATURE_3.0_MASTER_DESIGN.md](./CREATURE_3.0_MASTER_DESIGN.md)** (`~9 KB`) — Kiến trúc tổng thể Creature System 3.0 (66 loài = Thư viện khởi đầu), 10 tiêu chuẩn nghiệm thu & kết luận `CONDITIONAL PASS`. Raw: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/CREATURE_3.0_MASTER_DESIGN.md`
+- **[CREATURE_3.0_PROTOTYPE_REPORT.md](./CREATURE_3.0_PROTOTYPE_REPORT.md)** (`~6 KB`) — Báo cáo Prototype 3D độc lập (**44 GLB SubD Blender 5.3 + 24 cá thể + 4 ảnh chụp 3D WebGL thực tế**). Raw: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/CREATURE_3.0_PROTOTYPE_REPORT.md`
+- **[CREATURE_001_DECISION_LOG.md](./CREATURE_001_DECISION_LOG.md)** (`~8 KB`) — 5 Rủi ro trọng tâm & **12 quyết định mở (CDEC-01 → CDEC-12)** trạng thái PENDING. Raw: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/CREATURE_001_DECISION_LOG.md`
+- **[CREATURE_3.0_BODY_PART_SYSTEM.md](./CREATURE_3.0_BODY_PART_SYSTEM.md)** (`~9 KB`) — Hệ thống A: 10 nhóm Body Parts, Conflict Rules & xử lý 6 lỗi 3D. Raw: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/CREATURE_3.0_BODY_PART_SYSTEM.md`
+- **[CREATURE_3.0_BLOODLINE_SYSTEM.md](./CREATURE_3.0_BLOODLINE_SYSTEM.md)** (`~8 KB`) — Hệ thống B: 8 Huyết tộc, độc lập ngoại hình, công thức chuẩn hóa 100%. Raw: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/CREATURE_3.0_BLOODLINE_SYSTEM.md`
+- **[CREATURE_3.0_SKILL_SYSTEM.md](./CREATURE_3.0_SKILL_SYSTEM.md)** (`~6 KB`) — Hệ thống C: 10 Kỹ năng × 5 cấp (50 cấp) & chống Power Creep. Raw: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/CREATURE_3.0_SKILL_SYSTEM.md`
+- **[CREATURE_3.0_FORM_TRANSFORMATION.md](./CREATURE_3.0_FORM_TRANSFORMATION.md)** (`~5 KB`) — Hệ thống D: Dragon Form / Infinity Form bảo toàn Gen & tách biệt Skin. Raw: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/CREATURE_3.0_FORM_TRANSFORMATION.md`
+- **[CREATURE_3.0_SKIN_ECONOMY.md](./CREATURE_3.0_SKIN_ECONOMY.md)** (`~4 KB`) — Hệ thống E: 6 nhóm Skin thương mại phi P2W & tái dùng 53 outfit GLB. Raw: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/CREATURE_3.0_SKIN_ECONOMY.md`
+- **[CREATURE_3.0_IDENTITY_COLLECTION.md](./CREATURE_3.0_IDENTITY_COLLECTION.md)** (`~4 KB`) — Hệ thống F: Schema 11 trường, Creature Profile & Collection Book. Raw: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/CREATURE_3.0_IDENTITY_COLLECTION.md`
+- **[CREATURE_3.0_RARITY_DISCOVERY.md](./CREATURE_3.0_RARITY_DISCOVERY.md)** (`~5 KB`) — Hệ thống G: 7 bậc Rarity tách biệt Sưu tầm vs Gameplay. Raw: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/CREATURE_3.0_RARITY_DISCOVERY.md`
+- **[CREATURE_3.0_TECHNICAL_ARCHITECTURE.md](./CREATURE_3.0_TECHNICAL_ARCHITECTURE.md)** (`~7 KB`) — Hệ thống H & I: Mở rộng 100→1.000+ thành phần, Three.js Shared Rig, Atlas & LRU Cache. Raw: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/CREATURE_3.0_TECHNICAL_ARCHITECTURE.md`
+- **Thư mục Prototype & Ảnh 3D:** [`creature_001_prototype/`](./creature_001_prototype) ([20 Creatures PNG](./creature_001_prototype/renders/proto_01_20creatures_grid.png) · [Same Parents PNG](./creature_001_prototype/renders/proto_02_same_parents_offspring.png) · [Skin & Forms PNG](./creature_001_prototype/renders/proto_03_skin_and_forms_proof.png) · [Profile UI PNG](./creature_001_prototype/renders/proto_04_creature_profile_ui.png))
+
+## Các Đợt Kiểm Toán Trước — BREEDING-002 (Kiểm Định Di Truyền & Kinh Tế — `CONDITIONAL PASS`) & BREEDING-001
 
 ### Bộ 8 Tài Liệu BREEDING-002 (`CONDITIONAL PASS` — READ-ONLY)
 - **[BREEDING_002_FINAL_RECOMMENDATION.md](./BREEDING_002_FINAL_RECOMMENDATION.md)** (`~11 KB`) — **Kết luận `CONDITIONAL PASS`**, phân loại minh bạch 5 nhóm A–E, rủi ro R-01..03 & **10 quyết định `B2DEC-01` → `B2DEC-10`** chờ Chủ dự án.

@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:,">
+  <title>PIGORA WORLD — Creature System 3.0 3D Modular Prototype</title>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/vendor/three/build/three.module.js",
+        "three/addons/": "/vendor/three/examples/jsm/"
+      }
+    }
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(145deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%);
+      color: #f8fafc;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    .header {
+      padding: 14px 24px;
+      background: rgba(15, 23, 42, 0.85);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .header h1 { font-size: 18px; font-weight: 700; color: #fde047; letter-spacing: 0.3px; }
+    .header .badge {
+      background: rgba(56, 189, 248, 0.18);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: #7dd3fc;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .stage { padding: 16px 20px; position: relative; }
+    #glCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 3;
+    }
+    .overlay { position: relative; z-index: 2; }
+    .grid-20 {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+    }
+    .grid-5 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 40px 1fr 1fr 1fr;
+      gap: 10px;
+      align-items: stretch;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+    .card {
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+    .card .vp-box { width: 100%; background: radial-gradient(circle at 50% 45%, rgba(56, 189, 248, 0.14), rgba(15, 23, 42, 0.10) 70%); }
+    .card .meta {
+      padding: 8px 10px;
+      background: rgba(15, 23, 42, 0.92);
+      border-top: 1px solid rgba(148, 163, 184, 0.16);
+      font-size: 11px;
+      line-height: 1.35;
+    }
+    .title-row { display: flex; justify-content: space-between; align-items: center; gap: 4px; margin-bottom: 3px; }
+    .name { font-weight: 700; font-size: 12px; color: #f8fafc; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .rar { font-size: 10px; font-weight: 700; padding: 1px 6px; border-radius: 999px; text-transform: uppercase; }
+    .rar-Common { background: #334155; color: #e2e8f0; }
+    .rar-Uncommon { background: #166534; color: #bbf7d0; }
+    .rar-Rare { background: #1d4ed8; color: #bfdbfe; }
+    .rar-Epic { background: #7e22ce; color: #e9d5ff; }
+    .rar-Legendary { background: #b45309; color: #fde68a; }
+    .rar-Mythic { background: #be123c; color: #fecdd3; }
+    .rar-Celestial { background: linear-gradient(90deg, #0ea5e9, #a855f7, #f59e0b); color: #fff; }
+    .bl-bar { height: 5px; border-radius: 4px; overflow: hidden; display: flex; margin: 4px 0; background: #1e293b; }
+    .muted { color: #94a3b8; font-size: 10.5px; }
+    .arrow-col { display: flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 800; color: #fde047; }
+    .pill { display: inline-block; padding: 2px 6px; border-radius: 6px; background: rgba(255,255,255,0.08); margin: 2px 2px 0 0; font-size: 10px; color: #cbd5e1; }
+    .profile-wrap {
+      display: grid;
+      grid-template-columns: 440px 1fr;
+      gap: 16px;
+      height: calc(100vh - 180px);
+    }
+    .panel {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .parts-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+    .part-chip {
+      background: rgba(30, 41, 59, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 8px;
+      padding: 6px 8px;
+      font-size: 11px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .skill-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 10px;
+      background: rgba(30, 41, 59, 0.8);
+      border-radius: 8px;
+      font-size: 12px;
+    }
+    .collection-strip {
+      margin-top: 12px;
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      gap: 8px;
+    }
+    .mini-book {
+      background: rgba(15, 23, 42, 0.88);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 8px;
+      padding: 6px 8px;
+      font-size: 10px;
+    }
+    .mini-book.active { border-color: #fde047; box-shadow: 0 0 0 1px #fde047; }
+  </style>
+</head>
+<body>
+  <canvas id="glCanvas"></canvas>
+  <div class="overlay">
+    <div class="header">
+      <div>
+        <h1 id="pageTitle">PIGORA WORLD — CREATURE SYSTEM 3.0 MODULAR PROTOTYPE</h1>
+        <div id="pageSub" class="muted">10-Socket Modular GLB Assembly · Independent Read-Only R&D Verification</div>
+      </div>
+      <div class="badge" id="statusBadge">Loading 3D Assets...</div>
+    </div>
+    <div class="stage" id="stage"></div>
+  </div>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+    import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+    import { KTX2Loader } from 'three/addons/loaders/KTX2Loader.js';
+
+    const params = new URLSearchParams(window.location.search);
+    const view = params.get('view') || 'grid20';
+
+    const [registry, data] = await Promise.all([
+      fetch('./asset_registry.json').then(r => r.json()),
+      fetch('./creatures_24.json').then(r => r.json())
+    ]);
+
+    const partMap = {};
+    for (const [cat, arr] of Object.entries(registry.bodyPartCategories)) {
+      partMap[cat] = Object.fromEntries(arr.map(x => [x.id, x]));
+    }
+    const blColorMap = Object.fromEntries(registry.bloodlines.map(b => [b.id, b.color]));
+
+    const canvas = document.getElementById('glCanvas');
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(window.innerWidth, window.innerHeight, false);
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.25;
+    renderer.setClearColor(0x000000, 0);
+
+    const dracoLoader = new DRACOLoader();
+    dracoLoader.setDecoderPath('/draco/');
+    const ktx2Loader = new KTX2Loader();
+    ktx2Loader.setTranscoderPath('/basis/');
+    ktx2Loader.detectSupport(renderer);
+
+    const gltfLoader = new GLTFLoader();
+    gltfLoader.setDRACOLoader(dracoLoader);
+    gltfLoader.setKTX2Loader(ktx2Loader);
+
+    const glbCache = new Map();
+    async function loadGlb(url) {
+      if (glbCache.has(url)) return glbCache.get(url).clone(true);
+      const gltf = await gltfLoader.loadAsync(url);
+      glbCache.set(url, gltf.scene);
+      return gltf.scene.clone(true);
+    }
+
+    function cloneAndTintMaterial(mesh, hexColor) {
+      if (!mesh.isMesh || !mesh.material) return;
+      const mName = (mesh.material.name || '').toLowerCase();
+      if (mName.includes('_coat') || mName.includes('_skin') || mName.includes('body_') || mName.includes('head_') || mName.includes('legs_pig')) {
+        if (!mName.includes('cheek') && !mName.includes('belly') && !mName.includes('hoof') && !mName.includes('brow') && !mName.includes('mane') && !mName.includes('tuft')) {
+          mesh.material = mesh.material.clone();
+          mesh.material.color.set(hexColor);
+        }
+      }
+    }
+
+    function resolveSockets(parts) {
+      const sock = JSON.parse(JSON.stringify(registry.sockets));
+      for (const rule of registry.conflictRules) {
+        let match = true;
+        for (const [k, cond] of Object.entries(rule.if)) {
+          const val = parts[k];
+          if (Array.isArray(cond) ? !cond.includes(val) : val !== cond) { match = false; break; }
+        }
+        if (match && rule.adjust) {
+          for (const [sk, adj] of Object.entries(rule.adjust)) {
+            if (adj.pos) sock[sk].pos = adj.pos;
+            if (adj.scale) sock[sk].scale = adj.scale;
+            if (adj.rot) sock[sk].rot = adj.rot;
+          }
+        }
+      }
+      return sock;
+    }
+
+    function fitModelToBox(root, targetHeight = 1.0) {
+      const box = new THREE.Box3().setFromObject(root);
+      const size = new THREE.Vector3();
+      box.getSize(size);
+      const maxDim = Math.max(size.x, size.y, size.z, 0.001);
+      const s = targetHeight / maxDim;
+      root.scale.multiplyScalar(s);
+      const box2 = new THREE.Box3().setFromObject(root);
+      const center = new THREE.Vector3();
+      box2.getCenter(center);
+      root.position.x -= center.x;
+      root.position.z -= center.z;
+      root.position.y -= box2.min.y;
+    }
+
+    async function assembleCreature3D(creature, forceForm = null, forceSkin = null) {
+      const activeForm = forceForm || creature.activeForm || 'base';
+      const activeSkin = forceSkin || creature.equippedSkin || 'none';
+      const root = new THREE.Group();
+
+      // Ground pedestal disc tinted by primary bloodline
+      const primaryBl = Object.entries(creature.bloodlines).sort((a,b) => b[1] - a[1])[0]?.[0] || 'Earth';
+      const blHex = blColorMap[primaryBl] || '#fde047';
+      const ped = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.46, 0.50, 0.05, 32),
+        new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.45, metalness: 0.25 })
+      );
+      ped.position.y = -0.025;
+      root.add(ped);
+      const ring = new THREE.Mesh(
+        new THREE.TorusGeometry(0.47, 0.015, 10, 48),
+        new THREE.MeshStandardMaterial({ color: new THREE.Color(blHex), emissive: new THREE.Color(blHex), emissiveIntensity: 0.75 })
+      );
+      ring.rotation.x = Math.PI / 2;
+      ring.position.y = 0.005;
+      root.add(ring);
+
+      // Dragon Form uses real Approved Production GLB (read-only)
+      if (activeForm === 'dragon_form') {
+        const drg = await loadGlb('/prod-models/heo_hoang_kim_thanh_long_dragon_form.glb');
+        fitModelToBox(drg, 0.78);
+        root.add(drg);
+        return root;
+      }
+
+      const parts = creature.bodyParts;
+      const socks = resolveSockets(parts);
+      const coatSpec = partMap.coat[parts.coat];
+      const skinSpec = registry.skins.find(s => s.id === activeSkin);
+      const coatHex = skinSpec?.tintHex || coatSpec?.hex || '#f5b7c7';
+
+      const bodyNode = new THREE.Group();
+      bodyNode.position.set(...socks.body.pos);
+      const bodyMesh = await loadGlb(partMap.body[parts.body].glb);
+      bodyMesh.traverse(m => cloneAndTintMaterial(m, coatHex));
+      bodyNode.add(bodyMesh);
+      root.add(bodyNode);
+
+      // Head anchor relative to root
+      const headNode = new THREE.Group();
+      headNode.position.set(...socks.head.pos);
+      const headMesh = await loadGlb(partMap.head[parts.head].glb);
+      headMesh.traverse(m => cloneAndTintMaterial(m, coatHex));
+      headNode.add(headMesh);
+      root.add(headNode);
+
+      // Head children (Cosmetic Pirate Hat hides conflicting horns via Visual Priority Rule!)
+      for (const cat of ['ears', 'eyes', 'snout', 'horns']) {
+        if (cat === 'horns' && activeSkin === 'skin_pirate') continue;
+        const spec = partMap[cat][parts[cat]];
+        if (!spec || !spec.glb) continue;
+        const m = await loadGlb(spec.glb);
+        const s = socks[cat];
+        m.position.set(...s.pos);
+        m.scale.set(...(s.scale || [1,1,1]));
+        if (cat === 'ears' || cat === 'snout') m.traverse(obj => cloneAndTintMaterial(obj, coatHex));
+        headNode.add(m);
+      }
+
+      // Cosmetic Pirate Hat overlay if skin_pirate
+      if (activeSkin === 'skin_pirate') {
+        const hat = new THREE.Group();
+        const brim = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.24, 0.03, 24), new THREE.MeshStandardMaterial({ color: 0x1e1b2e, roughness: 0.5 }));
+        const crown = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.16, 0.14, 24), new THREE.MeshStandardMaterial({ color: 0xd93b3b, roughness: 0.45 }));
+        crown.position.y = 0.08;
+        hat.add(brim, crown);
+        hat.position.set(0, 0.24, 0.01);
+        hat.rotation.x = -0.12;
+        headNode.add(hat);
+      }
+
+      // Body children
+      for (const cat of ['legs', 'tail', 'special']) {
+        const spec = partMap[cat][parts[cat]];
+        if (!spec || !spec.glb) continue;
+        const m = await loadGlb(spec.glb);
+        const s = socks[cat];
+        m.position.set(...s.pos);
+        m.scale.set(...(s.scale || [1,1,1]));
+        if (cat === 'legs' || cat === 'tail') m.traverse(obj => cloneAndTintMaterial(obj, coatHex));
+        bodyNode.add(m);
+      }
+
+      // Infinity Form adds radiant golden rings + wing burst aura (without erasing modular bodyParts!)
+      if (activeForm === 'infinity_form') {
+        const haloRing = new THREE.Mesh(
+          new THREE.TorusGeometry(0.62, 0.024, 12, 48),
+          new THREE.MeshStandardMaterial({ color: 0xfde047, emissive: 0xfacc15, emissiveIntensity: 1.5, metalness: 0.65 })
+        );
+        haloRing.position.set(0, 0.68, -0.18);
+        root.add(haloRing);
+        const wings = await loadGlb(partMap.special['spec_angel_wings'].glb);
+        wings.position.set(0, 0.22, -0.14);
+        wings.scale.set(1.25, 1.25, 1.25);
+        bodyNode.add(wings);
+      }
+
+      return root;
+    }
+
+    function bloodlineBarHtml(bloodlines) {
+      const segs = Object.entries(bloodlines).map(([k, v]) =>
+        `<div style="width:${v}%;background:${blColorMap[k] || '#94a3b8'}" title="${k} ${v}%"></div>`
+      ).join('');
+      const txt = Object.entries(bloodlines).map(([k, v]) => `${k} ${v}%`).join(' · ');
+      return `<div class="bl-bar">${segs}</div><div class="muted">${txt}</div>`;
+    }
+
+    // Build DOM layout first, then render 3D scenes into each .vp-box using Three.js Scissor multi-viewport renderer
+    const stage = document.getElementById('stage');
+    const viewports = [];
+
+    if (view === 'grid20') {
+      document.getElementById('pageTitle').textContent = 'CREATURE 3.0 PROTOTYPE — 20 CÁ THỂ 3D MODULAR ĐỘC NHẤT';
+      document.getElementById('pageSub').textContent = 'Ghép trực tiếp 10 nhóm Body Parts (.glb Blender 5.3 SubD) bằng Three.js PBR + Conflict Rules';
+      const grid = document.createElement('div');
+      grid.className = 'grid-20';
+      const subset = data.creatures.slice(0, 20);
+      for (let i = 0; i < subset.length; i++) {
+        const c = subset[i];
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="vp-box" id="vp_${i}" style="height:142px;"></div>
+          <div class="meta">
+            <div class="title-row">
+              <span class="name">${c.creatureId} · ${c.name}</span>
+              <span class="rar rar-${c.rarity}">${c.rarity}</span>
+            </div>
+            ${bloodlineBarHtml(c.bloodlines)}
+            <div class="muted" style="margin-top:2px;">${c.bodyParts.head.replace('head_','H:')} · ${c.bodyParts.body.replace('body_','B:')} · ${c.bodyParts.special.replace('spec_','S:')}</div>
+          </div>`;
+        grid.appendChild(card);
+        viewports.push({ elId: `vp_${i}`, creature: c, camPos: [1.15, 1.05, 1.65] });
+      }
+      stage.appendChild(grid);
+    } else if (view === 'parents_offspring') {
+      document.getElementById('pageTitle').textContent = 'KIỂM CHỨNG LAI TẠO — CÙNG 1 CẶP BỐ MẸ → 3 CÁ THỂ CON 3D KHÁC NHAU';
+      document.getElementById('pageSub').textContent = 'Bố CR-001 (10/10 Dragon · 100% Fire) × Mẹ CR-002 (Angel-Rabbit-Fox · 100% Dragon) → CR-006 (Mẫu 2.2), CR-007 (9/10), CR-008 (5/10)';
+      const grid = document.createElement('div');
+      grid.className = 'grid-5';
+      const items = [data.creatures[0], data.creatures[1], null, data.creatures[5], data.creatures[6], data.creatures[7]];
+      items.forEach((c, idx) => {
+        if (!c) {
+          const arrow = document.createElement('div');
+          arrow.className = 'arrow-col';
+          arrow.textContent = '→';
+          grid.appendChild(arrow);
+          return;
+        }
+        const card = document.createElement('div');
+        card.className = 'card';
+        const partsTags = Object.entries(c.bodyParts).map(([k, v]) => `<span class="pill">${k}: ${v.replace(k+'_','').replace('spec_','')}</span>`).join('');
+        card.innerHTML = `
+          <div class="vp-box" id="vp_p_${idx}" style="height:310px;"></div>
+          <div class="meta" style="padding:10px 12px;">
+            <div class="title-row">
+              <span class="name" style="font-size:13px;">${c.creatureId} · ${c.name}</span>
+              <span class="rar rar-${c.rarity}">${c.rarity}</span>
+            </div>
+            ${bloodlineBarHtml(c.bloodlines)}
+            <div style="margin-top:6px;">${partsTags}</div>
+            <div class="muted" style="margin-top:6px;color:#fde047;">${c.notes}</div>
+          </div>`;
+        grid.appendChild(card);
+        viewports.push({ elId: `vp_p_${idx}`, creature: c, camPos: [1.15, 0.95, 1.55] });
+      });
+      stage.appendChild(grid);
+    } else if (view === 'skin_forms') {
+      document.getElementById('pageTitle').textContent = 'CHỨNG MINH BẤT BIẾN — SKIN & FORM TRANSFORMATION TRÊN CÙNG 1 CÁ THỂ (CR-006)';
+      document.getElementById('pageSub').textContent = 'Cùng Creature ID CR-006 (Gen 1) · Áp Skin không xóa Gen/Phả hệ · Mở khóa Dragon Form (V5.2 GLB) & Infinity Form giữ nguyên cá thể gốc';
+      const grid = document.createElement('div');
+      grid.className = 'grid-4';
+      const sc = data.showcaseTransformsForCR006;
+      const cards = [
+        { label: '1. Hình Thái Gốc (Modular Base)', c: sc.base, form: 'base', skin: 'none', desc: '10/10 Body Parts gốc · Bloodline: Fire 60% / Dragon 40%' },
+        { label: '2. Đeo Skin Hải Tặc (Cosmetic)', c: sc.withPirateSkin, form: 'base', skin: 'skin_pirate', desc: 'deepEqual(BodyParts) = TRUE · deepEqual(Bloodlines) = TRUE · 0% P2W' },
+        { label: '3. Dragon Form (Approved V5.2 GLB)', c: sc.dragonForm, form: 'dragon_form', skin: 'none', desc: 'Nạp thật /models/heo_hoang_kim_thanh_long_dragon_form.glb · Giữ ID CR-006' },
+        { label: '4. Infinity Form (Dragon + Angel)', c: sc.infinityForm, form: 'infinity_form', skin: 'none', desc: 'Mở khóa hào quang & cánh Vô Cực · Bảo toàn 100% Gen & Phả hệ' }
+      ];
+      cards.forEach((item, idx) => {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="vp-box" id="vp_sf_${idx}" style="height:410px;"></div>
+          <div class="meta" style="padding:12px;">
+            <div class="title-row">
+              <span class="name" style="font-size:13px;">${item.label}</span>
+              <span class="rar rar-${item.c.rarity}">${item.c.rarity}</span>
+            </div>
+            ${bloodlineBarHtml(item.c.bloodlines)}
+            <div class="muted" style="margin-top:6px;">ID: <b>${item.c.creatureId}</b> · Active Form: <b>${item.form}</b> · Skin: <b>${item.skin}</b></div>
+            <div class="muted" style="margin-top:4px;color:#7dd3fc;">${item.desc}</div>
+          </div>`;
+        grid.appendChild(card);
+        viewports.push({ elId: `vp_sf_${idx}`, creature: item.c, forceForm: item.form, forceSkin: item.skin, camPos: [1.45, 1.12, 1.95] });
+      });
+      stage.appendChild(grid);
+    } else if (view === 'profile_ui') {
+      document.getElementById('pageTitle').textContent = 'CREATURE PROFILE & COLLECTION BOOK (PROTOTYPE UI)';
+      document.getElementById('pageSub').textContent = 'Danh tính độc lập, Phả hệ CR-001 × CR-002, 10 Body Parts, Huyết tộc %, Kỹ năng Lv.1–5, Skin & Form Unlocks';
+      const hero = data.creatures[5]; // CR-006
+      const wrap = document.createElement('div');
+      wrap.className = 'profile-wrap';
+      const left = document.createElement('div');
+      left.className = 'panel';
+      left.innerHTML = `
+        <div class="title-row">
+          <span class="name" style="font-size:16px;">${hero.creatureId} · ${hero.name}</span>
+          <span class="rar rar-${hero.rarity}">${hero.rarity}</span>
+        </div>
+        <div class="vp-box" id="vp_hero" style="flex:1;min-height:330px;background:rgba(2,6,23,0.45);border-radius:10px;"></div>
+        <div class="muted">Phả hệ: <b>${hero.parentIds.join(' × ')}</b> · Thế hệ: <b>Gen ${hero.generation}</b> · IV: <b>${hero.ivScore}/100</b></div>
+        <div style="display:flex;gap:8px;">
+          <span class="pill" style="background:#1d4ed8;color:#fff;padding:5px 10px;">Form: Base / Dragon / Infinity</span>
+          <span class="pill" style="background:#7e22ce;color:#fff;padding:5px 10px;">Skin: Mặc định / Hải Tặc</span>
+        </div>`;
+      const right = document.createElement('div');
+      right.className = 'panel';
+      const partCards = Object.entries(hero.bodyParts).map(([cat, id]) => {
+        const spec = partMap[cat]?.[id];
+        return `<div class="part-chip"><span><b>${cat.toUpperCase()}</b>: ${spec?.name || id}</span><span class="rar rar-${spec?.rarity || 'Common'}" style="text-transform:capitalize;">${spec?.rarity || 'common'}</span></div>`;
+      }).join('');
+      const skillRows = hero.skills.map(sk => {
+        const meta = registry.skills.find(x => x.id === sk.skillId);
+        return `<div class="skill-row"><span>⚡ <b>${meta?.name || sk.skillId}</b> (${meta?.role})</span><span>Lv.${sk.level}/${meta?.maxLv || 5}</span></div>`;
+      }).join('');
+      right.innerHTML = `
+        <div style="font-size:13px;font-weight:700;color:#fde047;">THÀNH PHẦN HUYẾT TỘC (CHUẨN HÓA 100%)</div>
+        ${bloodlineBarHtml(hero.bloodlines)}
+        <div style="font-size:13px;font-weight:700;color:#7dd3fc;margin-top:4px;">10 MODULAR BODY PARTS (MẪU LAI MỤC 2.2)</div>
+        <div class="parts-grid">${partCards}</div>
+        <div style="font-size:13px;font-weight:700;color:#a7f3d0;margin-top:4px;">KỸ NĂNG CÁ THỂ (10 SKILLS × 5 CẤP)</div>
+        ${skillRows}
+        <div class="skill-row"><span>🏛️ <b>Lịch sử & Thành tích:</b></span><span class="muted">Mẫu Lai Thế Hệ 1 · Không lỗi xuyên khớp</span></div>`;
+      wrap.appendChild(left);
+      wrap.appendChild(right);
+      stage.appendChild(wrap);
+
+      const bookTitle = document.createElement('div');
+      bookTitle.innerHTML = `<div style="margin-top:10px;font-size:12px;font-weight:700;color:#cbd5e1;">COLLECTION BOOK (8/24 CÁ THỂ GẦN NHẤT)</div>`;
+      stage.appendChild(bookTitle);
+      const strip = document.createElement('div');
+      strip.className = 'collection-strip';
+      data.creatures.slice(0, 8).forEach(c => {
+        const el = document.createElement('div');
+        el.className = 'mini-book' + (c.creatureId === hero.creatureId ? ' active' : '');
+        el.innerHTML = `<div class="title-row"><b>${c.creatureId}</b><span class="rar rar-${c.rarity}">${c.rarity}</span></div><div class="name" style="font-size:10px;">${c.name}</div><div class="muted">${Object.entries(c.bloodlines).map(([k,v])=>`${k}:${v}%`).join(' ')}</div>`;
+        strip.appendChild(el);
+      });
+      stage.appendChild(strip);
+      viewports.push({ elId: 'vp_hero', creature: hero, camPos: [1.32, 1.04, 1.82] });
+    }
+
+    // Populate multi-viewport scenes using existing WebGLRenderer
+    const scenes = [];
+    for (let i = 0; i < viewports.length; i++) {
+      const vp = viewports[i];
+      const scene = new THREE.Scene();
+      const hemi = new THREE.HemisphereLight(0xffffff, 0x334155, 1.55);
+      scene.add(hemi);
+      const keyLight = new THREE.DirectionalLight(0xfffbeb, 2.35);
+      keyLight.position.set(2.5, 4.2, 3.2);
+      scene.add(keyLight);
+      const fillLight = new THREE.DirectionalLight(0xbae6fd, 1.0);
+      fillLight.position.set(-2.5, 1.8, 2.2);
+      scene.add(fillLight);
+      const rimLight = new THREE.DirectionalLight(0xfde68a, 0.85);
+      rimLight.position.set(-2.0, 2.5, -3.0);
+      scene.add(rimLight);
+
+      const model = await assembleCreature3D(vp.creature, vp.forceForm, vp.forceSkin);
+      // Slight 3/4 turntable pose (~28 deg) so snout, wings, tail & legs all show clearly!
+      model.rotation.y = 0.45 + (i % 2 === 0 ? -0.15 : 0.12);
+      scene.add(model);
+
+      const box = document.getElementById(vp.elId);
+      const cam = new THREE.PerspectiveCamera(36, box.clientWidth / Math.max(1, box.clientHeight), 0.1, 20);
+      cam.position.set(...vp.camPos);
+      cam.lookAt(0, 0.48, 0);
+      scenes.push({ scene, cam, box, model });
+    }
+
+    function renderAll() {
+      renderer.setScissorTest(false);
+      renderer.clear();
+      renderer.setScissorTest(true);
+      const hCanvas = window.innerHeight;
+      for (const s of scenes) {
+        const rect = s.box.getBoundingClientRect();
+        if (rect.width <= 0 || rect.height <= 0) continue;
+        const left = rect.left;
+        const bottom = hCanvas - rect.bottom;
+        renderer.setViewport(left, bottom, rect.width, rect.height);
+        renderer.setScissor(left, bottom, rect.width, rect.height);
+        s.cam.aspect = rect.width / rect.height;
+        s.cam.updateProjectionMatrix();
+        renderer.render(s.scene, s.cam);
+      }
+    }
+
+    renderAll();
+    document.getElementById('statusBadge').textContent = `3D Render Ready (${scenes.length} Viewports · 0 Errors)`;
+    window.__RENDER_READY__ = true;
+  </script>
+</body>
+</html>

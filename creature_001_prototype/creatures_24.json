@@ -1,0 +1,1432 @@
+{
+  "generatedAt": "2026-12-18T05:00:00Z",
+  "totalCreatures": 24,
+  "invarianceChecks": {
+    "skinPreservesGeneticsAndIdentity": true,
+    "formPreservesGeneticsAndIdentity": true,
+    "bloodlinesNormalizedTo100Pct": true,
+    "all10BodyPartsPresentOnAll": true
+  },
+  "showcaseTransformsForCR006": {
+    "base": {
+      "creatureId": "CR-006",
+      "name": "Thanh Thiên Long Mẫu 2.2",
+      "parentIds": [
+        "CR-001",
+        "CR-002"
+      ],
+      "generation": 1,
+      "bodyParts": {
+        "head": "head_dragon",
+        "ears": "ears_rabbit",
+        "eyes": "eyes_light",
+        "snout": "snout_pig",
+        "body": "body_dragon",
+        "coat": "coat_white",
+        "legs": "legs_rabbit",
+        "tail": "tail_dragon",
+        "horns": "horns_crown",
+        "special": "spec_angel_wings"
+      },
+      "bloodlines": {
+        "Fire": 60,
+        "Dragon": 40
+      },
+      "skills": [
+        {
+          "skillId": "fireball",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 84,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 0,
+        "fromB": 0
+      },
+      "notes": "Con 1 của CR-001 x CR-002: Khớp chính xác ví dụ Mục 2.2 (10 đặc điểm pha trộn + 60% Fire / 40% Dragon)",
+      "rarity": "Legendary"
+    },
+    "withPirateSkin": {
+      "creatureId": "CR-006",
+      "name": "Thanh Thiên Long Mẫu 2.2",
+      "parentIds": [
+        "CR-001",
+        "CR-002"
+      ],
+      "generation": 1,
+      "bodyParts": {
+        "head": "head_dragon",
+        "ears": "ears_rabbit",
+        "eyes": "eyes_light",
+        "snout": "snout_pig",
+        "body": "body_dragon",
+        "coat": "coat_white",
+        "legs": "legs_rabbit",
+        "tail": "tail_dragon",
+        "horns": "horns_crown",
+        "special": "spec_angel_wings"
+      },
+      "bloodlines": {
+        "Fire": 60,
+        "Dragon": 40
+      },
+      "skills": [
+        {
+          "skillId": "fireball",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 84,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "skin_pirate",
+      "ownedSkins": [
+        "none",
+        "skin_pirate"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 0,
+        "fromB": 0
+      },
+      "notes": "Con 1 của CR-001 x CR-002: Khớp chính xác ví dụ Mục 2.2 (10 đặc điểm pha trộn + 60% Fire / 40% Dragon)",
+      "rarity": "Legendary"
+    },
+    "dragonForm": {
+      "creatureId": "CR-006",
+      "name": "Thanh Thiên Long Mẫu 2.2",
+      "parentIds": [
+        "CR-001",
+        "CR-002"
+      ],
+      "generation": 1,
+      "bodyParts": {
+        "head": "head_dragon",
+        "ears": "ears_rabbit",
+        "eyes": "eyes_light",
+        "snout": "snout_pig",
+        "body": "body_dragon",
+        "coat": "coat_white",
+        "legs": "legs_rabbit",
+        "tail": "tail_dragon",
+        "horns": "horns_crown",
+        "special": "spec_angel_wings"
+      },
+      "bloodlines": {
+        "Fire": 60,
+        "Dragon": 40
+      },
+      "skills": [
+        {
+          "skillId": "fireball",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 84,
+      "unlockedForms": [
+        "base",
+        "dragon_form"
+      ],
+      "activeForm": "dragon_form",
+      "equippedSkin": "skin_pirate",
+      "ownedSkins": [
+        "none",
+        "skin_pirate"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 0,
+        "fromB": 0
+      },
+      "notes": "Con 1 của CR-001 x CR-002: Khớp chính xác ví dụ Mục 2.2 (10 đặc điểm pha trộn + 60% Fire / 40% Dragon)",
+      "rarity": "Mythic"
+    },
+    "infinityForm": {
+      "creatureId": "CR-006",
+      "name": "Thanh Thiên Long Mẫu 2.2",
+      "parentIds": [
+        "CR-001",
+        "CR-002"
+      ],
+      "generation": 1,
+      "bodyParts": {
+        "head": "head_dragon",
+        "ears": "ears_rabbit",
+        "eyes": "eyes_light",
+        "snout": "snout_pig",
+        "body": "body_dragon",
+        "coat": "coat_white",
+        "legs": "legs_rabbit",
+        "tail": "tail_dragon",
+        "horns": "horns_crown",
+        "special": "spec_angel_wings"
+      },
+      "bloodlines": {
+        "Fire": 60,
+        "Dragon": 40
+      },
+      "skills": [
+        {
+          "skillId": "fireball",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 84,
+      "unlockedForms": [
+        "base",
+        "dragon_form",
+        "infinity_form"
+      ],
+      "activeForm": "infinity_form",
+      "equippedSkin": "skin_pirate",
+      "ownedSkins": [
+        "none",
+        "skin_pirate"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 0,
+        "fromB": 0
+      },
+      "notes": "Con 1 của CR-001 x CR-002: Khớp chính xác ví dụ Mục 2.2 (10 đặc điểm pha trộn + 60% Fire / 40% Dragon)",
+      "rarity": "Celestial"
+    }
+  },
+  "creatures": [
+    {
+      "creatureId": "CR-001",
+      "name": "Hỏa Long Tổ Phụ (10/10 Dragon)",
+      "parentIds": [
+        null,
+        null
+      ],
+      "generation": 0,
+      "bodyParts": {
+        "head": "head_dragon",
+        "ears": "ears_dragon",
+        "eyes": "eyes_fire",
+        "snout": "snout_dragon",
+        "body": "body_dragon",
+        "coat": "coat_jade_scale",
+        "legs": "legs_dragon",
+        "tail": "tail_dragon",
+        "horns": "horns_dragon",
+        "special": "spec_dragon_wings"
+      },
+      "bloodlines": {
+        "Fire": 100
+      },
+      "skills": [
+        {
+          "skillId": "fireball",
+          "level": 4
+        },
+        {
+          "skillId": "enhancement",
+          "level": 3
+        }
+      ],
+      "ivScore": 84,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "rarity": "Mythic",
+      "notes": "Founder A (Mục 2.2 + 3.2: 100% Fire)"
+    },
+    {
+      "creatureId": "CR-002",
+      "name": "Thiên Thỏ Độc Bản (Angel-Rabbit-Fox)",
+      "parentIds": [
+        null,
+        null
+      ],
+      "generation": 0,
+      "bodyParts": {
+        "head": "head_angel",
+        "ears": "ears_rabbit",
+        "eyes": "eyes_light",
+        "snout": "snout_pig",
+        "body": "body_angel",
+        "coat": "coat_white",
+        "legs": "legs_rabbit",
+        "tail": "tail_fox",
+        "horns": "horns_crown",
+        "special": "spec_angel_wings"
+      },
+      "bloodlines": {
+        "Dragon": 100
+      },
+      "skills": [
+        {
+          "skillId": "healing",
+          "level": 4
+        },
+        {
+          "skillId": "shield",
+          "level": 3
+        }
+      ],
+      "ivScore": 82,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "rarity": "Legendary",
+      "notes": "Founder B (Mục 2.2 + 3.2: 100% Dragon)"
+    },
+    {
+      "creatureId": "CR-003",
+      "name": "Heo Nông Dân Long Huyết",
+      "parentIds": [
+        null,
+        null
+      ],
+      "generation": 0,
+      "bodyParts": {
+        "head": "head_pig",
+        "ears": "ears_pig",
+        "eyes": "eyes_cute",
+        "snout": "snout_pig",
+        "body": "body_pig",
+        "coat": "coat_pink",
+        "legs": "legs_pig",
+        "tail": "tail_pig",
+        "horns": "horns_none",
+        "special": "spec_none"
+      },
+      "bloodlines": {
+        "Dragon": 80,
+        "Earth": 20
+      },
+      "skills": [
+        {
+          "skillId": "shield",
+          "level": 2
+        }
+      ],
+      "ivScore": 55,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "rarity": "Common",
+      "notes": "Chứng minh 3.1: Ngoại hình Heo Nông Dân nhưng 80% Dragon!"
+    },
+    {
+      "creatureId": "CR-004",
+      "name": "Hồ Ly Hắc Ám",
+      "parentIds": [
+        null,
+        null
+      ],
+      "generation": 0,
+      "bodyParts": {
+        "head": "head_fox",
+        "ears": "ears_fox",
+        "eyes": "eyes_dark",
+        "snout": "snout_fox",
+        "body": "body_fox",
+        "coat": "coat_midnight",
+        "legs": "legs_rabbit",
+        "tail": "tail_fox",
+        "horns": "horns_unicorn",
+        "special": "spec_crystal_spikes"
+      },
+      "bloodlines": {
+        "Dark": 70,
+        "Wind": 30
+      },
+      "skills": [
+        {
+          "skillId": "poison",
+          "level": 3
+        },
+        {
+          "skillId": "teleport",
+          "level": 2
+        }
+      ],
+      "ivScore": 76,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "rarity": "Mythic",
+      "notes": "Founder Dark/Fox"
+    },
+    {
+      "creatureId": "CR-005",
+      "name": "Sư Tử Thủy Triều",
+      "parentIds": [
+        null,
+        null
+      ],
+      "generation": 0,
+      "bodyParts": {
+        "head": "head_lion",
+        "ears": "ears_lion",
+        "eyes": "eyes_light",
+        "snout": "snout_lion",
+        "body": "body_lion",
+        "coat": "coat_azure",
+        "legs": "legs_lion",
+        "tail": "tail_lion",
+        "horns": "horns_crown",
+        "special": "spec_water_fins"
+      },
+      "bloodlines": {
+        "Water": 85,
+        "Light": 15
+      },
+      "skills": [
+        {
+          "skillId": "water_magic",
+          "level": 3
+        },
+        {
+          "skillId": "earthquake",
+          "level": 2
+        }
+      ],
+      "ivScore": 74,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "rarity": "Legendary",
+      "notes": "Chứng minh Sư Tử nhưng 85% Water"
+    },
+    {
+      "creatureId": "CR-006",
+      "name": "Thanh Thiên Long Mẫu 2.2",
+      "parentIds": [
+        "CR-001",
+        "CR-002"
+      ],
+      "generation": 1,
+      "bodyParts": {
+        "head": "head_dragon",
+        "ears": "ears_rabbit",
+        "eyes": "eyes_light",
+        "snout": "snout_pig",
+        "body": "body_dragon",
+        "coat": "coat_white",
+        "legs": "legs_rabbit",
+        "tail": "tail_dragon",
+        "horns": "horns_crown",
+        "special": "spec_angel_wings"
+      },
+      "bloodlines": {
+        "Fire": 60,
+        "Dragon": 40
+      },
+      "skills": [
+        {
+          "skillId": "fireball",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 84,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 0,
+        "fromB": 0
+      },
+      "notes": "Con 1 của CR-001 x CR-002: Khớp chính xác ví dụ Mục 2.2 (10 đặc điểm pha trộn + 60% Fire / 40% Dragon)",
+      "rarity": "Legendary"
+    },
+    {
+      "creatureId": "CR-007",
+      "name": "Hỏa Long Vương Miện (9/10 Bố)",
+      "parentIds": [
+        "CR-001",
+        "CR-002"
+      ],
+      "generation": 1,
+      "bodyParts": {
+        "head": "head_angel",
+        "ears": "ears_dragon",
+        "eyes": "eyes_light",
+        "snout": "snout_dragon",
+        "body": "body_dragon",
+        "coat": "coat_jade_scale",
+        "legs": "legs_dragon",
+        "tail": "tail_dragon",
+        "horns": "horns_crown",
+        "special": "spec_dragon_wings"
+      },
+      "bloodlines": {
+        "Dragon": 50,
+        "Fire": 50
+      },
+      "skills": [
+        {
+          "skillId": "enhancement",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 81,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 7,
+        "fromB": 2
+      },
+      "notes": "Con 2 cùng bố mẹ CR-001 x CR-002: Nhận 9/10 bộ phận từ Bố + Vương miện từ Mẹ",
+      "rarity": "Legendary"
+    },
+    {
+      "creatureId": "CR-008",
+      "name": "Thiên Long Vũ Cánh (5/10 Lai)",
+      "parentIds": [
+        "CR-001",
+        "CR-002"
+      ],
+      "generation": 1,
+      "bodyParts": {
+        "head": "head_angel",
+        "ears": "ears_rabbit",
+        "eyes": "eyes_fire",
+        "snout": "snout_dragon",
+        "body": "body_angel",
+        "coat": "coat_white",
+        "legs": "legs_rabbit",
+        "tail": "tail_dragon",
+        "horns": "horns_dragon",
+        "special": "spec_dragon_wings"
+      },
+      "bloodlines": {
+        "Dragon": 55,
+        "Fire": 45
+      },
+      "skills": [
+        {
+          "skillId": "enhancement",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 77,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 5,
+        "fromB": 5
+      },
+      "notes": "Con 3 cùng bố mẹ CR-001 x CR-002: Khác biệt rõ nét dù cùng bố mẹ",
+      "rarity": "Legendary"
+    },
+    {
+      "creatureId": "CR-009",
+      "name": "Hỏa Thố Đêm (Gen 2)",
+      "parentIds": [
+        "CR-006",
+        "CR-004"
+      ],
+      "generation": 2,
+      "bodyParts": {
+        "head": "head_fox",
+        "ears": "ears_rabbit",
+        "eyes": "eyes_light",
+        "snout": "snout_pig",
+        "body": "body_dragon",
+        "coat": "coat_white",
+        "legs": "legs_rabbit",
+        "tail": "tail_fox",
+        "horns": "horns_unicorn",
+        "special": "spec_crystal_spikes"
+      },
+      "bloodlines": {
+        "Fire": 36,
+        "Dark": 36,
+        "Dragon": 28
+      },
+      "skills": [
+        {
+          "skillId": "fireball",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 84,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 5,
+        "fromB": 5
+      },
+      "notes": "Gen 2 kế thừa đa huyết tộc (Fire/Dragon/Dark)",
+      "rarity": "Mythic"
+    },
+    {
+      "creatureId": "CR-010",
+      "name": "Thần Sư Hải Long (Gen 3)",
+      "parentIds": [
+        "CR-009",
+        "CR-005"
+      ],
+      "generation": 3,
+      "bodyParts": {
+        "head": "head_fox",
+        "ears": "ears_rabbit",
+        "eyes": "eyes_light",
+        "snout": "snout_lion",
+        "body": "body_lion",
+        "coat": "coat_white",
+        "legs": "legs_rabbit",
+        "tail": "tail_lion",
+        "horns": "horns_crown",
+        "special": "spec_water_fins"
+      },
+      "bloodlines": {
+        "Water": 49,
+        "Fire": 27,
+        "Dark": 24
+      },
+      "skills": [
+        {
+          "skillId": "water_magic",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 73,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 5,
+        "fromB": 5
+      },
+      "notes": "Gen 3 pha trộn Nước + Rồng + Ám",
+      "rarity": "Legendary"
+    },
+    {
+      "creatureId": "CR-011",
+      "name": "Cực Quang Thánh Thú (Gen 4)",
+      "parentIds": [
+        "CR-010",
+        "CR-001"
+      ],
+      "generation": 4,
+      "bodyParts": {
+        "head": "head_fox",
+        "ears": "ears_dragon",
+        "eyes": "eyes_fire",
+        "snout": "snout_dragon",
+        "body": "body_dragon",
+        "coat": "coat_aurora",
+        "legs": "legs_dragon",
+        "tail": "tail_lion",
+        "horns": "horns_halo",
+        "special": "spec_water_fins"
+      },
+      "bloodlines": {
+        "Fire": 64,
+        "Water": 20,
+        "Dragon": 16
+      },
+      "skills": [
+        {
+          "skillId": "fireball",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 79,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 3,
+        "fromB": 5
+      },
+      "notes": "Gen 4 phục hồi Long Huyết + Sắc Cực Quang",
+      "rarity": "Legendary"
+    },
+    {
+      "creatureId": "CR-012",
+      "name": "Thỏ Ngọc Hắc Ám (Ngoại hình Thỏ / Ám 80%)",
+      "parentIds": [
+        "CR-003",
+        "CR-004"
+      ],
+      "generation": 1,
+      "bodyParts": {
+        "head": "head_rabbit",
+        "ears": "ears_rabbit",
+        "eyes": "eyes_dark",
+        "snout": "snout_pig",
+        "body": "body_rabbit",
+        "coat": "coat_white",
+        "legs": "legs_rabbit",
+        "tail": "tail_rabbit",
+        "horns": "horns_none",
+        "special": "spec_none"
+      },
+      "bloodlines": {
+        "Dark": 80,
+        "Nature": 20
+      },
+      "skills": [
+        {
+          "skillId": "poison",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 60,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 0,
+        "fromB": 1
+      },
+      "notes": "Chứng minh 3.1: Ngoại hình Thỏ dễ thương nhưng 80% Huyết tộc Dark",
+      "rarity": "Legendary"
+    },
+    {
+      "creatureId": "CR-013",
+      "name": "Ngọc Long Thủy Triều (Ngoại hình Rồng / Nước 85%)",
+      "parentIds": [
+        "CR-001",
+        "CR-005"
+      ],
+      "generation": 1,
+      "bodyParts": {
+        "head": "head_dragon",
+        "ears": "ears_lion",
+        "eyes": "eyes_light",
+        "snout": "snout_lion",
+        "body": "body_dragon",
+        "coat": "coat_azure",
+        "legs": "legs_lion",
+        "tail": "tail_dragon",
+        "horns": "horns_dragon",
+        "special": "spec_water_fins"
+      },
+      "bloodlines": {
+        "Water": 85,
+        "Dragon": 15
+      },
+      "skills": [
+        {
+          "skillId": "water_magic",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 76,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 1,
+        "fromB": 4
+      },
+      "notes": "Chứng minh 3.1: Ngoại hình Rồng nhưng mang 85% Huyết tộc Water",
+      "rarity": "Legendary"
+    },
+    {
+      "creatureId": "CR-014",
+      "name": "Thiên Sứ Lửa Đỏ (Ngoại hình Thiên Sứ / Lửa 75%)",
+      "parentIds": [
+        "CR-002",
+        "CR-001"
+      ],
+      "generation": 1,
+      "bodyParts": {
+        "head": "head_angel",
+        "ears": "ears_dragon",
+        "eyes": "eyes_fire",
+        "snout": "snout_dragon",
+        "body": "body_angel",
+        "coat": "coat_crimson",
+        "legs": "legs_rabbit",
+        "tail": "tail_dragon",
+        "horns": "horns_halo",
+        "special": "spec_angel_wings"
+      },
+      "bloodlines": {
+        "Fire": 75,
+        "Light": 25
+      },
+      "skills": [
+        {
+          "skillId": "fireball",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 87,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 1,
+        "fromB": 3
+      },
+      "notes": "Chứng minh 3.1: Ngoại hình Thiên Sứ nhưng 75% Huyết tộc Fire",
+      "rarity": "Celestial"
+    },
+    {
+      "creatureId": "CR-015",
+      "name": "Bạch Sư Đuôi Cáo",
+      "parentIds": [
+        "CR-001",
+        "CR-003"
+      ],
+      "generation": 1,
+      "bodyParts": {
+        "head": "head_dragon",
+        "ears": "ears_dragon",
+        "eyes": "eyes_fire",
+        "snout": "snout_pig",
+        "body": "body_pig",
+        "coat": "coat_pink",
+        "legs": "legs_pig",
+        "tail": "tail_dragon",
+        "horns": "horns_dragon",
+        "special": "spec_none"
+      },
+      "bloodlines": {
+        "Fire": 55,
+        "Dragon": 45
+      },
+      "skills": [
+        {
+          "skillId": "fireball",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 73,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 4,
+        "fromB": 5
+      },
+      "notes": "",
+      "rarity": "Epic"
+    },
+    {
+      "creatureId": "CR-016",
+      "name": "Hồ Ly Vảy Ngọc",
+      "parentIds": [
+        "CR-002",
+        "CR-006"
+      ],
+      "generation": 2,
+      "bodyParts": {
+        "head": "head_angel",
+        "ears": "ears_rabbit",
+        "eyes": "eyes_light",
+        "snout": "snout_pig",
+        "body": "body_angel",
+        "coat": "coat_white",
+        "legs": "legs_rabbit",
+        "tail": "tail_fox",
+        "horns": "horns_crown",
+        "special": "spec_angel_wings"
+      },
+      "bloodlines": {
+        "Dragon": 68,
+        "Fire": 32
+      },
+      "skills": [
+        {
+          "skillId": "enhancement",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 89,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 7,
+        "fromB": 3
+      },
+      "notes": "",
+      "rarity": "Legendary"
+    },
+    {
+      "creatureId": "CR-017",
+      "name": "Thỏ Vương Miện Lửa",
+      "parentIds": [
+        "CR-003",
+        "CR-009"
+      ],
+      "generation": 3,
+      "bodyParts": {
+        "head": "head_fox",
+        "ears": "ears_pig",
+        "eyes": "eyes_cute",
+        "snout": "snout_pig",
+        "body": "body_pig",
+        "coat": "coat_white",
+        "legs": "legs_pig",
+        "tail": "tail_fox",
+        "horns": "horns_unicorn",
+        "special": "spec_crystal_spikes"
+      },
+      "bloodlines": {
+        "Dragon": 59,
+        "Fire": 28,
+        "Dark": 13
+      },
+      "skills": [
+        {
+          "skillId": "enhancement",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 73,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 5,
+        "fromB": 5
+      },
+      "notes": "",
+      "rarity": "Mythic"
+    },
+    {
+      "creatureId": "CR-018",
+      "name": "Rồng Nông Dân Tinh Thể",
+      "parentIds": [
+        "CR-004",
+        "CR-012"
+      ],
+      "generation": 2,
+      "bodyParts": {
+        "head": "head_rabbit",
+        "ears": "ears_lion",
+        "eyes": "eyes_dark",
+        "snout": "snout_fox",
+        "body": "body_rabbit",
+        "coat": "coat_white",
+        "legs": "legs_rabbit",
+        "tail": "tail_fox",
+        "horns": "horns_none",
+        "special": "spec_none"
+      },
+      "bloodlines": {
+        "Dark": 82,
+        "Nature": 18
+      },
+      "skills": [
+        {
+          "skillId": "poison",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 75,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 2,
+        "fromB": 7
+      },
+      "notes": "",
+      "rarity": "Legendary"
+    },
+    {
+      "creatureId": "CR-019",
+      "name": "Thiên Mã Hải Lưu",
+      "parentIds": [
+        "CR-005",
+        "CR-015"
+      ],
+      "generation": 2,
+      "bodyParts": {
+        "head": "head_dragon",
+        "ears": "ears_lion",
+        "eyes": "eyes_light",
+        "snout": "snout_lion",
+        "body": "body_lion",
+        "coat": "coat_azure",
+        "legs": "legs_lion",
+        "tail": "tail_dragon",
+        "horns": "horns_dragon",
+        "special": "spec_none"
+      },
+      "bloodlines": {
+        "Water": 44,
+        "Fire": 32,
+        "Dragon": 24
+      },
+      "skills": [
+        {
+          "skillId": "water_magic",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 80,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 6,
+        "fromB": 4
+      },
+      "notes": "",
+      "rarity": "Legendary"
+    },
+    {
+      "creatureId": "CR-020",
+      "name": "Kim Sư Cánh Rồng",
+      "parentIds": [
+        "CR-006",
+        "CR-018"
+      ],
+      "generation": 3,
+      "bodyParts": {
+        "head": "head_rabbit",
+        "ears": "ears_lion",
+        "eyes": "eyes_dark",
+        "snout": "snout_pig",
+        "body": "body_rabbit",
+        "coat": "coat_white",
+        "legs": "legs_rabbit",
+        "tail": "tail_fox",
+        "horns": "horns_crown",
+        "special": "spec_angel_wings"
+      },
+      "bloodlines": {
+        "Dark": 46,
+        "Dragon": 28,
+        "Fire": 26
+      },
+      "skills": [
+        {
+          "skillId": "poison",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 75,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 5,
+        "fromB": 5
+      },
+      "notes": "",
+      "rarity": "Mythic"
+    },
+    {
+      "creatureId": "CR-021",
+      "name": "Mộc Trư Đuôi Xoắn",
+      "parentIds": [
+        "CR-007",
+        "CR-001"
+      ],
+      "generation": 2,
+      "bodyParts": {
+        "head": "head_angel",
+        "ears": "ears_dragon",
+        "eyes": "eyes_fire",
+        "snout": "snout_dragon",
+        "body": "body_dragon",
+        "coat": "coat_jade_scale",
+        "legs": "legs_dragon",
+        "tail": "tail_dragon",
+        "horns": "horns_dragon",
+        "special": "spec_dragon_wings"
+      },
+      "bloodlines": {
+        "Fire": 73,
+        "Dragon": 27
+      },
+      "skills": [
+        {
+          "skillId": "fireball",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 82,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 5,
+        "fromB": 4
+      },
+      "notes": "",
+      "rarity": "Legendary"
+    },
+    {
+      "creatureId": "CR-022",
+      "name": "Phong Hồ Hào Quang",
+      "parentIds": [
+        "CR-008",
+        "CR-003"
+      ],
+      "generation": 2,
+      "bodyParts": {
+        "head": "head_angel",
+        "ears": "ears_rabbit",
+        "eyes": "eyes_cute",
+        "snout": "snout_pig",
+        "body": "body_angel",
+        "coat": "coat_pink",
+        "legs": "legs_pig",
+        "tail": "tail_pig",
+        "horns": "horns_dragon",
+        "special": "spec_none"
+      },
+      "bloodlines": {
+        "Dragon": 63,
+        "Fire": 21,
+        "Earth": 16
+      },
+      "skills": [
+        {
+          "skillId": "enhancement",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 72,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 3,
+        "fromB": 6
+      },
+      "notes": "",
+      "rarity": "Legendary"
+    },
+    {
+      "creatureId": "CR-023",
+      "name": "Ám Long Sừng Kỳ Lân",
+      "parentIds": [
+        "CR-001",
+        "CR-005"
+      ],
+      "generation": 1,
+      "bodyParts": {
+        "head": "head_lion",
+        "ears": "ears_lion",
+        "eyes": "eyes_fire",
+        "snout": "snout_dragon",
+        "body": "body_lion",
+        "coat": "coat_azure",
+        "legs": "legs_dragon",
+        "tail": "tail_lion",
+        "horns": "horns_crown",
+        "special": "spec_water_fins"
+      },
+      "bloodlines": {
+        "Fire": 49,
+        "Water": 40,
+        "Light": 11
+      },
+      "skills": [
+        {
+          "skillId": "fireball",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 81,
+      "unlockedForms": [
+        "base"
+      ],
+      "activeForm": "base",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 3,
+        "fromB": 7
+      },
+      "notes": "",
+      "rarity": "Legendary"
+    },
+    {
+      "creatureId": "CR-024",
+      "name": "Thiên Long Vô Cực",
+      "parentIds": [
+        "CR-002",
+        "CR-007"
+      ],
+      "generation": 2,
+      "bodyParts": {
+        "head": "head_angel",
+        "ears": "ears_dragon",
+        "eyes": "eyes_light",
+        "snout": "snout_pig",
+        "body": "body_dragon",
+        "coat": "coat_jade_scale",
+        "legs": "legs_dragon",
+        "tail": "tail_fox",
+        "horns": "horns_crown",
+        "special": "spec_angel_wings"
+      },
+      "bloodlines": {
+        "Dragon": 77,
+        "Fire": 23
+      },
+      "skills": [
+        {
+          "skillId": "enhancement",
+          "level": 1
+        },
+        {
+          "skillId": "shield",
+          "level": 1
+        }
+      ],
+      "ivScore": 83,
+      "unlockedForms": [
+        "base",
+        "dragon_form",
+        "infinity_form"
+      ],
+      "activeForm": "infinity_form",
+      "equippedSkin": "none",
+      "ownedSkins": [
+        "none"
+      ],
+      "createdAt": "2026-12-18T05:00:00Z",
+      "inheritanceStats": {
+        "fromA": 4,
+        "fromB": 6
+      },
+      "notes": "",
+      "rarity": "Celestial"
+    }
+  ]
+}

@@ -6,15 +6,23 @@ Kho lưu trữ **chỉ chứa bộ báo cáo kiểm toán & phân tích thiết 
 
 ---
 
-## Báo Cáo Mới Nhất — HDEX-002 (Phản Biện Độc Lập) & HDEX-001 (Thiết Kế HeoDex 2.0)
+## Báo Cáo Mới Nhất — BREEDING-001 (Thiết Kế & Mô Phỏng Breeding 2.0) & HDEX-001/002
 
-- **[HEODEX_2.0_REVIEW_REPORT.md](./HEODEX_2.0_REVIEW_REPORT.md)** (`HDEX-002` — `~49 KB`) — **Báo cáo Phản biện & Kiểm định Độc lập HeoDex 2.0**: chỉ ra `CRIT-01`–`08` từ Source Code & 4 báo cáo đầu vào, phản biện 8 câu hỏi thiết kế, kiểm tra nhất quán 66 giống & 60 công thức, đánh giá UX 3 nhóm người chơi, và đề xuất hiệu chỉnh `DEC-01` → `DEC-12` (`READ-ONLY`).
+- **[BREEDING_2.0_GAMEPLAY_DESIGN.md](./BREEDING_2.0_GAMEPLAY_DESIGN.md)** (`BREEDING-001` — `~30 KB`) — Thiết kế tổng thể Breeding 2.0 (`Basic`, `Genetic 3 tầng`, `Secret Rule Engine + 3 tầng Manh mối`, `Mutation Boss/Z3-Z4`), kiểm toán 60 công thức + B-DISC-01..06, quy trình UX 10 bước, xử lý cá thể trùng lặp & 10 tiêu chuẩn đánh giá (READ-ONLY).
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_2.0_GAMEPLAY_DESIGN.md`
+- **[BREEDING_2.0_SIMULATION_REPORT.md](./BREEDING_2.0_SIMULATION_REPORT.md)** (`BREEDING-001` — `~18 KB`) — Mô hình xác suất kiểm chứng (tổng = 100%, trần IV SS <= 15%, Soft-Pity +10%/miss), mô phỏng từ đầu đến cuối **5 tình huống (CASE 01–05)** & **Monte Carlo 1.000 / 10.000 lượt**.
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_2.0_SIMULATION_REPORT.md`
+- **[BREEDING_2.0_ECONOMY_ANALYSIS.md](./BREEDING_2.0_ECONOMY_ANALYSIS.md)** (`BREEDING-001` — `~10 KB`) — Phân tích chi phí, thời gian, chống FOMO/tích trữ, nguồn vật phẩm Boss/Z3-Z4 và 3 kịch bản kinh tế chống lạm phát AUD-03 (A/B/C, rõ nhãn [GIẢ ĐỊNH]).
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_2.0_ECONOMY_ANALYSIS.md`
+- **[BREEDING_2.0_DECISION_LOG.md](./BREEDING_2.0_DECISION_LOG.md)** (`BREEDING-001` — `~13 KB`) — Hồ sơ **12 quyết định mở (BDEC-01 → BDEC-12)** giữ nguyên trạng thái PENDING chờ Chủ dự án phê duyệt.
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_2.0_DECISION_LOG.md`
+- **[HEODEX_2.0_REVIEW_REPORT.md](./HEODEX_2.0_REVIEW_REPORT.md)** (`HDEX-002` — `~49 KB`) — Báo cáo Phản biện & Kiểm định Độc lập HeoDex 2.0 (CRIT-01..08, phản biện 8 câu hỏi & UX 3 nhóm).
   - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/HEODEX_2.0_REVIEW_REPORT.md`
-- **[HEODEX_2.0_DECISION_LOG.md](./HEODEX_2.0_DECISION_LOG.md)** (`HDEX-001 + HDEX-002` — `~22 KB`) — Hồ sơ **12 quyết định mở (`DEC-01` → `DEC-12`)** đã cập nhật khuyến nghị phản biện `HDEX-002`, giữ nguyên 100% trạng thái `PENDING` chờ Chủ dự án phê duyệt.
+- **[HEODEX_2.0_DECISION_LOG.md](./HEODEX_2.0_DECISION_LOG.md)** (`HDEX-001 + HDEX-002` — `~22 KB`) — Hồ sơ **12 quyết định HeoDex (DEC-01 → DEC-12)** trạng thái PENDING.
   - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/HEODEX_2.0_DECISION_LOG.md`
-- **[HEODEX_2.0_DESIGN_PROPOSAL.md](./HEODEX_2.0_DESIGN_PROPOSAL.md)** (`HDEX-001` — `~103 KB`, đủ 11 phần & 4 sơ đồ Mermaid) — Thiết kế HeoDex 2.0 gốc: đối chiếu Source Code (`DISC-01`–`03`), 11 Gia tộc, 8 Nguyên tố + `Neutral`, Chủ đề đa nhãn, **bảng 66/66 giống heo (12 cột)**, **60/60 công thức lai (`BF-001` → `BF-060`)**, Di truyền 3 tầng, Combat & Lộ trình 5 giai đoạn.
+- **[HEODEX_2.0_DESIGN_PROPOSAL.md](./HEODEX_2.0_DESIGN_PROPOSAL.md)** (`HDEX-001` — `~103 KB`, đủ 11 phần & 4 sơ đồ Mermaid) — Thiết kế HeoDex 2.0 gốc (**66/66 giống**, **60/60 công thức lai**).
   - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/HEODEX_2.0_DESIGN_PROPOSAL.md`
-- **[PIG_COLLECTION_REORGANIZATION_AUDIT.md](./PIG_COLLECTION_REORGANIZATION_AUDIT.md)** (`~63 KB`, kèm 3 sơ đồ Mermaid) — Kiểm kê toàn diện **66/66 giống heo**, **60/60 công thức lai tạo (`BF-001` → `BF-060`)**, bản đồ phân loại Gia tộc–Nguyên tố–Chủ đề, 5 cụm trùng lặp và định hướng Chiến đấu / Săn Boss / Dungeon.
+- **[PIG_COLLECTION_REORGANIZATION_AUDIT.md](./PIG_COLLECTION_REORGANIZATION_AUDIT.md)** (`~63 KB`, kèm 3 sơ đồ Mermaid) — Kiểm kê **66/66 giống heo** & **60/60 công thức lai tạo**.
   - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/PIG_COLLECTION_REORGANIZATION_AUDIT.md`
 ---
 

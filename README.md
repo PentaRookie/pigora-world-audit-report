@@ -6,24 +6,31 @@ Kho lưu trữ **chỉ chứa bộ báo cáo kiểm toán & phân tích thiết 
 
 ---
 
-## Báo Cáo Mới Nhất — BREEDING-001 (Thiết Kế & Mô Phỏng Breeding 2.0) & HDEX-001/002
+## Báo Cáo Mới Nhất — BREEDING-002 (Kiểm Định Di Truyền & Kinh Tế — `CONDITIONAL PASS`) & BREEDING-001
 
-- **[BREEDING_2.0_GAMEPLAY_DESIGN.md](./BREEDING_2.0_GAMEPLAY_DESIGN.md)** (`BREEDING-001` — `~30 KB`) — Thiết kế tổng thể Breeding 2.0 (`Basic`, `Genetic 3 tầng`, `Secret Rule Engine + 3 tầng Manh mối`, `Mutation Boss/Z3-Z4`), kiểm toán 60 công thức + B-DISC-01..06, quy trình UX 10 bước, xử lý cá thể trùng lặp & 10 tiêu chuẩn đánh giá (READ-ONLY).
-  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_2.0_GAMEPLAY_DESIGN.md`
-- **[BREEDING_2.0_SIMULATION_REPORT.md](./BREEDING_2.0_SIMULATION_REPORT.md)** (`BREEDING-001` — `~18 KB`) — Mô hình xác suất kiểm chứng (tổng = 100%, trần IV SS <= 15%, Soft-Pity +10%/miss), mô phỏng từ đầu đến cuối **5 tình huống (CASE 01–05)** & **Monte Carlo 1.000 / 10.000 lượt**.
-  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_2.0_SIMULATION_REPORT.md`
-- **[BREEDING_2.0_ECONOMY_ANALYSIS.md](./BREEDING_2.0_ECONOMY_ANALYSIS.md)** (`BREEDING-001` — `~10 KB`) — Phân tích chi phí, thời gian, chống FOMO/tích trữ, nguồn vật phẩm Boss/Z3-Z4 và 3 kịch bản kinh tế chống lạm phát AUD-03 (A/B/C, rõ nhãn [GIẢ ĐỊNH]).
-  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_2.0_ECONOMY_ANALYSIS.md`
-- **[BREEDING_2.0_DECISION_LOG.md](./BREEDING_2.0_DECISION_LOG.md)** (`BREEDING-001` — `~13 KB`) — Hồ sơ **12 quyết định mở (BDEC-01 → BDEC-12)** giữ nguyên trạng thái PENDING chờ Chủ dự án phê duyệt.
-  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_2.0_DECISION_LOG.md`
-- **[HEODEX_2.0_REVIEW_REPORT.md](./HEODEX_2.0_REVIEW_REPORT.md)** (`HDEX-002` — `~49 KB`) — Báo cáo Phản biện & Kiểm định Độc lập HeoDex 2.0 (CRIT-01..08, phản biện 8 câu hỏi & UX 3 nhóm).
-  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/HEODEX_2.0_REVIEW_REPORT.md`
-- **[HEODEX_2.0_DECISION_LOG.md](./HEODEX_2.0_DECISION_LOG.md)** (`HDEX-001 + HDEX-002` — `~22 KB`) — Hồ sơ **12 quyết định HeoDex (DEC-01 → DEC-12)** trạng thái PENDING.
-  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/HEODEX_2.0_DECISION_LOG.md`
-- **[HEODEX_2.0_DESIGN_PROPOSAL.md](./HEODEX_2.0_DESIGN_PROPOSAL.md)** (`HDEX-001` — `~103 KB`, đủ 11 phần & 4 sơ đồ Mermaid) — Thiết kế HeoDex 2.0 gốc (**66/66 giống**, **60/60 công thức lai**).
-  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/HEODEX_2.0_DESIGN_PROPOSAL.md`
-- **[PIG_COLLECTION_REORGANIZATION_AUDIT.md](./PIG_COLLECTION_REORGANIZATION_AUDIT.md)** (`~63 KB`, kèm 3 sơ đồ Mermaid) — Kiểm kê **66/66 giống heo** & **60/60 công thức lai tạo**.
-  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/PIG_COLLECTION_REORGANIZATION_AUDIT.md`
+### Bộ 8 Tài Liệu BREEDING-002 (`CONDITIONAL PASS` — READ-ONLY)
+- **[BREEDING_002_FINAL_RECOMMENDATION.md](./BREEDING_002_FINAL_RECOMMENDATION.md)** (`~11 KB`) — **Kết luận `CONDITIONAL PASS`**, phân loại minh bạch 5 nhóm A–E, rủi ro R-01..03 & **10 quyết định `B2DEC-01` → `B2DEC-10`** chờ Chủ dự án.
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_002_FINAL_RECOMMENDATION.md`
+- **[BREEDING_2.0_GENETIC_INHERITANCE_MODEL.md](./BREEDING_2.0_GENETIC_INHERITANCE_MODEL.md)** (`~12 KB`) — Mô hình Di truyền Lưỡng bội 4-Locus `(dom, rec)` + Falconer IV tách 6 lớp độc lập & 9 câu hỏi.
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_2.0_GENETIC_INHERITANCE_MODEL.md`
+- **[BREEDING_2.0_MULTI_GENERATION_SIMULATION.md](./BREEDING_2.0_MULTI_GENERATION_SIMULATION.md)** (`~8 KB`) — Mô phỏng **5 chuỗi đa thế hệ (`Gen 1 → Gen 5`, `10.000` dòng/chuỗi)**: tái xuất hiện gen Rồng (`24.25%`), `SOLAR_DRAGON` (`44.57%`), Common lên `S+` (`55.68%`), `Shiny` `35%` carrier (`42.54%`), pha loãng outcross (`100% → 6.29%`).
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_2.0_MULTI_GENERATION_SIMULATION.md`
+- **[BREEDING_2.0_SOFT_PITY_AUDIT.md](./BREEDING_2.0_SOFT_PITY_AUDIT.md)** (`~6 KB`) — Kiểm định Soft Pity, chứng minh lỗ hổng gian lận Account-wide (`29.07%` vàng), đề xuất Per-Target-Rule Asymptotic (`P_0=22%, P_cap=65%`).
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_2.0_SOFT_PITY_AUDIT.md`
+- **[BREEDING_2.0_ECONOMY_STRESS_TEST.md](./BREEDING_2.0_ECONOMY_STRESS_TEST.md)** (`~9 KB`) — Stress Test 30 ngày **6 nhóm người chơi × 4 chính sách**, bác bỏ cắt phẳng `50–65%` (`M2`), đề xuất **`M3` (`Quota 3/ngày + Lũy tiến`)** giảm gap `220x → 15.63x`.
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_2.0_ECONOMY_STRESS_TEST.md`
+- **[BREEDING_2.0_PLAYER_PROGRESSION_LOOP.md](./BREEDING_2.0_PLAYER_PROGRESSION_LOOP.md)** (`~7 KB`) — Vòng đời 8 giai đoạn của 1 cá thể & 5 trụ cột bảo toàn giá trị `Common`/hiếm/gen/ngoại hình.
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_2.0_PLAYER_PROGRESSION_LOOP.md`
+- **[BREEDING_2.0_MONTE_CARLO_VALIDATION.md](./BREEDING_2.0_MONTE_CARLO_VALIDATION.md)** (`~6 KB`) — Điều tra pháp y con số `15.22%` (lỗi trùng seed `202610000`) & tái kiểm chứng `1.000 / 10.000 / 100.000` lượt (`15.057%`, `95% CI`, $\chi^2$).
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_2.0_MONTE_CARLO_VALIDATION.md`
+- **[BREEDING_2.0_SCALABILITY_ARCHITECTURE.md](./BREEDING_2.0_SCALABILITY_ARCHITECTURE.md)** (`~8 KB`) — Kiến trúc Data-Driven (`66 → 1.000+` loài), `Inverted Tag Rule Engine`, Shadow Schema SQLite & giới hạn VRAM WebGL.
+  - Link Raw Text: `https://raw.githubusercontent.com/PentaRookie/pigora-world-audit-report/main/BREEDING_2.0_SCALABILITY_ARCHITECTURE.md`
+- **Mã nguồn & Config Mô phỏng Độc lập:** [`breeding_002_sim/run_breeding_002_sim.mjs`](./breeding_002_sim/run_breeding_002_sim.mjs) · [`config/`](./breeding_002_sim/config) · [`sim_results.json`](./breeding_002_sim/output/sim_results.json)
+
+### Tài Liệu BREEDING-001 & HDEX-001/002 (Đã lưu trước đó)
+- **[BREEDING_2.0_GAMEPLAY_DESIGN.md](./BREEDING_2.0_GAMEPLAY_DESIGN.md)** (`BREEDING-001`) · **[BREEDING_2.0_SIMULATION_REPORT.md](./BREEDING_2.0_SIMULATION_REPORT.md)** · **[BREEDING_2.0_ECONOMY_ANALYSIS.md](./BREEDING_2.0_ECONOMY_ANALYSIS.md)** · **[BREEDING_2.0_DECISION_LOG.md](./BREEDING_2.0_DECISION_LOG.md)**
+- **[HEODEX_2.0_REVIEW_REPORT.md](./HEODEX_2.0_REVIEW_REPORT.md)** (`HDEX-002`) · **[HEODEX_2.0_DECISION_LOG.md](./HEODEX_2.0_DECISION_LOG.md)** · **[HEODEX_2.0_DESIGN_PROPOSAL.md](./HEODEX_2.0_DESIGN_PROPOSAL.md)** (`HDEX-001`)
+- **[PIG_COLLECTION_REORGANIZATION_AUDIT.md](./PIG_COLLECTION_REORGANIZATION_AUDIT.md)** (`~63 KB`, kèm 3 sơ đồ Mermaid)
 ---
 
 ## Bản Đọc Liền Mạch Toàn Hệ Thống (Text-Only Master Review)

@@ -1,0 +1,30 @@
+{
+  "version": "breeding-002-pity-audit-v1",
+  "seeds": {
+    "per_target_10k": 4001001,
+    "account_wide_exploit_10k": 4002001,
+    "parent_pair_10k": 4003001
+  },
+  "numDiscoveries": 10000,
+  "baseSecretChance": 0.22,
+  "asymptoticSoftPity": {
+    "formula": "P_cap - (P_cap - P_0) * exp(-lambda * misses)",
+    "P_0": 0.22,
+    "P_cap": 0.65,
+    "lambda": 0.28,
+    "hardGuaranteeAllowed": false
+  },
+  "exploitTest": {
+    "cheapCommonNestFee": 50,
+    "targetCelestialNestFee": 1200,
+    "targetCatalystFee": 400,
+    "targetBossRitualFee": 1500,
+    "accountWideTriggerThreshold": 4
+  },
+  "appliesToMatrix": {
+    "knownBasicRecipes": false,
+    "undiscoveredSecretRecipes": true,
+    "geneticAndShinyMutations": false,
+    "fallbackCommonBreeding": false
+  }
+}

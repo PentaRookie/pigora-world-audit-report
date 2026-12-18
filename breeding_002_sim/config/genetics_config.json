@@ -1,0 +1,77 @@
+{
+  "version": "breeding-002-diploid-v1",
+  "description": "Independent diploid-inspired 4-locus + quantitative Falconer IV genetic model (READ-ONLY simulation config)",
+  "seeds": {
+    "mc_mendelian_1k": 1001001,
+    "mc_mendelian_10k": 1001002,
+    "mc_mendelian_100k": 1001003,
+    "mc_iv_cap_1k_case3": 2003001,
+    "mc_iv_cap_10k_case3": 2003002,
+    "mc_iv_cap_100k_case3": 2003003,
+    "mc_iv_cap_10k_case4": 2004002,
+    "mc_iv_cap_10k_case5b": 2005002,
+    "multigen_chain1": 3001000,
+    "multigen_chain2": 3002000,
+    "multigen_chain3": 3003000,
+    "multigen_chain4": 3004000,
+    "multigen_chain5": 3005000
+  },
+  "loci": {
+    "element": {
+      "maxSlotsPerPig": 2,
+      "type": "diploid_alleles",
+      "naturalMutationRate": 0.015,
+      "itemMutationBoost": 0.12
+    },
+    "bloodline": {
+      "maxSlotsPerPig": 2,
+      "type": "diploid_alleles",
+      "bossItemDominanceBoost": 0.20,
+      "naturalAwakeningRate": 0.005
+    },
+    "passive": {
+      "maxSlotsPerPig": 2,
+      "type": "diploid_alleles",
+      "expressesCount": 1,
+      "baseInheritChance": 0.50,
+      "genLockGuaranteed": true
+    },
+    "coatVariant": {
+      "maxSlotsPerPig": 2,
+      "shinyAllele": "s",
+      "normalAllele": "S",
+      "incompletePenetranceForCarrier": 0.35,
+      "homozygousPenetrance": 1.0,
+      "naturalDeNovoShinyRate": 0.015,
+      "phoenixFeatherCarrierBoost": 0.15
+    }
+  },
+  "ivModel": {
+    "heritabilityH2": 0.70,
+    "populationMean": 50.0,
+    "environmentalSigma": 10.0,
+    "grades": {
+      "C": { "min": 0, "max": 39.9999 },
+      "B": { "min": 40, "max": 54.9999 },
+      "A": { "min": 55, "max": 69.9999 },
+      "S": { "min": 70, "max": 84.9999 },
+      "SS": { "min": 85, "max": 100 }
+    },
+    "ssHardCapProb": 0.15,
+    "maxItemIvDelta": 4.0
+  },
+  "compoundTraits": [
+    {
+      "id": "SOLAR_DRAGON_RESONANCE",
+      "requiredAlleles": ["DRAGON_BLOOD", "LIGHT_ESSENCE"],
+      "unlockThreshold": "homozygous_or_boss_catalyst",
+      "combatEffect": "True Fire-Light dual burst + team burn cleanse"
+    },
+    {
+      "id": "THERMAL_SHOCK",
+      "requiredAlleles": ["FIRE", "ICE"],
+      "unlockThreshold": "heterozygous_carrier_resonance",
+      "combatEffect": "Bypass 15% elemental resistance when Frost/Burn active"
+    }
+  ]
+}

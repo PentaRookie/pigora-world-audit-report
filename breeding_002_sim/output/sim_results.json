@@ -1,0 +1,800 @@
+{
+  "generatedAt": "2026-12-18T02:53:59.300Z",
+  "monteCarloValidation": {
+    "mendelianTheoPct": {
+      "DD": 25,
+      "Dn": 50,
+      "nn": 25
+    },
+    "mendelianRuns": {
+      "1000": {
+        "seed": 1001001,
+        "counts": {
+          "DD": 250,
+          "Dn": 502,
+          "nn": 248
+        },
+        "obsPct": {
+          "DD": 25,
+          "Dn": 50.2,
+          "nn": 24.8
+        },
+        "chi2": 0.024,
+        "dd_ci95": [
+          22.4153,
+          27.776
+        ],
+        "dd_z": 0
+      },
+      "10000": {
+        "seed": 1001002,
+        "counts": {
+          "DD": 2430,
+          "Dn": 4994,
+          "nn": 2576
+        },
+        "obsPct": {
+          "DD": 24.3,
+          "Dn": 49.94,
+          "nn": 25.76
+        },
+        "chi2": 4.2776,
+        "dd_ci95": [
+          23.4694,
+          25.1504
+        ],
+        "dd_z": -1.617
+      },
+      "100000": {
+        "seed": 1001003,
+        "counts": {
+          "DD": 24841,
+          "Dn": 50032,
+          "nn": 25127
+        },
+        "obsPct": {
+          "DD": 24.84,
+          "Dn": 50.03,
+          "nn": 25.13
+        },
+        "chi2": 1.6769,
+        "dd_ci95": [
+          24.5742,
+          25.1098
+        ],
+        "dd_z": -1.161
+      }
+    },
+    "ivCapRuns": {
+      "1000": {
+        "seed": 2003001,
+        "counts": {
+          "C": 0,
+          "B": 13,
+          "A": 217,
+          "S": 628,
+          "SS": 142
+        },
+        "ssPct": 14.2,
+        "ss_sePct": 1.129,
+        "ss_ci95": [
+          12.1734,
+          16.5006
+        ],
+        "ss_z": -0.708,
+        "chi2": 0.9745
+      },
+      "10000": {
+        "seed": 2003002,
+        "counts": {
+          "C": 1,
+          "B": 117,
+          "A": 2105,
+          "S": 6269,
+          "SS": 1508
+        },
+        "ssPct": 15.08,
+        "ss_sePct": 0.357,
+        "ss_ci95": [
+          14.392,
+          15.7948
+        ],
+        "ss_z": 0.224,
+        "chi2": 2.2447
+      },
+      "100000": {
+        "seed": 2003003,
+        "counts": {
+          "C": 6,
+          "B": 1079,
+          "A": 21583,
+          "S": 62275,
+          "SS": 15057
+        },
+        "ssPct": 15.057,
+        "ss_sePct": 0.113,
+        "ss_ci95": [
+          14.8367,
+          15.28
+        ],
+        "ss_z": 0.505,
+        "chi2": 0.774
+      }
+    },
+    "distinct10K": [
+      {
+        "id": "CASE03_avg3.8_boost0.25",
+        "seed": 2003002,
+        "ssCount": 1508,
+        "ssPct": 15.08,
+        "ci95": [
+          14.392,
+          15.7948
+        ],
+        "z": 0.224
+      },
+      {
+        "id": "CASE04_avg4.0_boost0.25",
+        "seed": 2004002,
+        "ssCount": 1493,
+        "ssPct": 14.93,
+        "ci95": [
+          14.245,
+          15.642
+        ],
+        "z": -0.196
+      },
+      {
+        "id": "CASE05B_avg4.0_boost0.20",
+        "seed": 2005002,
+        "ssCount": 1506,
+        "ssPct": 15.06,
+        "ci95": [
+          14.3724,
+          15.7744
+        ],
+        "z": 0.168
+      }
+    ]
+  },
+  "multiGenerationChains": {
+    "N": 10000,
+    "chain1_dragonResurfacing": {
+      "g1CarrierPct": 100,
+      "g2OutcrossRetainedPct": 49.43,
+      "g3ResurfacedHomoPct": 24.25,
+      "g3CarrierPct": 50.98,
+      "g3LostPct": 24.77,
+      "g4BossAwakenedPct": 41.54,
+      "g5SolarDragonCompoundPct": 44.57,
+      "ivMeanByGen": [
+        67.55,
+        60.33,
+        59.38,
+        65.79,
+        70.7
+      ]
+    },
+    "chain2_commonIvForge": {
+      "ivMeanByGen": [
+        53.6,
+        58.21,
+        62.05,
+        67.82,
+        71.36
+      ],
+      "pctGradeSPlusByGen": [
+        4.81,
+        13.23,
+        23.16,
+        41.98,
+        55.68
+      ],
+      "passiveRetainedGen5Pct": 91.11
+    },
+    "chain3_shinyPenetrance": {
+      "f1VisiblePct": 34.98,
+      "f2HiddenCarrierPct": 32.8,
+      "f3TrueHomoShinyPct": 24.52,
+      "f3CarrierVisiblePct": 18.02,
+      "f3TotalVisiblePct": 42.54,
+      "f4WithPhoenixFeatherPct": 49.8
+    },
+    "chain4_thermalShock": {
+      "g1HybridPct": 100,
+      "g2OutcrossKeptIcePct": 50.59,
+      "g3ThermalShockPct": 49.95,
+      "g5GenLockDualPct": 100
+    },
+    "chain5_carelessDilution": {
+      "retainedDrgAllelePctByGen1to5": [
+        100,
+        50,
+        24.44,
+        12.17,
+        6.29
+      ],
+      "theoreticalByGen1to5": [
+        100,
+        50,
+        25,
+        12.5,
+        6.25
+      ]
+    }
+  },
+  "softPityAudit": {
+    "perTargetAsymptotic": {
+      "seed": 4001001,
+      "discoveries": 10000,
+      "P_0": 0.22,
+      "P_cap": 0.65,
+      "lambda": 0.28,
+      "totalBreeds": 29375,
+      "avgTries": 2.938,
+      "within3Pct": 68.52,
+      "within5Pct": 91.61,
+      "within8Pct": 99.31,
+      "over10Pct": 0.15,
+      "maxTries": 16
+    },
+    "accountWideExploitProof": {
+      "seed": 4002001,
+      "pAt0": 22,
+      "pAt4": 50.97,
+      "avgGoldCostHonestPerTarget": 9106,
+      "avgGoldCostWithCommonStackingExploit": 6459,
+      "goldSavedByExploitPct": 29.07
+    }
+  },
+  "economyStressTest30Days": {
+    "M1_CURRENT": {
+      "policyName": "M1: Hiện tại (Bán 100% giá computePigSellPriceGold, không sink Gen)",
+      "cohorts": {
+        "NEW_PLAYER": {
+          "label": "Người chơi mới (Ngày 1-7)",
+          "totalPigsBred": 60,
+          "totalPigsSold": 30,
+          "faucetNonBreed30d": 13500,
+          "faucetBreedSell30d": 5810,
+          "sinkNonBreed30d": 5400,
+          "sinkBreed30d": 4400,
+          "breedNetGold30d": 1410,
+          "breedReturnRatio": 1.32,
+          "netGold30d": 9510,
+          "bredRarityCount": {
+            "common": 38,
+            "uncommon": 16,
+            "rare": 6,
+            "epic": 0,
+            "legendary": 0,
+            "mythic": 0,
+            "celestial": 0
+          }
+        },
+        "CASUAL": {
+          "label": "Người chơi casual",
+          "totalPigsBred": 90,
+          "totalPigsSold": 41,
+          "faucetNonBreed30d": 24000,
+          "faucetBreedSell30d": 24535,
+          "sinkNonBreed30d": 8400,
+          "sinkBreed30d": 17750,
+          "breedNetGold30d": 6785,
+          "breedReturnRatio": 1.382,
+          "netGold30d": 22385,
+          "bredRarityCount": {
+            "common": 22,
+            "uncommon": 22,
+            "rare": 30,
+            "epic": 13,
+            "legendary": 3,
+            "mythic": 0,
+            "celestial": 0
+          }
+        },
+        "REGULAR": {
+          "label": "Người chơi thường xuyên",
+          "totalPigsBred": 180,
+          "totalPigsSold": 103,
+          "faucetNonBreed30d": 40500,
+          "faucetBreedSell30d": 216652,
+          "sinkNonBreed30d": 12000,
+          "sinkBreed30d": 83350,
+          "breedNetGold30d": 133302,
+          "breedReturnRatio": 2.599,
+          "netGold30d": 161802,
+          "bredRarityCount": {
+            "common": 6,
+            "uncommon": 18,
+            "rare": 41,
+            "epic": 53,
+            "legendary": 45,
+            "mythic": 15,
+            "celestial": 2
+          }
+        },
+        "BREED_OPTIMIZER": {
+          "label": "Người chơi tối ưu hóa lai tạo",
+          "totalPigsBred": 360,
+          "totalPigsSold": 281,
+          "faucetNonBreed30d": 48000,
+          "faucetBreedSell30d": 1160989,
+          "sinkNonBreed30d": 13500,
+          "sinkBreed30d": 263150,
+          "breedNetGold30d": 897839,
+          "breedReturnRatio": 4.412,
+          "netGold30d": 932339,
+          "bredRarityCount": {
+            "common": 10,
+            "uncommon": 20,
+            "rare": 27,
+            "epic": 81,
+            "legendary": 96,
+            "mythic": 77,
+            "celestial": 49
+          }
+        },
+        "RARE_HUNTER": {
+          "label": "Người chơi chuyên săn cá thể hiếm",
+          "totalPigsBred": 300,
+          "totalPigsSold": 200,
+          "faucetNonBreed30d": 54000,
+          "faucetBreedSell30d": 1050021,
+          "sinkNonBreed30d": 15000,
+          "sinkBreed30d": 270350,
+          "breedNetGold30d": 779671,
+          "breedReturnRatio": 3.884,
+          "netGold30d": 818671,
+          "bredRarityCount": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 9,
+            "epic": 55,
+            "legendary": 69,
+            "mythic": 103,
+            "celestial": 64
+          }
+        },
+        "VETERAN_HOARDER": {
+          "label": "Người chơi cũ nhiều tài nguyên & sự kiện",
+          "totalPigsBred": 450,
+          "totalPigsSold": 367,
+          "faucetNonBreed30d": 72000,
+          "faucetBreedSell30d": 2496267,
+          "sinkNonBreed30d": 10500,
+          "sinkBreed30d": 464550,
+          "breedNetGold30d": 2031717,
+          "breedReturnRatio": 5.374,
+          "netGold30d": 2093217,
+          "bredRarityCount": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 0,
+            "epic": 46,
+            "legendary": 78,
+            "mythic": 153,
+            "celestial": 173
+          }
+        }
+      },
+      "gapSummary": {
+        "newPlayerNet30d": 9510,
+        "optimizerNet30d": 932339,
+        "veteranNet30d": 2093217,
+        "veteranToNewRatio": 220.11
+      }
+    },
+    "M2_B001_FLAT_65": {
+      "policyName": "M2: Đề xuất BREEDING-001 (Bán phẳng 65% mọi bậc + phí Khóa Gen 600G / Boss 1500G)",
+      "cohorts": {
+        "NEW_PLAYER": {
+          "label": "Người chơi mới (Ngày 1-7)",
+          "totalPigsBred": 60,
+          "totalPigsSold": 29,
+          "faucetNonBreed30d": 13500,
+          "faucetBreedSell30d": 3317,
+          "sinkNonBreed30d": 5400,
+          "sinkBreed30d": 4500,
+          "breedNetGold30d": -1183,
+          "breedReturnRatio": 0.737,
+          "netGold30d": 6917,
+          "bredRarityCount": {
+            "common": 39,
+            "uncommon": 12,
+            "rare": 9,
+            "epic": 0,
+            "legendary": 0,
+            "mythic": 0,
+            "celestial": 0
+          }
+        },
+        "CASUAL": {
+          "label": "Người chơi casual",
+          "totalPigsBred": 90,
+          "totalPigsSold": 39,
+          "faucetNonBreed30d": 24000,
+          "faucetBreedSell30d": 14761,
+          "sinkNonBreed30d": 8400,
+          "sinkBreed30d": 18950,
+          "breedNetGold30d": -4189,
+          "breedReturnRatio": 0.779,
+          "netGold30d": 11411,
+          "bredRarityCount": {
+            "common": 17,
+            "uncommon": 17,
+            "rare": 35,
+            "epic": 21,
+            "legendary": 0,
+            "mythic": 0,
+            "celestial": 0
+          }
+        },
+        "REGULAR": {
+          "label": "Người chơi thường xuyên",
+          "totalPigsBred": 180,
+          "totalPigsSold": 103,
+          "faucetNonBreed30d": 40500,
+          "faucetBreedSell30d": 160823,
+          "sinkNonBreed30d": 12000,
+          "sinkBreed30d": 128650,
+          "breedNetGold30d": 32173,
+          "breedReturnRatio": 1.25,
+          "netGold30d": 60673,
+          "bredRarityCount": {
+            "common": 4,
+            "uncommon": 15,
+            "rare": 43,
+            "epic": 52,
+            "legendary": 41,
+            "mythic": 16,
+            "celestial": 9
+          }
+        },
+        "BREED_OPTIMIZER": {
+          "label": "Người chơi tối ưu hóa lai tạo",
+          "totalPigsBred": 360,
+          "totalPigsSold": 283,
+          "faucetNonBreed30d": 48000,
+          "faucetBreedSell30d": 801017,
+          "sinkNonBreed30d": 13500,
+          "sinkBreed30d": 390600,
+          "breedNetGold30d": 410417,
+          "breedReturnRatio": 2.051,
+          "netGold30d": 444917,
+          "bredRarityCount": {
+            "common": 15,
+            "uncommon": 15,
+            "rare": 26,
+            "epic": 55,
+            "legendary": 115,
+            "mythic": 78,
+            "celestial": 56
+          }
+        },
+        "RARE_HUNTER": {
+          "label": "Người chơi chuyên săn cá thể hiếm",
+          "totalPigsBred": 300,
+          "totalPigsSold": 206,
+          "faucetNonBreed30d": 54000,
+          "faucetBreedSell30d": 721679,
+          "sinkNonBreed30d": 15000,
+          "sinkBreed30d": 478900,
+          "breedNetGold30d": 242779,
+          "breedReturnRatio": 1.507,
+          "netGold30d": 281779,
+          "bredRarityCount": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 11,
+            "epic": 50,
+            "legendary": 79,
+            "mythic": 95,
+            "celestial": 65
+          }
+        },
+        "VETERAN_HOARDER": {
+          "label": "Người chơi cũ nhiều tài nguyên & sự kiện",
+          "totalPigsBred": 450,
+          "totalPigsSold": 395,
+          "faucetNonBreed30d": 72000,
+          "faucetBreedSell30d": 1692746,
+          "sinkNonBreed30d": 10500,
+          "sinkBreed30d": 780350,
+          "breedNetGold30d": 912396,
+          "breedReturnRatio": 2.169,
+          "netGold30d": 973896,
+          "bredRarityCount": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 0,
+            "epic": 44,
+            "legendary": 84,
+            "mythic": 163,
+            "celestial": 159
+          }
+        }
+      },
+      "gapSummary": {
+        "newPlayerNet30d": 6917,
+        "optimizerNet30d": 444917,
+        "veteranNet30d": 973896,
+        "veteranToNewRatio": 140.8
+      }
+    },
+    "M3_PROGRESSIVE_QUOTA": {
+      "policyName": "M3: Khuyến nghị BREEDING-002 (Bảo vệ Common/Rare 100%, Quota 3 con/ngày, Vượt Quota -> 30% Vàng + Heritage, Lũy tiến Mythic/Celestial 35-38%)",
+      "cohorts": {
+        "NEW_PLAYER": {
+          "label": "Người chơi mới (Ngày 1-7)",
+          "totalPigsBred": 60,
+          "totalPigsSold": 26,
+          "faucetNonBreed30d": 13500,
+          "faucetBreedSell30d": 4458,
+          "sinkNonBreed30d": 5400,
+          "sinkBreed30d": 4700,
+          "breedNetGold30d": -242,
+          "breedReturnRatio": 0.949,
+          "netGold30d": 7858,
+          "bredRarityCount": {
+            "common": 37,
+            "uncommon": 12,
+            "rare": 11,
+            "epic": 0,
+            "legendary": 0,
+            "mythic": 0,
+            "celestial": 0
+          }
+        },
+        "CASUAL": {
+          "label": "Người chơi casual",
+          "totalPigsBred": 90,
+          "totalPigsSold": 43,
+          "faucetNonBreed30d": 24000,
+          "faucetBreedSell30d": 18700,
+          "sinkNonBreed30d": 8400,
+          "sinkBreed30d": 20600,
+          "breedNetGold30d": -1900,
+          "breedReturnRatio": 0.908,
+          "netGold30d": 13700,
+          "bredRarityCount": {
+            "common": 16,
+            "uncommon": 24,
+            "rare": 33,
+            "epic": 15,
+            "legendary": 2,
+            "mythic": 0,
+            "celestial": 0
+          }
+        },
+        "REGULAR": {
+          "label": "Người chơi thường xuyên",
+          "totalPigsBred": 180,
+          "totalPigsSold": 91,
+          "faucetNonBreed30d": 40500,
+          "faucetBreedSell30d": 69608,
+          "sinkNonBreed30d": 12000,
+          "sinkBreed30d": 95650,
+          "breedNetGold30d": -26042,
+          "breedReturnRatio": 0.728,
+          "netGold30d": 2458,
+          "bredRarityCount": {
+            "common": 11,
+            "uncommon": 21,
+            "rare": 52,
+            "epic": 55,
+            "legendary": 28,
+            "mythic": 11,
+            "celestial": 2
+          }
+        },
+        "BREED_OPTIMIZER": {
+          "label": "Người chơi tối ưu hóa lai tạo",
+          "totalPigsBred": 360,
+          "totalPigsSold": 298,
+          "faucetNonBreed30d": 48000,
+          "faucetBreedSell30d": 399256,
+          "sinkNonBreed30d": 13500,
+          "sinkBreed30d": 372200,
+          "breedNetGold30d": 27056,
+          "breedReturnRatio": 1.073,
+          "netGold30d": 61556,
+          "bredRarityCount": {
+            "common": 17,
+            "uncommon": 17,
+            "rare": 41,
+            "epic": 67,
+            "legendary": 77,
+            "mythic": 85,
+            "celestial": 56
+          }
+        },
+        "RARE_HUNTER": {
+          "label": "Người chơi chuyên săn cá thể hiếm",
+          "totalPigsBred": 300,
+          "totalPigsSold": 207,
+          "faucetNonBreed30d": 54000,
+          "faucetBreedSell30d": 413347,
+          "sinkNonBreed30d": 15000,
+          "sinkBreed30d": 461400,
+          "breedNetGold30d": -48053,
+          "breedReturnRatio": 0.896,
+          "netGold30d": -9053,
+          "bredRarityCount": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 13,
+            "epic": 38,
+            "legendary": 66,
+            "mythic": 99,
+            "celestial": 84
+          }
+        },
+        "VETERAN_HOARDER": {
+          "label": "Người chơi cũ nhiều tài nguyên & sự kiện",
+          "totalPigsBred": 450,
+          "totalPigsSold": 367,
+          "faucetNonBreed30d": 72000,
+          "faucetBreedSell30d": 803623,
+          "sinkNonBreed30d": 10500,
+          "sinkBreed30d": 742300,
+          "breedNetGold30d": 61323,
+          "breedReturnRatio": 1.083,
+          "netGold30d": 122823,
+          "bredRarityCount": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 0,
+            "epic": 37,
+            "legendary": 82,
+            "mythic": 165,
+            "celestial": 166
+          }
+        }
+      },
+      "gapSummary": {
+        "newPlayerNet30d": 7858,
+        "optimizerNet30d": 61556,
+        "veteranNet30d": 122823,
+        "veteranToNewRatio": 15.63
+      }
+    },
+    "M4_ZERO_GOLD_BRED": {
+      "policyName": "M4: Cực đoan (Heo lai bán = 0 Gold, chỉ đổi Heritage Points)",
+      "cohorts": {
+        "NEW_PLAYER": {
+          "label": "Người chơi mới (Ngày 1-7)",
+          "totalPigsBred": 60,
+          "totalPigsSold": 34,
+          "faucetNonBreed30d": 13500,
+          "faucetBreedSell30d": 0,
+          "sinkNonBreed30d": 5400,
+          "sinkBreed30d": 4700,
+          "breedNetGold30d": -4700,
+          "breedReturnRatio": 0,
+          "netGold30d": 3400,
+          "bredRarityCount": {
+            "common": 34,
+            "uncommon": 18,
+            "rare": 8,
+            "epic": 0,
+            "legendary": 0,
+            "mythic": 0,
+            "celestial": 0
+          }
+        },
+        "CASUAL": {
+          "label": "Người chơi casual",
+          "totalPigsBred": 90,
+          "totalPigsSold": 42,
+          "faucetNonBreed30d": 24000,
+          "faucetBreedSell30d": 0,
+          "sinkNonBreed30d": 8400,
+          "sinkBreed30d": 26350,
+          "breedNetGold30d": -26350,
+          "breedReturnRatio": 0,
+          "netGold30d": -10750,
+          "bredRarityCount": {
+            "common": 18,
+            "uncommon": 24,
+            "rare": 21,
+            "epic": 18,
+            "legendary": 9,
+            "mythic": 0,
+            "celestial": 0
+          }
+        },
+        "REGULAR": {
+          "label": "Người chơi thường xuyên",
+          "totalPigsBred": 180,
+          "totalPigsSold": 95,
+          "faucetNonBreed30d": 40500,
+          "faucetBreedSell30d": 0,
+          "sinkNonBreed30d": 12000,
+          "sinkBreed30d": 102100,
+          "breedNetGold30d": -102100,
+          "breedReturnRatio": 0,
+          "netGold30d": -73600,
+          "bredRarityCount": {
+            "common": 9,
+            "uncommon": 20,
+            "rare": 40,
+            "epic": 67,
+            "legendary": 28,
+            "mythic": 10,
+            "celestial": 6
+          }
+        },
+        "BREED_OPTIMIZER": {
+          "label": "Người chơi tối ưu hóa lai tạo",
+          "totalPigsBred": 360,
+          "totalPigsSold": 287,
+          "faucetNonBreed30d": 48000,
+          "faucetBreedSell30d": 0,
+          "sinkNonBreed30d": 13500,
+          "sinkBreed30d": 371250,
+          "breedNetGold30d": -371250,
+          "breedReturnRatio": 0,
+          "netGold30d": -336750,
+          "bredRarityCount": {
+            "common": 17,
+            "uncommon": 17,
+            "rare": 26,
+            "epic": 77,
+            "legendary": 87,
+            "mythic": 77,
+            "celestial": 59
+          }
+        },
+        "RARE_HUNTER": {
+          "label": "Người chơi chuyên săn cá thể hiếm",
+          "totalPigsBred": 300,
+          "totalPigsSold": 191,
+          "faucetNonBreed30d": 54000,
+          "faucetBreedSell30d": 0,
+          "sinkNonBreed30d": 15000,
+          "sinkBreed30d": 483400,
+          "breedNetGold30d": -483400,
+          "breedReturnRatio": 0,
+          "netGold30d": -444400,
+          "bredRarityCount": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 15,
+            "epic": 42,
+            "legendary": 80,
+            "mythic": 91,
+            "celestial": 72
+          }
+        },
+        "VETERAN_HOARDER": {
+          "label": "Người chơi cũ nhiều tài nguyên & sự kiện",
+          "totalPigsBred": 450,
+          "totalPigsSold": 384,
+          "faucetNonBreed30d": 72000,
+          "faucetBreedSell30d": 0,
+          "sinkNonBreed30d": 10500,
+          "sinkBreed30d": 764500,
+          "breedNetGold30d": -764500,
+          "breedReturnRatio": 0,
+          "netGold30d": -703000,
+          "bredRarityCount": {
+            "common": 0,
+            "uncommon": 0,
+            "rare": 0,
+            "epic": 40,
+            "legendary": 68,
+            "mythic": 178,
+            "celestial": 164
+          }
+        }
+      },
+      "gapSummary": {
+        "newPlayerNet30d": 3400,
+        "optimizerNet30d": -336750,
+        "veteranNet30d": -703000,
+        "veteranToNewRatio": -206.76
+      }
+    }
+  }
+}

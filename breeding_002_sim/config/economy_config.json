@@ -1,0 +1,133 @@
+{
+  "version": "breeding-002-economy-stress-v1",
+  "simulationDays": 30,
+  "seed": 5001001,
+  "sourceBaseline": {
+    "nestFeeGold": {
+      "common": 50, "uncommon": 100, "rare": 150,
+      "epic": 350, "legendary": 600, "mythic": 850, "celestial": 1200
+    },
+    "adultSellPriceGoldAvg": {
+      "common": 100, "uncommon": 287, "rare": 522,
+      "epic": 1339, "legendary": 3689, "mythic": 5836, "celestial": 10524
+    },
+    "adultSellPriceGoldMax": {
+      "celestial": 13656
+    },
+    "babySellPriceGoldAvg": {
+      "celestial": 5052
+    },
+    "catalystPriceGold": 400,
+    "barnFixedSinkTotalGold": 54100,
+    "cropsDailyNetAvg": 420,
+    "aquaDailyNetAvg": 480,
+    "bountyWeeklyGold": 880,
+    "sanctuary4hClaimAvg": 280
+  },
+  "playerCohorts": [
+    {
+      "id": "NEW_PLAYER",
+      "label": "Người chơi mới (Ngày 1-7)",
+      "dailyNonBreedFaucetGold": 450,
+      "dailyNonBreedSinkGold": 180,
+      "dailyBreeds": 2,
+      "tierWeights": { "common": 0.60, "uncommon": 0.25, "rare": 0.15, "epic": 0, "legendary": 0, "mythic": 0, "celestial": 0 },
+      "bredSellRate": 0.50,
+      "useGeneLockRate": 0.0,
+      "useBossRitualRate": 0.0
+    },
+    {
+      "id": "CASUAL",
+      "label": "Người chơi casual",
+      "dailyNonBreedFaucetGold": 800,
+      "dailyNonBreedSinkGold": 280,
+      "dailyBreeds": 3,
+      "tierWeights": { "common": 0.20, "uncommon": 0.20, "rare": 0.35, "epic": 0.20, "legendary": 0.05, "mythic": 0, "celestial": 0 },
+      "bredSellRate": 0.45,
+      "useGeneLockRate": 0.05,
+      "useBossRitualRate": 0.0
+    },
+    {
+      "id": "REGULAR",
+      "label": "Người chơi thường xuyên",
+      "dailyNonBreedFaucetGold": 1350,
+      "dailyNonBreedSinkGold": 400,
+      "dailyBreeds": 6,
+      "tierWeights": { "common": 0.05, "uncommon": 0.10, "rare": 0.25, "epic": 0.30, "legendary": 0.20, "mythic": 0.07, "celestial": 0.03 },
+      "bredSellRate": 0.55,
+      "useGeneLockRate": 0.15,
+      "useBossRitualRate": 0.05
+    },
+    {
+      "id": "BREED_OPTIMIZER",
+      "label": "Người chơi tối ưu hóa lai tạo",
+      "dailyNonBreedFaucetGold": 1600,
+      "dailyNonBreedSinkGold": 450,
+      "dailyBreeds": 12,
+      "tierWeights": { "common": 0.05, "uncommon": 0.05, "rare": 0.10, "epic": 0.20, "legendary": 0.25, "mythic": 0.20, "celestial": 0.15 },
+      "bredSellRate": 0.78,
+      "useGeneLockRate": 0.25,
+      "useBossRitualRate": 0.10
+    },
+    {
+      "id": "RARE_HUNTER",
+      "label": "Người chơi chuyên săn cá thể hiếm",
+      "dailyNonBreedFaucetGold": 1800,
+      "dailyNonBreedSinkGold": 500,
+      "dailyBreeds": 10,
+      "tierWeights": { "common": 0, "uncommon": 0, "rare": 0.05, "epic": 0.15, "legendary": 0.25, "mythic": 0.30, "celestial": 0.25 },
+      "bredSellRate": 0.65,
+      "useGeneLockRate": 0.50,
+      "useBossRitualRate": 0.25
+    },
+    {
+      "id": "VETERAN_HOARDER",
+      "label": "Người chơi cũ nhiều tài nguyên & sự kiện",
+      "dailyNonBreedFaucetGold": 2400,
+      "dailyNonBreedSinkGold": 350,
+      "dailyBreeds": 15,
+      "tierWeights": { "common": 0, "uncommon": 0, "rare": 0, "epic": 0.10, "legendary": 0.20, "mythic": 0.35, "celestial": 0.35 },
+      "bredSellRate": 0.85,
+      "useGeneLockRate": 0.40,
+      "useBossRitualRate": 0.30
+    }
+  ],
+  "policyModels": {
+    "M1_CURRENT": {
+      "name": "M1: Hiện tại (Bán 100% giá computePigSellPriceGold, không sink Gen)",
+      "sellMultByRarity": { "common": 1.0, "uncommon": 1.0, "rare": 1.0, "epic": 1.0, "legendary": 1.0, "mythic": 1.0, "celestial": 1.0 },
+      "geneLockGoldFee": 0,
+      "bossRitualGoldFee": 0,
+      "dailyFullSellQuota": 999,
+      "overQuotaSellMult": 1.0,
+      "extraDailyProgressionSinkAvg": 0
+    },
+    "M2_B001_FLAT_65": {
+      "name": "M2: Đề xuất BREEDING-001 (Bán phẳng 65% mọi bậc + phí Khóa Gen 600G / Boss 1500G)",
+      "sellMultByRarity": { "common": 0.65, "uncommon": 0.65, "rare": 0.65, "epic": 0.65, "legendary": 0.65, "mythic": 0.65, "celestial": 0.65 },
+      "geneLockGoldFee": 600,
+      "bossRitualGoldFee": 1500,
+      "dailyFullSellQuota": 999,
+      "overQuotaSellMult": 0.65,
+      "extraDailyProgressionSinkAvg": 0
+    },
+    "M3_PROGRESSIVE_QUOTA": {
+      "name": "M3: Khuyến nghị BREEDING-002 (Bảo vệ Common/Rare 100%, Quota 3 con/ngày, Vượt Quota -> 30% Vàng + Heritage, Lũy tiến Mythic/Celestial 35-38%)",
+      "sellMultByRarity": { "common": 1.0, "uncommon": 1.0, "rare": 0.90, "epic": 0.65, "legendary": 0.45, "mythic": 0.38, "celestial": 0.35 },
+      "geneLockGoldFee": 600,
+      "bossRitualGoldFee": 1500,
+      "dailyFullSellQuota": 3,
+      "overQuotaSellMult": 0.30,
+      "extraDailyProgressionSinkAvg": 0
+    },
+    "M4_ZERO_GOLD_BRED": {
+      "name": "M4: Cực đoan (Heo lai bán = 0 Gold, chỉ đổi Heritage Points)",
+      "sellMultByRarity": { "common": 0, "uncommon": 0, "rare": 0, "epic": 0, "legendary": 0, "mythic": 0, "celestial": 0 },
+      "geneLockGoldFee": 600,
+      "bossRitualGoldFee": 1500,
+      "dailyFullSellQuota": 0,
+      "overQuotaSellMult": 0,
+      "extraDailyProgressionSinkAvg": 0
+    }
+  }
+}
